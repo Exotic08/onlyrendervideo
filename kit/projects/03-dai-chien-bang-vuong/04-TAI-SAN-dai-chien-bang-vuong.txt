@@ -1,0 +1,45 @@
+11A1 • Đêm Giáng sinh
+Quảng trường tuyết, cầu băng, gác chuông và đồng hồ 3D
+Nhạc và hiệu ứng gốc • audio.py
+Giọng kể tổng hợp • Piper vi_VN-vais1000-medium • VAIS 1000 (CC BY 4.0)
+https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus
+https://creativecommons.org/licenses/by/4.0/
+Noto Sans và DejaVu Sans Mono • xem kit/fonts
+Cô Mai • Minh Tâm Hiền Sư
+Tổ 1 • Cao Xuân Anh • Thần Toán Phá Trận
+Tổ 1 • Hoàng Nam Anh • Lôi Quang Song Hiệp
+Tổ 1 • Nông Mạnh Cường • Tiếu Ngạo Quỷ Tài
+Tổ 1 • Phạm Thị Mỹ Duyên • Vạn Pháp Toàn Tài
+Tổ 1 • Nguyễn Thị Bích Lâm • Ẩn Diện Băng Ảnh
+Tổ 1 • Lê Thị Thiên Lý • Tinh Quang Song Hiệp
+Tổ 1 • Phạm Mạnh Quân • Tiểu Long Thần Tốc
+Tổ 1 • Đào Bá Sơn • Kình Thiên Cự Tướng
+Tổ 1 • Đặng Hoàng Trang • Thống Soái Tiên Phong
+Tổ 1 • Phạm Minh Tuấn • Ngôn Phong Trường Kiếm
+Tổ 2 • Đinh Ngọc Trâm Anh • Kim Quang Hộ Pháp
+Tổ 2 • Phạm Quang Bách • Nghịch Thiên Ma Đồng
+Tổ 2 • Hoàng Quỳnh Châu • Kính Hoa Phản Ảnh
+Tổ 2 • Lê Văn Minh Châu • Lăng Ba Tiếu Ảnh
+Tổ 2 • Lê Trung Đức • Đệ Nhất Tiếu Vương
+Tổ 2 • Hoàng Bảo Nam • Bất Động Kim Cương
+Tổ 2 • Vi Như Quỳnh • Noãn Dương Dược Sư
+Tổ 2 • Hoàng Tuấn Tú • Huyền Kính Cự Thuẫn
+Tổ 2 • Phan Thị Minh Tuệ • Tiểu Tinh Linh Hộ
+Tổ 3 • Triệu Quốc Cường • Ngự Phong Anh Tướng
+Tổ 3 • Nguyễn Thành Duy • Đoạn Tỏa Song Kiếm
+Tổ 3 • Nông Đức Duy • Tuyệt Ảnh Tiếu Khách
+Tổ 3 • Lê Hoàng Trúc Linh • Thiên Nhãn Minh Kính
+Tổ 3 • Lê Nguyễn Phương Linh • Đệ Nhất Quân Sư
+Tổ 3 • Đào Trà My • Ngự Lực Thiên Cơ
+Tổ 3 • Phùng Thanh Thơm • Ngòi Bút Tuyệt Tác
+Tổ 3 • Triệu Vĩnh Trọng • Phá Tinh Cự Quyền
+Tổ 3 • Lành Anh Tú • Thiên Cơ AI Pháp Sư
+Tổ 4 • Lộc Khánh Duy • Thời Luân Kính Sư
+Tổ 4 • Hoàng Minh Đạo • Cơ Quan Minh Kính
+Tổ 4 • Hoàng Gia Huy • Lục Phúc Chiến Thần
+Tổ 4 • Bùi Thanh Mai • Cẩm Tú Minh Kính
+Tổ 4 • Ngụy Hồng Yến Nhi • Linh Chương Diệu Bút
+Tổ 4 • Bế Lệ Quyên • Ngọc Chương Linh Kính
+Tổ 4 • Vũ Thị Như Quỳnh • Kim Chung Khải Minh
+Tổ 4 • Nguyễn Việt Thuận • Kinh Thiên Toán Sư
+Tổ 4 • Nguyễn Quang Tuệ • Trường Thân Khải Thời

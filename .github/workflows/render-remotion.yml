@@ -1,138 +1,218 @@
-name: Render Remotion in parallel
+name: Class 11A1 Christmas · H2VD V3
+run-name: 11A1 · ${{ inputs.mode }} · ${{ inputs.height }}p50 · ${{ inputs.jobs }} parts
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: QA sheets and motion first, full render after review
+        type: choice
+        options: [qa, full]
+        default: qa
+        required: true
+      jobs:
+        description: Number of full-render workers (1–20)
+        type: number
+        default: 12
+        required: true
+      height:
+        description: Output height
+        type: choice
+        options: ['1080', '720']
+        default: '1080'
+        required: true
+      tag:
+        description: Release tag for this reviewed commit
+        type: string
+        default: noel-11a1-v3
+        required: true
 
 permissions:
   contents: write
-
 concurrency:
   group: latest-render
   cancel-in-progress: false
 
+defaults:
+  run:
+    shell: bash
+
+env:
+  TARGET: Exotic08/onlyrendervideo
+  TAG: ${{ inputs.tag }}
+  PROJECT: kit/projects/03-dai-chien-bang-vuong
+  MODE: ${{ inputs.mode }}
+  WORKERS: ${{ inputs.jobs }}
+  HEIGHT: ${{ inputs.height }}
+  LIBGL_ALWAYS_SOFTWARE: '1'
+  EGL_PLATFORM: surfaceless
+  OPENBLAS_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+  PYTHONUTF8: '1'
+
 jobs:
   prepare_release:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
     steps:
-      - name: Ensure the render release exists
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Validate project, target and matrix
+        id: plan
+        run: |
+          [[ "$GITHUB_REPOSITORY" == "$TARGET" && "$(git rev-parse HEAD)" == "$GITHUB_SHA" ]]
+          [[ "$MODE" == qa || "$MODE" == full ]]
+          [[ "$HEIGHT" == 1080 || "$HEIGHT" == 720 ]]
+          [[ "$WORKERS" =~ ^([1-9]|1[0-9]|20)$ ]]
+          [[ "$TAG" =~ ^noel-11a1-v3(-[a-z0-9]+)*$ && ${#TAG} -le 63 ]]
+          test -s "$PROJECT/scenes.js"
+          test -s "$PROJECT/audio.py"
+          test -d "$PROJECT/voice"
+          plan="$(python3 render/matrix.py "$PROJECT" "$WORKERS")"
+          echo "matrix=$plan" >> "$GITHUB_OUTPUT"
+          echo "$plan"
+      - name: Check one release for this reviewed commit
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -euo pipefail
-          if result=$(gh release view latest-render --repo Exotic08/onlyrendervideo --json id 2>&1); then
-            gh api repos/Exotic08/onlyrendervideo/releases/tags/latest-render | jq -e '.immutable != true and (.assets | length) <= 991'
-          elif [[ "$result" == *"release not found"* ]]; then
-            gh release create latest-render --repo Exotic08/onlyrendervideo --target "$GITHUB_SHA" --title "Latest Render" --notes "Automated Remotion parallel render"
-          else
-            echo "$result" >&2
-            exit 1
+          tag_sha="$(gh api "repos/$TARGET/git/matching-refs/tags/$TAG" \
+            | jq -r --arg tag "refs/tags/$TAG" '.[] | select(.ref == $tag) | .object.sha')"
+          if [[ -z "$tag_sha" && "$MODE" == qa ]]; then
+            gh release create "$TAG" --repo "$TARGET" --target "$GITHUB_SHA" \
+              --prerelease --latest=false --title "11A1 · Duyệt phim" \
+              --notes "H2VD V3 · $GITHUB_SHA"
+          fi
+          [[ "$(gh api "repos/$TARGET/commits/$TAG" --jq .sha)" == "$GITHUB_SHA" ]]
+          gh release view "$TAG" --repo "$TARGET" --json assets,isPrerelease > release.json
+          if [[ "$MODE" == full ]]; then
+            jq -e '.assets | any(.name | test("^qa-[0-9]+\\.zip$"))' release.json
+          fi
+
+  qa:
+    if: inputs.mode == 'qa'
+    needs: prepare_release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - &checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - &python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - &node
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: kit/package-lock.json
+      - &install
+        name: Install CPU renderer and check Mesa EGL
+        run: |
+          packages=(ffmpeg libegl1 libegl-mesa0 libgl1 libgl1-mesa-dri libglx-mesa0)
+          if ! dpkg -s "${packages[@]}" &>/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends "${packages[@]}"
+          fi
+          dpkg-query -W ffmpeg libegl-mesa0 libgl1-mesa-dri
+          python -m pip install --disable-pip-version-check --only-binary=:all: \
+            -r kit/requirements.txt numpy==2.5.5 Pillow==13.0.0
+          npm --prefix kit ci --no-fund --no-audit --ignore-scripts
+          python kit/studio.py doctor "$PROJECT"
+      - name: Inspect every shot, verify split and preview voice
+        run: python render/delivery.py qa "$PROJECT" "$GITHUB_RUN_ID" "$WORKERS" "$HEIGHT"
+      - name: Transfer size-checked QA package
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" --repo "$TARGET" "qa-$GITHUB_RUN_ID.zip" --clobber
+      - &log
+        if: failure()
+        name: Show renderer errors
+        run: |
+          if [[ -f "$PROJECT/build/render.log" ]]; then
+            tail -n 150 "$PROJECT/build/render.log"
           fi
 
   render_chunks:
+    if: inputs.mode == 'full'
     needs: prepare_release
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
     strategy:
       fail-fast: false
-      matrix: {"include":[{"part":1,"frames":"0-637"},{"part":2,"frames":"638-1275"},{"part":3,"frames":"1276-1913"},{"part":4,"frames":"1914-2551"},{"part":5,"frames":"2552-3188"},{"part":6,"frames":"3189-3825"},{"part":7,"frames":"3826-4462"},{"part":8,"frames":"4463-5099"}]}
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.prepare_release.outputs.matrix) }}
+    env:
+      FIRST: ${{ matrix.start }}
+      END: ${{ matrix.end }}
+      PART: part-${{ github.run_id }}-${{ matrix.part }}.mp4
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.sha }}
-          persist-credentials: false
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-          cache: npm
-
-      - name: Install Chromium system libraries
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libx11-xcb1 libxcb-dri3-0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0
-          sudo apt-get install -y libasound2t64 || sudo apt-get install -y libasound2
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Render frame range
-        env:
-          PART: ${{ matrix.part }}
-          FRAMES: ${{ matrix.frames }}
-          RUN_ID: ${{ github.run_id }}
-        run: |
-          CHUNK="out-part-${RUN_ID}-${PART}.mp4"
-          npx --no-install remotion render src/index.ts MainMovie11A1 "$CHUNK" \
-            --frames="$FRAMES" --codec=h264 --image-format=jpeg --crf=23 \
-            --concurrency=4 --muted
-
-      - name: Upload chunk to release
+      - *checkout
+      - *python
+      - *node
+      - *install
+      - name: Render and verify silent H.264 interval
+        run: python render/range.py "$PROJECT" "$FIRST" "$END" "$PART" --height "$HEIGHT"
+      - name: Send this worker's part
         env:
           GH_TOKEN: ${{ github.token }}
-          PART: ${{ matrix.part }}
-          RUN_ID: ${{ github.run_id }}
-        run: |
-          file="out-part-${RUN_ID}-${PART}.mp4"
-          test -s "$file"
-          test "$(stat -c %s "$file")" -lt 2147483648
-          gh release upload latest-render "$file" --repo Exotic08/onlyrendervideo --clobber
+        run: gh release upload "$TAG" --repo "$TARGET" "$PART" --clobber
+      - *log
 
   merge_video:
     needs: render_chunks
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.sha }}
-          persist-credentials: false
-
-      - name: Install FFmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
-
-      - name: Download this run's chunks
+      - *checkout
+      - *python
+      - *node
+      - *install
+      - name: Download exactly this run
         env:
           GH_TOKEN: ${{ github.token }}
-          RUN_ID: ${{ github.run_id }}
         run: |
-          mkdir chunks
-          for part in {1..8}; do
-            gh release download latest-render --repo Exotic08/onlyrendervideo \
-              --pattern "out-part-${RUN_ID}-${part}.mp4" --dir chunks
-            test -s "chunks/out-part-${RUN_ID}-${part}.mp4"
-          done
-
-      - name: Concatenate chunks and mux the approved master mix
-        env:
-          RUN_ID: ${{ github.run_id }}
+          mkdir parts
+          gh release download "$TAG" --repo "$TARGET" --pattern "part-$GITHUB_RUN_ID-*.mp4" --dir parts
+      - name: Concat, mix once, audit, and checksum
         run: |
-          set -euo pipefail
-          sizes=(0 638 638 638 638 637 637 637 637)
-          test "$(find chunks -type f -name '*.mp4' | wc -l)" -eq 8
-          for part in {1..8}; do
-            file="chunks/out-part-${RUN_ID}-${part}.mp4"
-            ffprobe -v error -count_frames -show_streams -of json "$file" |
-              jq -e --argjson expected "${sizes[$part]}" '(.streams|length)==1 and (.streams[0] | .codec_name=="h264" and .width==1920 and .height==1080 and .r_frame_rate=="30/1" and (.nb_read_frames|tonumber)==$expected)'
-            printf "file 'out-part-%s-%s.mp4'\n" "$RUN_ID" "$part" >> chunks/concat.txt
-          done
-          ffmpeg -v error -xerror -f concat -safe 0 -i chunks/concat.txt -c copy chunks/video.mp4
-          ffmpeg -v error -xerror -i chunks/video.mp4 -i public/sfx/remake25d/main_mix.flac \
-            -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 256k \
-            -af 'apad,atrim=duration=170' -movflags +faststart MainMovie11A1.mp4
-          test "$(stat -c %s MainMovie11A1.mp4)" -lt 2147483648
-          ffprobe -v error -count_frames -show_streams -show_format -of json MainMovie11A1.mp4 |
-            jq -e '(.streams|length)==2 and (.streams[0] | .codec_name=="h264" and .width==1920 and .height==1080 and .r_frame_rate=="30/1" and .nb_read_frames=="5100" and (.duration|tonumber| .>=169.96 and .<=170.04)) and (.streams[1] | .codec_name=="aac" and .channels==2 and .sample_rate=="48000" and (.duration|tonumber| .>=169.96 and .<=170.04)) and (.format.duration|tonumber| .>=169.96 and .<=170.04)'
-          sha256sum MainMovie11A1.mp4
-
-      - name: Replace final release asset
+          mkdir -p "$PROJECT/out"
+          python render/delivery.py merge "$PROJECT" "$GITHUB_RUN_ID" "$WORKERS" "$HEIGHT" \
+            | tee "$PROJECT/out/audit.txt"
+          cd "$PROJECT/out"
+          sha256sum ./*.mp4 ./*.srt thumbnail.png thumbnail_1280.jpg audit.txt > SHA256SUMS
+          sha256sum --check SHA256SUMS
+      - name: Publish verified film and remove temporary parts
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload latest-render MainMovie11A1.mp4 --repo Exotic08/onlyrendervideo --clobber
-
-      - name: Remove only this run's chunks
-        if: success()
-        env:
-          GH_TOKEN: ${{ github.token }}
-          RUN_ID: ${{ github.run_id }}
         run: |
-          for part in {1..8}; do
-            gh release delete-asset latest-render "out-part-${RUN_ID}-${part}.mp4" --repo Exotic08/onlyrendervideo -y
+          cd "$PROJECT/out"
+          [[ "$(gh api "repos/$TARGET/commits/$TAG" --jq .sha)" == "$GITHUB_SHA" ]]
+          files=(*.mp4 *.srt thumbnail.png thumbnail_1280.jpg audit.txt SHA256SUMS)
+          gh release upload "$TAG" --repo "$TARGET" "${files[@]}" --clobber
+          gh api "repos/$TARGET/releases/tags/$TAG" > released.json
+          for asset in "${files[@]}"; do
+            hash="$(sha256sum "$asset" | cut -d' ' -f1)"
+            jq -e --arg n "$asset" --argjson s "$(stat -c %s "$asset")" --arg h "sha256:$hash" \
+              '.assets | any(.name == $n and .size == $s and .state == "uploaded" and (.digest == null or .digest == $h))' released.json
           done
+          {
+            echo "Giáng sinh 11A1 · ${HEIGHT}p50 · Tiếng Việt"
+            echo
+            echo "Giọng kể tổng hợp với Piper vi_VN-vais1000-medium, được căn thời gian và phối âm cho bộ phim."
+            echo "[VAIS 1000](https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+            echo
+            echo "H2VD V3 · $GITHUB_SHA"
+          } > release-notes.md
+          gh release edit "$TAG" --repo "$TARGET" --prerelease=false --latest=false \
+            --title "$(jq -r .title ../story.json)" \
+            --notes-file release-notes.md
+          for ((i=1; i<=WORKERS; i++)); do
+            gh release delete-asset "$TAG" "part-$GITHUB_RUN_ID-$i.mp4" --repo "$TARGET" --yes
+          done
+      - *log

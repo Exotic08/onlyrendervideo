@@ -1,0 +1,8 @@
+{
+  "name": "h2-toi-studio",
+  "private": true,
+  "version": "1.1.0",
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
+}
