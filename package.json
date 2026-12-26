@@ -1,0 +1,26 @@
+{
+  "name": "noel-11a1-animation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "tsc --noEmit",
+    "compositions": "remotion compositions src/index.ts",
+    "sfx": "node scripts/synthesize.mjs",
+    "verify": "node scripts/verify-video.mjs",
+    "render": "remotion render src/index.ts Christmas11A1 out/11a1-noel-v2.mp4 --codec=h264 --audio-codec=aac"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "@types/node": "24.10.4",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

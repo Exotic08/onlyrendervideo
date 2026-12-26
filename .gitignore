@@ -1,0 +1,12 @@
+node_modules/
+out/
+.local/
+.remotion/
+.env*
+tmp-*/
+*.tmp
+*.temp
+*.log
+concat.txt
+out-part-*.mp4
+MainMovie11A1.mp4

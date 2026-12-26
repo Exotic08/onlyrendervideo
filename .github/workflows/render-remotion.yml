@@ -1,0 +1,138 @@
+name: Render Remotion in parallel
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-render
+  cancel-in-progress: false
+
+jobs:
+  prepare_release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ensure the render release exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if result=$(gh release view latest-render --repo Exotic08/onlyrendervideo --json id 2>&1); then
+            gh api repos/Exotic08/onlyrendervideo/releases/tags/latest-render | jq -e '.immutable != true and (.assets | length) <= 991'
+          elif [[ "$result" == *"release not found"* ]]; then
+            gh release create latest-render --repo Exotic08/onlyrendervideo --target "$GITHUB_SHA" --title "Latest Render" --notes "Automated Remotion parallel render"
+          else
+            echo "$result" >&2
+            exit 1
+          fi
+
+  render_chunks:
+    needs: prepare_release
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: {"include":[{"part":1,"frames":"0-637"},{"part":2,"frames":"638-1275"},{"part":3,"frames":"1276-1913"},{"part":4,"frames":"1914-2551"},{"part":5,"frames":"2552-3188"},{"part":6,"frames":"3189-3825"},{"part":7,"frames":"3826-4462"},{"part":8,"frames":"4463-5099"}]}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install Chromium system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libx11-xcb1 libxcb-dri3-0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0
+          sudo apt-get install -y libasound2t64 || sudo apt-get install -y libasound2
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Render frame range
+        env:
+          PART: ${{ matrix.part }}
+          FRAMES: ${{ matrix.frames }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          CHUNK="out-part-${RUN_ID}-${PART}.mp4"
+          npx --no-install remotion render src/index.ts MainMovie11A1 "$CHUNK" \
+            --frames="$FRAMES" --codec=h264 --image-format=jpeg --crf=23 \
+            --concurrency=4 --muted
+
+      - name: Upload chunk to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PART: ${{ matrix.part }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          file="out-part-${RUN_ID}-${PART}.mp4"
+          test -s "$file"
+          test "$(stat -c %s "$file")" -lt 2147483648
+          gh release upload latest-render "$file" --repo Exotic08/onlyrendervideo --clobber
+
+  merge_video:
+    needs: render_chunks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Download this run's chunks
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          mkdir chunks
+          for part in {1..8}; do
+            gh release download latest-render --repo Exotic08/onlyrendervideo \
+              --pattern "out-part-${RUN_ID}-${part}.mp4" --dir chunks
+            test -s "chunks/out-part-${RUN_ID}-${part}.mp4"
+          done
+
+      - name: Concatenate chunks and mux the approved master mix
+        env:
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          sizes=(0 638 638 638 638 637 637 637 637)
+          test "$(find chunks -type f -name '*.mp4' | wc -l)" -eq 8
+          for part in {1..8}; do
+            file="chunks/out-part-${RUN_ID}-${part}.mp4"
+            ffprobe -v error -count_frames -show_streams -of json "$file" |
+              jq -e --argjson expected "${sizes[$part]}" '(.streams|length)==1 and (.streams[0] | .codec_name=="h264" and .width==1920 and .height==1080 and .r_frame_rate=="30/1" and (.nb_read_frames|tonumber)==$expected)'
+            printf "file 'out-part-%s-%s.mp4'\n" "$RUN_ID" "$part" >> chunks/concat.txt
+          done
+          ffmpeg -v error -xerror -f concat -safe 0 -i chunks/concat.txt -c copy chunks/video.mp4
+          ffmpeg -v error -xerror -i chunks/video.mp4 -i public/sfx/remake25d/main_mix.flac \
+            -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 256k \
+            -af 'apad,atrim=duration=170' -movflags +faststart MainMovie11A1.mp4
+          test "$(stat -c %s MainMovie11A1.mp4)" -lt 2147483648
+          ffprobe -v error -count_frames -show_streams -show_format -of json MainMovie11A1.mp4 |
+            jq -e '(.streams|length)==2 and (.streams[0] | .codec_name=="h264" and .width==1920 and .height==1080 and .r_frame_rate=="30/1" and .nb_read_frames=="5100" and (.duration|tonumber| .>=169.96 and .<=170.04)) and (.streams[1] | .codec_name=="aac" and .channels==2 and .sample_rate=="48000" and (.duration|tonumber| .>=169.96 and .<=170.04)) and (.format.duration|tonumber| .>=169.96 and .<=170.04)'
+          sha256sum MainMovie11A1.mp4
+
+      - name: Replace final release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload latest-render MainMovie11A1.mp4 --repo Exotic08/onlyrendervideo --clobber
+
+      - name: Remove only this run's chunks
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          for part in {1..8}; do
+            gh release delete-asset latest-render "out-part-${RUN_ID}-${part}.mp4" --repo Exotic08/onlyrendervideo -y
+          done

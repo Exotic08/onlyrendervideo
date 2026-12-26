@@ -1,0 +1,1146 @@
+{
+  "project": {
+    "title": "Đại Chiến Băng Vương: 5 Phút Cứu Cô Mai",
+    "className": "11A1",
+    "totalStudents": 37,
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "structure": {
+      "introSeconds": 12,
+      "characterRollSeconds": 93,
+      "mainMovieSeconds": 255,
+      "estimatedTotalSeconds": 360
+    },
+    "characterRollConfig": {
+      "compositionId": "CharacterRoll11A1",
+      "openingTitleSeconds": 3.0,
+      "teamBannerSeconds": 2.0,
+      "perStudentSeconds": 2.1,
+      "teacherCardSeconds": 3.0,
+      "freezeTransitionSeconds": 1.3,
+      "totalFrames": 2790
+    }
+  },
+  "teacher": {
+    "id": "co-mai",
+    "name": "Cô Mai",
+    "displayName": "Cô Mai (GVCN)",
+    "gender": "female",
+    "role": "Giáo viên chủ nhiệm 11A1",
+    "battleRole": "Minh Tâm Hiền Sư",
+    "cutInTag": "GVCN 11A1 • NGỌN ĐÈN DẪN LỐI ✨",
+    "entranceAnimation": {
+      "id": "teacher_golden_aurora_bloom",
+      "name": "Minh Đăng Khai Chiếu",
+      "description": "Cánh hoa tuyết vàng xoay tròn mở ra hào quang ấm áp, ánh sáng cực quang dịu dàng hội tụ lộ diện cô Mai mỉm cười trước khi bóng tối Băng Vương đột ngột kéo tới"
+    },
+    "appearance": {
+      "hairStyle": "teacher_bun_soft",
+      "hairColor": "#2C1E1A",
+      "glasses": false,
+      "outfitColor": "#B91C1C",
+      "scarfColor": "#FDE68A",
+      "heightScale": 1.08
+    }
+  },
+  "boss": {
+    "id": "bang-vuong",
+    "name": "Băng Vương",
+    "title": "Hàn Băng Ma Đế — Kẻ Đánh Cắp Giao Thừa",
+    "forms": [
+      "phase1_frost_lord",
+      "phase2_eclipse_blizzard"
+    ],
+    "palette": {
+      "primary": "#0F172A",
+      "ice": "#38BDF8",
+      "accent": "#C084FC",
+      "phase2Glow": "#EF4444"
+    }
+  },
+  "teams": [
+    {
+      "teamId": 1,
+      "name": "Tổ 1 — Tiên Phong Phá Băng",
+      "codeName": "VANGUARD SQUAD",
+      "mission": "Phá cổng tường băng & dọn sạch bầy Golem Tuyết",
+      "themeColor": "#F97316",
+      "accentColor": "#FDE047",
+      "memberCount": 10
+    },
+    {
+      "teamId": 2,
+      "name": "Tổ 2 — Huyền Giáp Hộ Thuẫn",
+      "codeName": "AEGIS & CHAOS SQUAD",
+      "mission": "Dựng đại khiên chống mưa gai băng & chọc điên Băng Vương",
+      "themeColor": "#EAB308",
+      "accentColor": "#38BDF8",
+      "memberCount": 9
+    },
+    {
+      "teamId": 3,
+      "name": "Tổ 3 — Thiên Cơ Không Kích",
+      "codeName": "SKY RAID & TECH SQUAD",
+      "mission": "Lướt vực băng sụp đổ, đột kích Lâu Đài Băng & chém đứt xích Lồng Pha Lê",
+      "themeColor": "#06B6D4",
+      "accentColor": "#A855F7",
+      "memberCount": 9
+    },
+    {
+      "teamId": 4,
+      "name": "Tổ 4 — Phá Ấn Thời Quang",
+      "codeName": "TIME BREAKER SQUAD",
+      "mission": "Phá 4 trụ tinh thể băng & giải phóng bánh răng Tháp Đồng Hồ",
+      "themeColor": "#10B981",
+      "accentColor": "#F59E0B",
+      "memberCount": 9
+    }
+  ],
+  "students": [
+    {
+      "stt": 1,
+      "id": "sv-01",
+      "fullName": "Cao Xuân Anh",
+      "shortName": "Xuân Anh",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 1,
+      "unitGroup": "1A",
+      "trait": "Giỏi Toán",
+      "battleRole": "Thần Toán Phá Trận",
+      "signatureMove": "Quỹ Đạo Hủy Diệt (Tính góc bắn vỡ tường băng)",
+      "cutInTag": "GIỎI TOÁN • GÓC BẮN 100%",
+      "entranceAnimation": {
+        "id": "t1_01_parabola_laser_warp",
+        "name": "Tọa Độ Quy Tâm",
+        "description": "Tia laser vẽ trục Oxy và đồ thị parabol phát sáng rồi dịch chuyển tức thời nhân vật tại đỉnh tọa độ"
+      },
+      "appearance": {
+        "heightScale": 1.0,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "short_spiky",
+        "coatColor": "#EA580C",
+        "scarfColor": "#FEF08A",
+        "prop": "math_hologram"
+      }
+    },
+    {
+      "stt": 3,
+      "id": "sv-03",
+      "fullName": "Hoàng Nam Anh",
+      "shortName": "Nam Anh",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 1,
+      "unitGroup": "1B",
+      "trait": "Người yêu Thiên Lý",
+      "battleRole": "Lôi Quang Song Hiệp",
+      "signatureMove": "Couple Combo: Tia Chớp Đôi (Hợp chiêu cùng Thiên Lý)",
+      "cutInTag": "COUPLE COMBO ❤️",
+      "partnerId": "sv-19",
+      "entranceAnimation": {
+        "id": "t1_03_zigzag_lightning_drop",
+        "name": "Lôi Điện Giáng Lâm",
+        "description": "Tia chớp đỏ hình chữ Z xé chéo từ góc trên trái xuống sàn, bật khói sáng lộ dáng đứng quyết đoán"
+      },
+      "appearance": {
+        "heightScale": 1.03,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "messy_cool",
+        "coatColor": "#E11D48",
+        "scarfColor": "#FDA4AF",
+        "prop": "twin_spark"
+      }
+    },
+    {
+      "stt": 7,
+      "id": "sv-07",
+      "fullName": "Nông Mạnh Cường",
+      "shortName": "Mạnh Cường",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 1,
+      "unitGroup": "1C",
+      "trait": "Hài",
+      "battleRole": "Tiếu Ngạo Quỷ Tài",
+      "signatureMove": "Cú Trượt Định Mệnh (Trượt chân tông trúng điểm yếu Golem)",
+      "cutInTag": "TẤU HÀI CHÍ MẠNG 😂",
+      "entranceAnimation": {
+        "id": "t1_07_ice_slip_overshoot",
+        "name": "Hoạt Băng Tấu Hài",
+        "description": "Trượt chân trên băng vọt lố qua tâm khung hình, phanh cháy tuyết rồi lùi 2 bước cười gãi đầu"
+      },
+      "appearance": {
+        "heightScale": 1.01,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "curly_fun",
+        "coatColor": "#D97706",
+        "scarfColor": "#FEF08A",
+        "prop": "snow_mallet"
+      }
+    },
+    {
+      "stt": 12,
+      "id": "sv-12",
+      "fullName": "Phạm Thị Mỹ Duyên",
+      "shortName": "Mỹ Duyên",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 1,
+      "unitGroup": "1D",
+      "trait": "Học đều",
+      "battleRole": "Vạn Pháp Toàn Tài",
+      "signatureMove": "Vòng Cân Bằng (Khóa đòn phản công, mở đường dứt điểm)",
+      "cutInTag": "ALL-ROUNDER • CÔNG THỦ TOÀN DIỆN",
+      "entranceAnimation": {
+        "id": "t1_12_dual_orbit_balance",
+        "name": "Âm Dương Quy Nhất",
+        "description": "Hai nửa vòng sáng cân bằng khép vào tâm, xoay 180 độ rồi tách ra lộ dáng đứng vững chãi"
+      },
+      "appearance": {
+        "heightScale": 0.99,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "bob_cute",
+        "coatColor": "#7C3AED",
+        "scarfColor": "#FDE047",
+        "prop": "balance_orb"
+      }
+    },
+    {
+      "stt": 16,
+      "id": "sv-16",
+      "fullName": "Nguyễn Thị Bích Lâm",
+      "shortName": "Bích Lâm",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 1,
+      "unitGroup": "1C",
+      "trait": "Thường xuyên đeo khẩu trang",
+      "battleRole": "Ẩn Diện Băng Ảnh",
+      "signatureMove": "Ảnh Bộ Khẩu Trang (Lướt chớp nhoáng chém đôi Golem)",
+      "cutInTag": "NINJA KHẨU TRANG 😷",
+      "entranceAnimation": {
+        "id": "t1_16_kunai_smoke_poof",
+        "name": "Băng Ảnh Ẩn Thân",
+        "description": "Hai phi tiêu kunai băng cắm phập xuống nền, bùng khói xanh nhẫn thuật tan ra lộ ánh mắt sắc sau khẩu trang"
+      },
+      "appearance": {
+        "heightScale": 0.98,
+        "glasses": false,
+        "mask": true,
+        "hairStyle": "shoulder_straight",
+        "coatColor": "#1E293B",
+        "scarfColor": "#38BDF8",
+        "prop": "ice_kunai"
+      }
+    },
+    {
+      "stt": 19,
+      "id": "sv-19",
+      "fullName": "Lê Thị Thiên Lý",
+      "shortName": "Thiên Lý",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 1,
+      "unitGroup": "1B",
+      "trait": "Người yêu Nam Anh",
+      "battleRole": "Tinh Quang Song Hiệp",
+      "signatureMove": "Couple Combo: Hào Quang Đôi (Hợp chiêu cùng Nam Anh)",
+      "cutInTag": "COUPLE COMBO ❤️",
+      "partnerId": "sv-03",
+      "entranceAnimation": {
+        "id": "t1_19_rose_snow_vortex",
+        "name": "Hoa Tuyết Tinh Quang",
+        "description": "Dòng cánh hoa tuyết hồng-vàng xoay xoắn ốc từ dưới đất bốc lên, mở ra nhân vật xoay người nhẹ nhàng"
+      },
+      "appearance": {
+        "heightScale": 0.98,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "long_wavy",
+        "coatColor": "#F43F5E",
+        "scarfColor": "#FFE4E6",
+        "prop": "twin_spark"
+      }
+    },
+    {
+      "stt": 24,
+      "id": "sv-24",
+      "fullName": "Phạm Mạnh Quân",
+      "shortName": "Mạnh Quân",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 1,
+      "unitGroup": "1D",
+      "trait": "Lùn",
+      "battleRole": "Tiểu Long Thần Tốc",
+      "signatureMove": "Nhỏ Mà Có Võ (Bay từ tay Bá Sơn đập tan lõi băng)",
+      "cutInTag": "NHỎ MÀ CÓ VÕ ⚡",
+      "partnerId": "sv-28",
+      "entranceAnimation": {
+        "id": "t1_24_v_dash_afterimage",
+        "name": "Thần Tốc Tàn Ảnh",
+        "description": "Phóng vút hình chữ V siêu tốc để lại 3 bóng mờ afterimage rồi bật ngược chốt giữa khung hình"
+      },
+      "appearance": {
+        "heightScale": 0.85,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "short_spiky",
+        "coatColor": "#F59E0B",
+        "scarfColor": "#FFFFFF",
+        "prop": "speed_aura"
+      }
+    },
+    {
+      "stt": 28,
+      "id": "sv-28",
+      "fullName": "Đào Bá Sơn",
+      "shortName": "Bá Sơn",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 1,
+      "unitGroup": "1D",
+      "trait": "Cao",
+      "battleRole": "Kình Thiên Cự Tướng",
+      "signatureMove": "Cú Ném Độc Chiêu (Tung Mạnh Quân bay vượt tường băng)",
+      "cutInTag": "CAO KỀU • BỆ PHÓNG",
+      "partnerId": "sv-24",
+      "entranceAnimation": {
+        "id": "t1_28_titan_tilt_up",
+        "name": "Kình Thiên Xuất Trận",
+        "description": "Bước một bước nặng làm rung nhẹ sàn tuyết, camera lia nhanh từ chân lên đỉnh đầu nhấn mạnh chiều cao vượt trội"
+      },
+      "appearance": {
+        "heightScale": 1.15,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "short_clean",
+        "coatColor": "#0F766E",
+        "scarfColor": "#FDE68A",
+        "prop": "heavy_gloves"
+      }
+    },
+    {
+      "stt": 31,
+      "id": "sv-31",
+      "fullName": "Đặng Hoàng Trang",
+      "shortName": "Hoàng Trang",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 1,
+      "unitGroup": "1A",
+      "trait": "Tổ trưởng",
+      "battleRole": "Thống Soái Tiên Phong",
+      "signatureMove": "Hiệu Lệnh Xung Phong (Phất cờ sáng dẫn toàn Tổ 1)",
+      "cutInTag": "TỔ TRƯỞNG • DẪN ĐẦU XUNG PHONG",
+      "entranceAnimation": {
+        "id": "t1_31_banner_plant_drop",
+        "name": "Lập Kỳ Hiệu Lệnh",
+        "description": "Lá cờ tổ trưởng cắm phập từ trên cao xuống tạo sóng xung kích vàng, nhân vật nhảy đáp gọn ngay cạnh cờ"
+      },
+      "appearance": {
+        "heightScale": 1.0,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "ponytail",
+        "coatColor": "#DC2626",
+        "scarfColor": "#FDE047",
+        "prop": "leader_banner"
+      }
+    },
+    {
+      "stt": 35,
+      "id": "sv-35",
+      "fullName": "Phạm Minh Tuấn",
+      "shortName": "Minh Tuấn",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 1,
+      "unitGroup": "1A",
+      "trait": "Cao, giỏi Tiếng Anh",
+      "battleRole": "Ngôn Phong Trường Kiếm",
+      "signatureMove": "BREAK THROUGH! (Chém sóng âm tiếng Anh nứt băng)",
+      "cutInTag": "CAO • ENGLISH STRIKER",
+      "entranceAnimation": {
+        "id": "t1_35_sonic_word_shatter",
+        "name": "Kiếm Ngữ Phá Không",
+        "description": "Dòng chữ 'READY!' phóng to rồi vỡ thành mảnh sáng khi nhân vật vung kiếm sóng âm bước ra"
+      },
+      "appearance": {
+        "heightScale": 1.14,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "side_part",
+        "coatColor": "#2563EB",
+        "scarfColor": "#FDBA74",
+        "prop": "sound_blade"
+      }
+    },
+    {
+      "stt": 2,
+      "id": "sv-02",
+      "fullName": "Đinh Ngọc Trâm Anh",
+      "shortName": "Trâm Anh",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 2,
+      "unitGroup": "2C",
+      "trait": "Hộ vệ Tổ 2",
+      "battleRole": "Kim Quang Hộ Pháp",
+      "signatureMove": "Kết Giới Ánh Vàng (Khóa chặt góc trái cầu băng)",
+      "cutInTag": "HỘ VỆ TỔ 2 ✨",
+      "entranceAnimation": {
+        "id": "t2_02_aurora_curtain_part",
+        "name": "Kim Màn Khai Mở",
+        "description": "Các cột ánh sáng vàng hạ xuống như màn rèm cực quang rồi kéo mở sang hai bên lộ diện nhân vật"
+      },
+      "appearance": {
+        "heightScale": 0.99,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "long_straight",
+        "coatColor": "#D946EF",
+        "scarfColor": "#FEF3C7",
+        "prop": "light_wand"
+      }
+    },
+    {
+      "stt": 4,
+      "id": "sv-04",
+      "fullName": "Phạm Quang Bách",
+      "shortName": "Quang Bách",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 2,
+      "unitGroup": "2A",
+      "trait": "Nghịch nhất lớp",
+      "battleRole": "Nghịch Thiên Ma Đồng",
+      "signatureMove": "Cầu Tuyết Cà Khịa (Chọc tức làm Băng Vương bắn lệch)",
+      "cutInTag": "NGHỊCH NHẤT LỚP 😈",
+      "partnerId": "sv-14",
+      "entranceAnimation": {
+        "id": "t2_04_giant_snowball_burst",
+        "name": "Cự Cầu Phá Xuất",
+        "description": "Quả cầu tuyết khổng lồ lăn rầm từ trái vào vỡ tung, nhân vật bật vọt từ bên trong ra cười tinh nghịch"
+      },
+      "appearance": {
+        "heightScale": 1.02,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "wild_spiky",
+        "coatColor": "#EF4444",
+        "scarfColor": "#FDE047",
+        "prop": "mega_snowball"
+      }
+    },
+    {
+      "stt": 5,
+      "id": "sv-05",
+      "fullName": "Hoàng Quỳnh Châu",
+      "shortName": "Quỳnh Châu",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 2,
+      "unitGroup": "2C",
+      "trait": "Hộ vệ Tổ 2",
+      "battleRole": "Kính Hoa Phản Ảnh",
+      "signatureMove": "Gương Tuyết Phản Đòn (Bật ngược gai băng về phía Boss)",
+      "cutInTag": "PHẢN XẠ HÀO QUANG",
+      "entranceAnimation": {
+        "id": "t2_05_hex_mirror_flip",
+        "name": "Pha Lê Chuyển Kính",
+        "description": "Tấm gương pha lê lục giác xoay lật 3D theo trục đứng, mặt phản chiếu biến thẳng thành nhân vật"
+      },
+      "appearance": {
+        "heightScale": 0.98,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "half_up",
+        "coatColor": "#0EA5E9",
+        "scarfColor": "#FDE68A",
+        "prop": "mirror_rune"
+      }
+    },
+    {
+      "stt": 6,
+      "id": "sv-06",
+      "fullName": "Lê Văn Minh Châu",
+      "shortName": "Minh Châu",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 2,
+      "unitGroup": "2A",
+      "trait": "Hài",
+      "battleRole": "Lăng Ba Tiếu Ảnh",
+      "signatureMove": "Vũ Điệu Né Gai Băng (Tránh mưa băng theo điệu nhảy hài)",
+      "cutInTag": "TẤU HÀI • NÉ ĐÒN MAX LEVEL",
+      "entranceAnimation": {
+        "id": "t2_06_triple_spike_dodge",
+        "name": "Lăng Ba Tránh Kích",
+        "description": "Ba mũi gai băng lao tới liên tiếp, nhân vật nghiêng trái-phải-bật nhảy né gọn rồi tạo dáng cười hài"
+      },
+      "appearance": {
+        "heightScale": 1.0,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "side_swept",
+        "coatColor": "#0284C7",
+        "scarfColor": "#FDE047",
+        "prop": "dodge_trail"
+      }
+    },
+    {
+      "stt": 14,
+      "id": "sv-14",
+      "fullName": "Lê Trung Đức",
+      "shortName": "Trung Đức",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 2,
+      "unitGroup": "2A",
+      "trait": "Hài nhất lớp, nghịch ngang ngửa Bách",
+      "battleRole": "Đệ Nhất Tiếu Vương",
+      "signatureMove": "Pháo Tấu Hài (Phối hợp Bách đánh lạc hướng cả cơn bão)",
+      "cutInTag": "HÀI NHẤT LỚP • SONG SÁT QUẬY 😂",
+      "partnerId": "sv-04",
+      "entranceAnimation": {
+        "id": "t2_14_giftbox_confetti_pop",
+        "name": "Bách Bảo Khai Hộp",
+        "description": "Hộp quà Giáng sinh rung lắc giữa màn hình rồi bật nắp nổ pháo giấy ngũ sắc, nhân vật nhảy vọt ra"
+      },
+      "appearance": {
+        "heightScale": 1.01,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "messy_fun",
+        "coatColor": "#F97316",
+        "scarfColor": "#38BDF8",
+        "prop": "party_popper"
+      }
+    },
+    {
+      "stt": 22,
+      "id": "sv-22",
+      "fullName": "Hoàng Bảo Nam",
+      "shortName": "Bảo Nam",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 2,
+      "unitGroup": "2C",
+      "trait": "Hộ vệ Tổ 2",
+      "battleRole": "Bất Động Kim Cương",
+      "signatureMove": "Giữ Vững Đội Hình (Gồng trụ cầu giúp cả lớp chạy qua)",
+      "cutInTag": "TRỤ ĐỠ VỮNG CHẮC",
+      "entranceAnimation": {
+        "id": "t2_22_superhero_ground_slam",
+        "name": "Kim Cương Trấn Địa",
+        "description": "Rơi thẳng từ trên cao đáp đất kiểu siêu anh hùng tạo vòng nứt sáng vững chãi dưới chân"
+      },
+      "appearance": {
+        "heightScale": 1.03,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "short_clean",
+        "coatColor": "#047857",
+        "scarfColor": "#FDE047",
+        "prop": "barrier_pillar"
+      }
+    },
+    {
+      "stt": 26,
+      "id": "sv-26",
+      "fullName": "Vi Như Quỳnh",
+      "shortName": "Vi Quỳnh",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 2,
+      "unitGroup": "2C",
+      "trait": "Hộ vệ Tổ 2",
+      "battleRole": "Noãn Dương Dược Sư",
+      "signatureMove": "Sưởi Ấm Đồng Đội (Tỏa vòng sáng vàng tan sương giá)",
+      "cutInTag": "HỒI SỨC ÁNH SÁNG",
+      "entranceAnimation": {
+        "id": "t2_26_warm_lantern_bloom",
+        "name": "Noãn Đăng Tỏa Sáng",
+        "description": "Đèn lồng vàng tỏa hào quang ấm trôi nhẹ từ trên xuống tâm khung, ánh sáng loang rộng hiện ra nhân vật"
+      },
+      "appearance": {
+        "heightScale": 0.98,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "long_wavy",
+        "coatColor": "#F59E0B",
+        "scarfColor": "#FFFFFF",
+        "prop": "warm_lantern"
+      }
+    },
+    {
+      "stt": 33,
+      "id": "sv-33",
+      "fullName": "Hoàng Tuấn Tú",
+      "shortName": "Tuấn Tú",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 2,
+      "unitGroup": "2B",
+      "trait": "Cao, đeo kính",
+      "battleRole": "Huyền Kính Cự Thuẫn",
+      "signatureMove": "Kính Lóe Chắn Bão (Đẩy gọng kính bật tường năng lượng)",
+      "cutInTag": "CAO • ĐEO KÍNH • ĐẠI KHIÊN 🛡️",
+      "entranceAnimation": {
+        "id": "t2_33_hex_shield_glint",
+        "name": "Huyền Giáp Kết Thuẫn",
+        "description": "Các ô lục giác năng lượng ghép thành đại khiên rồi tách nhẹ, lộ nhân vật cao ráo đẩy gọng kính lóe sáng"
+      },
+      "appearance": {
+        "heightScale": 1.15,
+        "glasses": true,
+        "mask": false,
+        "hairStyle": "neat_anime",
+        "coatColor": "#1D4ED8",
+        "scarfColor": "#BAE6FD",
+        "prop": "aegis_shield"
+      }
+    },
+    {
+      "stt": 37,
+      "id": "sv-37",
+      "fullName": "Phan Thị Minh Tuệ",
+      "shortName": "Minh Tuệ",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 2,
+      "unitGroup": "2B",
+      "trait": "Lùn",
+      "battleRole": "Tiểu Tinh Linh Hộ",
+      "signatureMove": "Tí Hon Tăng Áp (Nạp năng lượng nhân đôi độ dày đại khiên)",
+      "cutInTag": "NHỎ NHƯNG SIÊU BUFF ✨",
+      "entranceAnimation": {
+        "id": "t2_37_triple_hop_starburst",
+        "name": "Tinh Linh Tam Dược",
+        "description": "Nhảy lò xo 3 nhịp tí hon từ góc dưới trái vào giữa, nhịp cuối xoay vòng bung ngôi sao buff to rực rỡ"
+      },
+      "appearance": {
+        "heightScale": 0.84,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "twin_buns",
+        "coatColor": "#EC4899",
+        "scarfColor": "#FEF08A",
+        "prop": "boost_star"
+      }
+    },
+    {
+      "stt": 8,
+      "id": "sv-08",
+      "fullName": "Triệu Quốc Cường",
+      "shortName": "Quốc Cường",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 3,
+      "unitGroup": "3B",
+      "trait": "Cao, giỏi Tiếng Anh",
+      "battleRole": "Ngự Phong Anh Tướng",
+      "signatureMove": "SKY RAID GO! (Lao dẫn đầu cắt đôi xích pha lê)",
+      "cutInTag": "CAO • SKY RAID LEADER",
+      "entranceAnimation": {
+        "id": "t3_08_sky_glider_swoop",
+        "name": "Ngự Phong Không Giáng",
+        "description": "Lượn tàu lượn không kích chéo từ góc trên phải xuống kèm vệt gió xanh, thu cánh gọn khi tiếp đất"
+      },
+      "appearance": {
+        "heightScale": 1.15,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "short_cool",
+        "coatColor": "#0369A1",
+        "scarfColor": "#FDE047",
+        "prop": "sky_glider"
+      }
+    },
+    {
+      "stt": 10,
+      "id": "sv-10",
+      "fullName": "Nguyễn Thành Duy",
+      "shortName": "Thành Duy",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 3,
+      "unitGroup": "3C",
+      "trait": "Đột kích Tổ 3",
+      "battleRole": "Đoạn Tỏa Song Kiếm",
+      "signatureMove": "Lưỡi Cắt Phá Xích (Chém đứt xích treo Lồng Pha Lê)",
+      "cutInTag": "ĐỘT KÍCH TỔ 3 ⚔️",
+      "entranceAnimation": {
+        "id": "t3_10_cross_slash_split",
+        "name": "Thập Tự Đoạn Tỏa",
+        "description": "Hai nhát chém băng đan chéo chữ X rạch tối khung hình, tách 4 mảnh lộ dáng thủ song kiếm"
+      },
+      "appearance": {
+        "heightScale": 1.02,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "short_spiky",
+        "coatColor": "#0284C7",
+        "scarfColor": "#E0F2FE",
+        "prop": "frost_blade"
+      }
+    },
+    {
+      "stt": 11,
+      "id": "sv-11",
+      "fullName": "Nông Đức Duy",
+      "shortName": "Đức Duy",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 3,
+      "unitGroup": "3C",
+      "trait": "Hài",
+      "battleRole": "Tuyệt Ảnh Tiếu Khách",
+      "signatureMove": "Drift Cháy Phố (Trượt ván tấu hài né gai băng sát nút)",
+      "cutInTag": "TẤU HÀI • DRIFT BĂNG 😂",
+      "entranceAnimation": {
+        "id": "t3_11_snowboard_360_spray",
+        "name": "Tuyết Bản Toàn Phong",
+        "description": "Trượt ván snowboard bẻ cua drift 360 độ hất tung màn tuyết qua ống kính rồi dừng tạo dáng"
+      },
+      "appearance": {
+        "heightScale": 1.0,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "curly_fun",
+        "coatColor": "#EA580C",
+        "scarfColor": "#A5F3FC",
+        "prop": "snowboard"
+      }
+    },
+    {
+      "stt": 17,
+      "id": "sv-17",
+      "fullName": "Lê Hoàng Trúc Linh",
+      "shortName": "Trúc Linh",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 3,
+      "unitGroup": "3A",
+      "trait": "Đeo kính",
+      "battleRole": "Thiên Nhãn Minh Kính",
+      "signatureMove": "Kính Soi Vết Nứt (Định vị điểm yếu trên Lồng Pha Lê)",
+      "cutInTag": "ĐEO KÍNH • MẮT THẦN 🔍",
+      "entranceAnimation": {
+        "id": "t3_17_radar_lockon_zoom",
+        "name": "Thiên Nhãn Tỏa Định",
+        "description": "Vòng tâm ngắm radar quét ngang màn hình, chốt khóa mục tiêu lock-on phóng zoom vào gọng kính lóe sáng"
+      },
+      "appearance": {
+        "heightScale": 0.98,
+        "glasses": true,
+        "mask": false,
+        "hairStyle": "bob_cute",
+        "coatColor": "#8B5CF6",
+        "scarfColor": "#E0E7FF",
+        "prop": "scanner_glint"
+      }
+    },
+    {
+      "stt": 18,
+      "id": "sv-18",
+      "fullName": "Lê Nguyễn Phương Linh",
+      "shortName": "Phương Linh",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 3,
+      "unitGroup": "3A",
+      "trait": "Giỏi nhất lớp",
+      "battleRole": "Đệ Nhất Quân Sư",
+      "signatureMove": "Chiến Thuật Tuyệt Đối (Quét bản đồ Lâu Đài Băng chỉ rõ tử huyệt)",
+      "cutInTag": "TOP 1 LỚP • TỔNG QUÂN SƯ 👑",
+      "entranceAnimation": {
+        "id": "t3_18_tactical_holo_crown",
+        "name": "Bát Quái Toàn Đồ",
+        "description": "Vòng bản đồ hologram 3D dựng lên xoay quanh mặt đất khi nhân vật bước ra điềm tĩnh cùng vương miện Top 1"
+      },
+      "appearance": {
+        "heightScale": 1.0,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "long_sleek",
+        "coatColor": "#6366F1",
+        "scarfColor": "#FDE047",
+        "prop": "tactical_holo"
+      }
+    },
+    {
+      "stt": 21,
+      "id": "sv-21",
+      "fullName": "Đào Trà My",
+      "shortName": "Trà My",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 3,
+      "unitGroup": "3A",
+      "trait": "Giỏi Vật Lý",
+      "battleRole": "Ngự Lực Thiên Cơ",
+      "signatureMove": "Đảo Chiều Vector F=ma (Bẻ trọng lực giúp Tổ 3 bay qua vực)",
+      "cutInTag": "GIỎI VẬT LÝ • TRỌNG LỰC ⚛️",
+      "entranceAnimation": {
+        "id": "t3_21_antigravity_float_land",
+        "name": "Nghịch Chuyển Trọng Lực",
+        "description": "Mảnh băng xung quanh bay ngược lên trời kèm ký hiệu F=ma, nhân vật hạ nhẹ từ trạng thái lơ lửng"
+      },
+      "appearance": {
+        "heightScale": 0.99,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "ponytail",
+        "coatColor": "#0891B2",
+        "scarfColor": "#A5F3FC",
+        "prop": "gravity_rings"
+      }
+    },
+    {
+      "stt": 29,
+      "id": "sv-29",
+      "fullName": "Phùng Thanh Thơm",
+      "shortName": "Thanh Thơm",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 3,
+      "unitGroup": "3B",
+      "trait": "Giỏi Văn",
+      "battleRole": "Ngòi Bút Tuyệt Tác",
+      "signatureMove": "Dải Lụa Ngôn Từ (Vẽ dải chữ phát sáng trói chặt lính băng)",
+      "cutInTag": "GIỎI VĂN • NGÒI BÚT TUYỆT TÁC ✒️",
+      "entranceAnimation": {
+        "id": "t3_29_calligraphy_ribbon_reveal",
+        "name": "Họa Bút Thành Tiên",
+        "description": "Ngòi bút lông phát sáng lướt vẽ dải lụa thư pháp quanh khung, nhân vật bước ra từ nét mực tan sáng"
+      },
+      "appearance": {
+        "heightScale": 0.99,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "long_soft",
+        "coatColor": "#BE185D",
+        "scarfColor": "#FDE68A",
+        "prop": "glow_quill"
+      }
+    },
+    {
+      "stt": 32,
+      "id": "sv-32",
+      "fullName": "Triệu Vĩnh Trọng",
+      "shortName": "Vĩnh Trọng",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 3,
+      "unitGroup": "3C",
+      "trait": "Đột kích Tổ 3",
+      "battleRole": "Phá Tinh Cự Quyền",
+      "signatureMove": "Đòn Chốt Nứt Lồng (Giáng cú đánh tạo vết nứt đầu tiên giải cứu cô Mai)",
+      "cutInTag": "PHÁ LỒNG PHA LÊ 💥",
+      "entranceAnimation": {
+        "id": "t3_32_lens_crack_punch",
+        "name": "Toái Kính Nhất Quyền",
+        "description": "Lao từ sâu trong nền ra sát màn hình, tung cú đấm làm nứt nhẹ lớp kính ảo phía trước rồi lùi về thế thủ"
+      },
+      "appearance": {
+        "heightScale": 1.03,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "side_part",
+        "coatColor": "#4F46E5",
+        "scarfColor": "#FDE047",
+        "prop": "crystal_breaker"
+      }
+    },
+    {
+      "stt": 34,
+      "id": "sv-34",
+      "fullName": "Lành Anh Tú",
+      "shortName": "Anh Tú",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 3,
+      "unitGroup": "3B",
+      "trait": "Lạm dụng AI",
+      "battleRole": "Thiên Cơ AI Pháp Sư",
+      "signatureMove": "PROMPT OVERDRIVE! (Gõ terminal triệu hồi đàn Drone AI cắt xích băng)",
+      "cutInTag": "100% AI POWERED 🤖",
+      "entranceAnimation": {
+        "id": "t3_34_terminal_glitch_drones",
+        "name": "Triệu Hồi Thiên Cơ",
+        "description": "Cửa sổ terminal gõ nhanh '> spawn_ai --max', hiệu ứng glitch xanh dựng hình nhân vật kèm 2 drone AI lượn hai bên"
+      },
+      "appearance": {
+        "heightScale": 1.01,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "tech_messy",
+        "coatColor": "#0F172A",
+        "scarfColor": "#22D3EE",
+        "prop": "ai_terminal_drones"
+      }
+    },
+    {
+      "stt": 9,
+      "id": "sv-09",
+      "fullName": "Lộc Khánh Duy",
+      "shortName": "Khánh Duy",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 4,
+      "unitGroup": "4C",
+      "trait": "Đeo kính",
+      "battleRole": "Thời Luân Kính Sư",
+      "signatureMove": "Song Kính Khởi Động (Chớp kính xoay trục đồng hồ trung tâm)",
+      "cutInTag": "ĐEO KÍNH • KỸ SƯ THỜI GIAN ⚙️",
+      "entranceAnimation": {
+        "id": "t4_09_twin_gears_part",
+        "name": "Thời Luân Khải Môn",
+        "description": "Hai bánh răng đồng hồ khổng lồ ăn khớp xoay mạnh mở sang hai bên như cửa hầm, lộ nhân vật cầm cờ lê"
+      },
+      "appearance": {
+        "heightScale": 1.01,
+        "glasses": true,
+        "mask": false,
+        "hairStyle": "side_part",
+        "coatColor": "#0D9488",
+        "scarfColor": "#FEF08A",
+        "prop": "clock_wrench"
+      }
+    },
+    {
+      "stt": 13,
+      "id": "sv-13",
+      "fullName": "Hoàng Minh Đạo",
+      "shortName": "Minh Đạo",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 4,
+      "unitGroup": "4C",
+      "trait": "Đeo kính",
+      "battleRole": "Cơ Quan Minh Kính",
+      "signatureMove": "Song Kính Khởi Động (Mở chốt an toàn lõi đồng hồ)",
+      "cutInTag": "ĐEO KÍNH • KỸ SƯ THỜI GIAN ⚙️",
+      "entranceAnimation": {
+        "id": "t4_13_iris_shutter_open",
+        "name": "Cơ Quan Chi Nhãn",
+        "description": "Màn trập cơ khí nhiều lá ở giữa khung xoay mở rộng như ống kính máy ảnh lộ diện nhân vật"
+      },
+      "appearance": {
+        "heightScale": 1.02,
+        "glasses": true,
+        "mask": false,
+        "hairStyle": "short_clean",
+        "coatColor": "#2563EB",
+        "scarfColor": "#FDE68A",
+        "prop": "clock_wrench"
+      }
+    },
+    {
+      "stt": 15,
+      "id": "sv-15",
+      "fullName": "Hoàng Gia Huy",
+      "shortName": "Gia Huy",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 4,
+      "unitGroup": "4A",
+      "trait": "6 múi",
+      "battleRole": "Lục Phúc Chiến Thần",
+      "signatureMove": "Hào Quang 6 Múi (Đấm một phát vỡ tan trụ băng khổng lồ!)",
+      "cutInTag": "CHIẾN THẦN 6 MÚI 💪",
+      "entranceAnimation": {
+        "id": "t4_15_sixpack_golden_pillar",
+        "name": "Lục Tinh Chiến Khí",
+        "description": "Cột khí hào quang vàng bùng thẳng từ dưới lên kiểu anime cùng 6 tia sao lấp lánh bật ra khi gồng tay pose"
+      },
+      "appearance": {
+        "heightScale": 1.05,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "hero_spiky",
+        "coatColor": "#B91C1C",
+        "scarfColor": "#FDE047",
+        "prop": "sixpack_aura"
+      }
+    },
+    {
+      "stt": 20,
+      "id": "sv-20",
+      "fullName": "Bùi Thanh Mai",
+      "shortName": "Thanh Mai",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 4,
+      "unitGroup": "4B",
+      "trait": "Đeo kính, giỏi Văn",
+      "battleRole": "Cẩm Tú Minh Kính",
+      "signatureMove": "Tam Liên Ngôn Từ (Hợp lực cùng Yến Nhi & Lệ Quyên làm tan băng đồng hồ)",
+      "cutInTag": "ĐEO KÍNH • GIỎI VĂN ✒️",
+      "entranceAnimation": {
+        "id": "t4_20_golden_scroll_unroll",
+        "name": "Cẩm Quyển Khai Chương",
+        "description": "Cuộn giấy thư pháp viền vàng lăn trải mượt từ trái sang phải, hiện nhân vật trên nền hoa văn ánh kim"
+      },
+      "appearance": {
+        "heightScale": 0.99,
+        "glasses": true,
+        "mask": false,
+        "hairStyle": "long_straight",
+        "coatColor": "#DB2777",
+        "scarfColor": "#FEF08A",
+        "prop": "golden_scroll"
+      }
+    },
+    {
+      "stt": 23,
+      "id": "sv-23",
+      "fullName": "Ngụy Hồng Yến Nhi",
+      "shortName": "Yến Nhi",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 4,
+      "unitGroup": "4B",
+      "trait": "Giỏi Văn",
+      "battleRole": "Linh Chương Diệu Bút",
+      "signatureMove": "Tam Liên Ngôn Từ (Thắp sáng vòng chữ vàng phá băng)",
+      "cutInTag": "GIỎI VĂN • NGÔN TỪ RỰC SÁNG ✒️",
+      "entranceAnimation": {
+        "id": "t4_23_flying_pages_halo",
+        "name": "Phi Diệp Linh Chương",
+        "description": "Loạt trang sách phát sáng bay tạt chéo theo gió rồi tụ lại thành vòng hào quang sau lưng nhân vật"
+      },
+      "appearance": {
+        "heightScale": 0.98,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "long_wavy",
+        "coatColor": "#E11D48",
+        "scarfColor": "#FDE68A",
+        "prop": "golden_scroll"
+      }
+    },
+    {
+      "stt": 25,
+      "id": "sv-25",
+      "fullName": "Bế Lệ Quyên",
+      "shortName": "Lệ Quyên",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 4,
+      "unitGroup": "4B",
+      "trait": "Đeo kính, giỏi Văn",
+      "battleRole": "Ngọc Chương Linh Kính",
+      "signatureMove": "Tam Liên Ngôn Từ (Chốt câu thần chú mở khóa mặt đồng hồ)",
+      "cutInTag": "ĐEO KÍNH • GIỎI VĂN ✒️",
+      "entranceAnimation": {
+        "id": "t4_25_rune_ring_converge",
+        "name": "Ngọc Tự Quy Hoàn",
+        "description": "Các ký tự vàng xoay vòng tròn thu hẹp vào tâm rồi bùng sáng hiện nhân vật đẩy nhẹ gọng kính"
+      },
+      "appearance": {
+        "heightScale": 0.98,
+        "glasses": true,
+        "mask": false,
+        "hairStyle": "half_up",
+        "coatColor": "#9333EA",
+        "scarfColor": "#FEF08A",
+        "prop": "golden_scroll"
+      }
+    },
+    {
+      "stt": 27,
+      "id": "sv-27",
+      "fullName": "Vũ Thị Như Quỳnh",
+      "shortName": "Vũ Quỳnh",
+      "gender": "female",
+      "genderLabel": "Nữ",
+      "team": 4,
+      "unitGroup": "4C",
+      "trait": "Phá ấn Tổ 4",
+      "battleRole": "Kim Chung Khải Minh",
+      "signatureMove": "Kích Hoạt Chuông Vàng (Thắp sáng lõi Tháp Đồng Hồ)",
+      "cutInTag": "THẮP SÁNG GIAO THỪA 🔔",
+      "entranceAnimation": {
+        "id": "t4_27_golden_bell_ripple",
+        "name": "Kim Chung Sóng Vang",
+        "description": "Chuông vàng lắc nhẹ tạo 3 vòng sóng âm tròn lan rộng toàn khung, quét qua làm nhân vật sáng rõ dần"
+      },
+      "appearance": {
+        "heightScale": 0.99,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "ponytail",
+        "coatColor": "#CA8A04",
+        "scarfColor": "#FEF9C3",
+        "prop": "golden_bell"
+      }
+    },
+    {
+      "stt": 30,
+      "id": "sv-30",
+      "fullName": "Nguyễn Việt Thuận",
+      "shortName": "Việt Thuận",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 4,
+      "unitGroup": "4A",
+      "trait": "Cao, giỏi Toán",
+      "battleRole": "Kinh Thiên Toán Sư",
+      "signatureMove": "Phương Trình Thời Gian (Giải khóa chuỗi bánh răng trong 1 giây)",
+      "cutInTag": "CAO • GIỎI TOÁN • PHÁ KHÓA 📐",
+      "entranceAnimation": {
+        "id": "t4_30_wireframe_construct",
+        "name": "Lập Thể Kinh Thiên",
+        "description": "Các đường lưới hình học không gian tự lắp ghép thành dáng nhân vật cao ráo rồi đổ màu sắc nét"
+      },
+      "appearance": {
+        "heightScale": 1.15,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "neat_anime",
+        "coatColor": "#059669",
+        "scarfColor": "#FDE68A",
+        "prop": "gear_formula"
+      }
+    },
+    {
+      "stt": 36,
+      "id": "sv-36",
+      "fullName": "Nguyễn Quang Tuệ",
+      "shortName": "Quang Tuệ",
+      "gender": "male",
+      "genderLabel": "Nam",
+      "team": 4,
+      "unitGroup": "4C",
+      "trait": "Cao",
+      "battleRole": "Trường Thân Khải Thời",
+      "signatureMove": "Vươn Tới Kim Giây (Dùng chiều cao kéo bật đòn bẩy trên đỉnh tháp)",
+      "cutInTag": "CAO • KÉO CẦN THỜI GIAN ⏱️",
+      "entranceAnimation": {
+        "id": "t4_36_time_lever_spotlight",
+        "name": "Khải Thời Thiên Đăng",
+        "description": "Bóng dáng cao lớn kéo mạnh chiếc cần gạt thời gian từ trên xuống, đèn pha vàng bật tách rọi sáng rực nhân vật"
+      },
+      "appearance": {
+        "heightScale": 1.15,
+        "glasses": false,
+        "mask": false,
+        "hairStyle": "short_cool",
+        "coatColor": "#16A34A",
+        "scarfColor": "#FFFFFF",
+        "prop": "time_lever"
+      }
+    }
+  ]
+}
