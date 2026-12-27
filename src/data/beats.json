@@ -1,0 +1,1010 @@
+{
+  "title": "Đại Chiến Băng Vương",
+  "language": "vi-VN",
+  "fps": 30,
+  "durationSeconds": 160,
+  "durationInFrames": 4800,
+  "scriptWordCount": 321,
+  "voice": {
+    "file": "audio/voice.wav",
+    "durationSeconds": 160,
+    "sampleRateHz": 48000,
+    "samples": 7680000,
+    "voice": "Microsoft An (vi-VN, Windows System.Speech)",
+    "spokenSceneSeconds": 108.239,
+    "peakDbfs": -1.44
+  },
+  "music": {
+    "file": "audio/music.wav",
+    "durationSeconds": 160,
+    "sampleRateHz": 48000,
+    "samples": 7680000,
+    "silentWindows": [
+      {
+        "startSeconds": 127,
+        "endSeconds": 128,
+        "startSample": 6096000,
+        "endSampleExclusive": 6144000
+      }
+    ]
+  },
+  "sfx": {
+    "file": "audio/sfx.wav",
+    "durationSeconds": 160,
+    "sampleRateHz": 48000,
+    "samples": 7680000,
+    "peakDbfs": -2.56,
+    "events": [
+      {
+        "id": "impact_01_christmas_bell",
+        "sceneId": "S01",
+        "timeSeconds": 0.0,
+        "frame": 0,
+        "kind": "bell",
+        "description": "A distant Christmas bell rings over the frozen schoolyard."
+      },
+      {
+        "id": "impact_02_frost_lock",
+        "sceneId": "S02",
+        "timeSeconds": 10.1,
+        "frame": 303,
+        "kind": "crack",
+        "description": "The ice cage locks with a crystal click."
+      },
+      {
+        "id": "impact_03_ice_king_reveal",
+        "sceneId": "S02",
+        "timeSeconds": 18.95,
+        "frame": 568,
+        "kind": "whoosh",
+        "description": "A dark cold swell announces the Ice King."
+      },
+      {
+        "id": "impact_04_flag_rally",
+        "sceneId": "S03",
+        "timeSeconds": 20.15,
+        "frame": 604,
+        "kind": "whoosh",
+        "description": "Hoàng Trang's flag snaps into the wind."
+      },
+      {
+        "id": "impact_05_gate_breach",
+        "sceneId": "S04",
+        "timeSeconds": 28.05,
+        "frame": 842,
+        "kind": "boom",
+        "description": "The first squad strikes the fortress gate."
+      },
+      {
+        "id": "impact_06_punch_breaks_wall",
+        "sceneId": "S05",
+        "timeSeconds": 41.3,
+        "frame": 1239,
+        "kind": "icebreak",
+        "description": "Mạnh Quân's punch shatters the ice wall."
+      },
+      {
+        "id": "impact_07_hailfall",
+        "sceneId": "S06",
+        "timeSeconds": 48.05,
+        "frame": 1442,
+        "kind": "shower",
+        "description": "A sharp ice-spike volley falls onto the bridge."
+      },
+      {
+        "id": "impact_08_aegis_lock",
+        "sceneId": "S06",
+        "timeSeconds": 53.8,
+        "frame": 1614,
+        "kind": "shield",
+        "description": "The second squad's shield closes."
+      },
+      {
+        "id": "impact_09_mirror_return",
+        "sceneId": "S07",
+        "timeSeconds": 58.1,
+        "frame": 1743,
+        "kind": "shield",
+        "description": "Quỳnh Châu's mirror sends the volley back."
+      },
+      {
+        "id": "impact_10_bridge_shear",
+        "sceneId": "S08",
+        "timeSeconds": 66.0,
+        "frame": 1980,
+        "kind": "icebreak",
+        "description": "The bridge snaps and drops away."
+      },
+      {
+        "id": "impact_11_rise_to_cage",
+        "sceneId": "S08",
+        "timeSeconds": 72.45,
+        "frame": 2174,
+        "kind": "whoosh",
+        "description": "The third squad surges upward through the blizzard."
+      },
+      {
+        "id": "impact_12_chain_cut",
+        "sceneId": "S09",
+        "timeSeconds": 76.3,
+        "frame": 2289,
+        "kind": "slash",
+        "description": "The crystal chain is cut in a single stroke."
+      },
+      {
+        "id": "impact_13_four_light_strands",
+        "sceneId": "S09",
+        "timeSeconds": 82.9,
+        "frame": 2487,
+        "kind": "sparkle",
+        "description": "Four luminous strands appear beneath the cage."
+      },
+      {
+        "id": "impact_14_clockwork_unlock",
+        "sceneId": "S10",
+        "timeSeconds": 86.1,
+        "frame": 2583,
+        "kind": "gears",
+        "description": "The clock mechanism begins to turn."
+      },
+      {
+        "id": "impact_15_final_pillar",
+        "sceneId": "S11",
+        "timeSeconds": 94.1,
+        "frame": 2823,
+        "kind": "icebreak",
+        "description": "The last frozen pillar breaks."
+      },
+      {
+        "id": "impact_16_clock_bell_windup",
+        "sceneId": "S11",
+        "timeSeconds": 96.15,
+        "frame": 2884,
+        "kind": "bell",
+        "description": "The hour bell gathers its first overtones."
+      },
+      {
+        "id": "impact_17_ice_king_strike",
+        "sceneId": "S12",
+        "timeSeconds": 98.05,
+        "frame": 2942,
+        "kind": "boom",
+        "description": "The Ice King strikes the schoolyard."
+      },
+      {
+        "id": "impact_18_class_falls",
+        "sceneId": "S12",
+        "timeSeconds": 102.65,
+        "frame": 3080,
+        "kind": "snow",
+        "description": "The class falls into the snow."
+      },
+      {
+        "id": "impact_19_teacher_knock_01",
+        "sceneId": "S13",
+        "timeSeconds": 119.15,
+        "frame": 3574,
+        "kind": "knock",
+        "description": "Cô Mai taps the cage."
+      },
+      {
+        "id": "impact_20_teacher_knock_02",
+        "sceneId": "S13",
+        "timeSeconds": 120.35,
+        "frame": 3610,
+        "kind": "knock",
+        "description": "Cô Mai taps the cage again."
+      },
+      {
+        "id": "impact_21_teacher_knock_03",
+        "sceneId": "S13",
+        "timeSeconds": 121.55,
+        "frame": 3646,
+        "kind": "knock",
+        "description": "Cô Mai's final steady tap."
+      },
+      {
+        "id": "impact_22_shared_reply",
+        "sceneId": "S14",
+        "timeSeconds": 128.0,
+        "frame": 3840,
+        "kind": "aurora",
+        "description": "Thirty-seven voices answer as one."
+      },
+      {
+        "id": "impact_23_ice_king_breaks",
+        "sceneId": "S14",
+        "timeSeconds": 131.6,
+        "frame": 3948,
+        "kind": "icebreak",
+        "description": "The Ice King's armor splinters."
+      },
+      {
+        "id": "impact_24_ice_king_dissolves",
+        "sceneId": "S14",
+        "timeSeconds": 135.6,
+        "frame": 4068,
+        "kind": "shower",
+        "description": "The Ice King dissolves into snow."
+      },
+      {
+        "id": "impact_25_cage_shatters",
+        "sceneId": "S15",
+        "timeSeconds": 138.12,
+        "frame": 4144,
+        "kind": "icebreak",
+        "description": "The crystal cage bursts open."
+      },
+      {
+        "id": "impact_26_catch_cue",
+        "sceneId": "S15",
+        "timeSeconds": 144.3,
+        "frame": 4329,
+        "kind": "whoosh",
+        "description": "A soft rising catch as the class brings Cô Mai home."
+      },
+      {
+        "id": "impact_27_christmas_bells_return",
+        "sceneId": "S16",
+        "timeSeconds": 148.1,
+        "frame": 4443,
+        "kind": "bellbright",
+        "description": "Warm Christmas bells return over Đình Lập."
+      },
+      {
+        "id": "impact_28_roll_call_finale",
+        "sceneId": "S16",
+        "timeSeconds": 154.1,
+        "frame": 4623,
+        "kind": "warmchime",
+        "description": "A small golden chime answers the class's final roll call."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Tiếng đáp đóng băng",
+      "startSeconds": 0,
+      "endSeconds": 10,
+      "startFrame": 0,
+      "endFrameExclusive": 300,
+      "image": "scenes/S01.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Đêm Giáng sinh, cô Mai điểm danh lớp 11A1.",
+          "spokenText": "Đêm Giáng sinh, cô Mai điểm danh lớp Mười một A một.",
+          "startSeconds": 0.32,
+          "endSeconds": 3.754,
+          "startFrame": 10,
+          "endFrameExclusive": 113
+        },
+        {
+          "line": 2,
+          "text": "Tiếng “Có!” cuối cùng bỗng đông cứng giữa sân trường.",
+          "spokenText": "Tiếng “Có!” cuối cùng bỗng đông cứng giữa sân trường.",
+          "startSeconds": 4.054,
+          "endSeconds": 7.238,
+          "startFrame": 122,
+          "endFrameExclusive": 217
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Năm phút trước nửa đêm",
+      "startSeconds": 10,
+      "endSeconds": 20,
+      "startFrame": 300,
+      "endFrameExclusive": 600,
+      "image": "scenes/S02.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Băng Vương nhốt cô trong lồng pha lê trên đỉnh tháp đồng hồ.",
+          "spokenText": "Băng Vương nhốt cô trong lồng pha lê trên đỉnh tháp đồng hồ.",
+          "startSeconds": 10.4,
+          "endSeconds": 13.804,
+          "startFrame": 312,
+          "endFrameExclusive": 414
+        },
+        {
+          "line": 2,
+          "text": "Năm phút nữa, đúng nửa đêm, cô sẽ hóa băng.",
+          "spokenText": "Năm phút nữa, đúng nửa đêm, cô sẽ hóa băng.",
+          "startSeconds": 14.104,
+          "endSeconds": 17.573,
+          "startFrame": 423,
+          "endFrameExclusive": 527
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Lá cờ của Hoàng Trang",
+      "startSeconds": 20,
+      "endSeconds": 28,
+      "startFrame": 600,
+      "endFrameExclusive": 840,
+      "image": "scenes/S03.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Hoàng Trang phất cờ.",
+          "spokenText": "Hoàng Trang phất cờ.",
+          "startSeconds": 20.4,
+          "endSeconds": 22.069,
+          "startFrame": 612,
+          "endFrameExclusive": 662
+        },
+        {
+          "line": 2,
+          "text": "“Bốn tổ, theo mình! Thiếu cô Mai, lớp mình chưa đủ!”",
+          "spokenText": "“Bốn tổ, theo mình! Thiếu cô Mai, lớp mình chưa đủ!”",
+          "startSeconds": 22.369,
+          "endSeconds": 26.823,
+          "startFrame": 671,
+          "endFrameExclusive": 805
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Tổ Một · Góc ném",
+      "startSeconds": 28,
+      "endSeconds": 40,
+      "startFrame": 840,
+      "endFrameExclusive": 1200,
+      "image": "scenes/S04.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Tổ Một xông thẳng tới cổng thành.",
+          "spokenText": "Tổ Một xông thẳng tới cổng thành.",
+          "startSeconds": 28.4,
+          "endSeconds": 30.614,
+          "startFrame": 852,
+          "endFrameExclusive": 918
+        },
+        {
+          "line": 2,
+          "text": "Xuân Anh nhắm vết rạn trên tường, tính góc ném.",
+          "spokenText": "Xuân Anh nhắm vết rạn trên tường, tính góc ném.",
+          "startSeconds": 30.914,
+          "endSeconds": 34.068,
+          "startFrame": 927,
+          "endFrameExclusive": 1022
+        },
+        {
+          "line": 3,
+          "text": "Bá Sơn tung Mạnh Quân lên cao!",
+          "spokenText": "Bá Sơn tung Mạnh Quân lên cao!",
+          "startSeconds": 34.368,
+          "endSeconds": 36.597,
+          "startFrame": 1031,
+          "endFrameExclusive": 1098
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Một đòn mở cổng",
+      "startSeconds": 40,
+      "endSeconds": 48,
+      "startFrame": 1200,
+      "endFrameExclusive": 1440,
+      "image": "scenes/S05.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Nắm đấm của Quân trúng ngay vết rạn.",
+          "spokenText": "Nắm đấm của Quân trúng ngay vết rạn.",
+          "startSeconds": 40.4,
+          "endSeconds": 42.704,
+          "startFrame": 1212,
+          "endFrameExclusive": 1281
+        },
+        {
+          "line": 2,
+          "text": "Cổng vỡ, lộ ra cây cầu treo.",
+          "spokenText": "Cổng vỡ, lộ ra cây cầu treo.",
+          "startSeconds": 43.004,
+          "endSeconds": 45.678,
+          "startFrame": 1290,
+          "endFrameExclusive": 1370
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Tổ Hai · Giữ cầu",
+      "startSeconds": 48,
+      "endSeconds": 58,
+      "startFrame": 1440,
+      "endFrameExclusive": 1740,
+      "image": "scenes/S06.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Gai băng trút xuống như mưa.",
+          "spokenText": "Gai băng trút xuống như mưa.",
+          "startSeconds": 48.4,
+          "endSeconds": 50.439,
+          "startFrame": 1452,
+          "endFrameExclusive": 1513
+        },
+        {
+          "line": 2,
+          "text": "Tổ Hai ghép khiên che kín mặt cầu.",
+          "spokenText": "Tổ Hai ghép khiên che kín mặt cầu.",
+          "startSeconds": 50.739,
+          "endSeconds": 53.333,
+          "startFrame": 1522,
+          "endFrameExclusive": 1600
+        },
+        {
+          "line": 3,
+          "text": "Bảo Nam ghì chặt dây cáp sắp đứt.",
+          "spokenText": "Bảo Nam ghì chặt dây cáp sắp đứt.",
+          "startSeconds": 53.633,
+          "endSeconds": 56.007,
+          "startFrame": 1609,
+          "endFrameExclusive": 1680
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Gương phản đòn",
+      "startSeconds": 58,
+      "endSeconds": 66,
+      "startFrame": 1740,
+      "endFrameExclusive": 1980,
+      "image": "scenes/S07.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Quỳnh Châu xoay gương.",
+          "spokenText": "Quỳnh Châu xoay gương.",
+          "startSeconds": 58.4,
+          "endSeconds": 60.149,
+          "startFrame": 1752,
+          "endFrameExclusive": 1804
+        },
+        {
+          "line": 2,
+          "text": "Hàng trăm mũi băng bật ngược, ghim chặt áo choàng Băng Vương!",
+          "spokenText": "Hàng trăm mũi băng bật ngược, ghim chặt áo choàng Băng Vương!",
+          "startSeconds": 60.449,
+          "endSeconds": 63.733,
+          "startFrame": 1813,
+          "endFrameExclusive": 1912
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Tổ Ba · Rơi lên trời",
+      "startSeconds": 66,
+      "endSeconds": 76,
+      "startFrame": 1980,
+      "endFrameExclusive": 2280,
+      "image": "scenes/S08.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Cầu gãy! Trà My đảo ngược trọng lực.",
+          "spokenText": "Cầu gãy! Trà My đảo ngược trọng lực.",
+          "startSeconds": 66.4,
+          "endSeconds": 69.504,
+          "startFrame": 1992,
+          "endFrameExclusive": 2085
+        },
+        {
+          "line": 2,
+          "text": "Cả Tổ Ba rơi thẳng lên trời, ngang tầm lồng pha lê.",
+          "spokenText": "Cả Tổ Ba rơi thẳng lên trời, ngang tầm lồng pha lê.",
+          "startSeconds": 69.804,
+          "endSeconds": 73.353,
+          "startFrame": 2094,
+          "endFrameExclusive": 2201
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Bốn sợi sáng",
+      "startSeconds": 76,
+      "endSeconds": 86,
+      "startFrame": 2280,
+      "endFrameExclusive": 2580,
+      "image": "scenes/S09.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Thành Duy chém đứt xích. Chiếc lồng vẫn lơ lửng.",
+          "spokenText": "Thành Duy chém đứt xích. Chiếc lồng vẫn lơ lửng.",
+          "startSeconds": 76.4,
+          "endSeconds": 79.769,
+          "startFrame": 2292,
+          "endFrameExclusive": 2393
+        },
+        {
+          "line": 2,
+          "text": "Trúc Linh phát hiện bốn sợi sáng nối xuống chân tháp.",
+          "spokenText": "Trúc Linh phát hiện bốn sợi sáng nối xuống chân tháp.",
+          "startSeconds": 80.069,
+          "endSeconds": 83.153,
+          "startFrame": 2402,
+          "endFrameExclusive": 2495
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Tổ Bốn · Phá ấn",
+      "startSeconds": 86,
+      "endSeconds": 98,
+      "startFrame": 2580,
+      "endFrameExclusive": 2940,
+      "image": "scenes/S10.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Tổ Bốn lần theo những sợi sáng, tìm thấy bốn trụ băng khóa cứng bánh răng.",
+          "spokenText": "Tổ Bốn lần theo những sợi sáng, tìm thấy bốn trụ băng khóa cứng bánh răng.",
+          "startSeconds": 86.4,
+          "endSeconds": 90.829,
+          "startFrame": 2592,
+          "endFrameExclusive": 2725
+        },
+        {
+          "line": 2,
+          "text": "Ba trụ đổ. Trụ cuối chẳng hề suy chuyển.",
+          "spokenText": "Ba trụ đổ. Trụ cuối chẳng hề suy chuyển.",
+          "startSeconds": 91.129,
+          "endSeconds": 94.598,
+          "startFrame": 2734,
+          "endFrameExclusive": 2838
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Bánh răng thức giấc",
+      "startSeconds": 98,
+      "endSeconds": 106,
+      "startFrame": 2940,
+      "endFrameExclusive": 3180,
+      "image": "scenes/S11.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Gia Huy dồn sức đấm vỡ trụ cuối.",
+          "spokenText": "Gia Huy dồn sức đấm vỡ trụ cuối.",
+          "startSeconds": 98.4,
+          "endSeconds": 100.879,
+          "startFrame": 2952,
+          "endFrameExclusive": 3026
+        },
+        {
+          "line": 2,
+          "text": "Bánh răng chuyển động. Chuông sắp ngân…",
+          "spokenText": "Bánh răng chuyển động. Chuông sắp ngân…",
+          "startSeconds": 101.179,
+          "endSeconds": 104.023,
+          "startFrame": 3035,
+          "endFrameExclusive": 3121
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Mười giây cuối",
+      "startSeconds": 106,
+      "endSeconds": 118,
+      "startFrame": 3180,
+      "endFrameExclusive": 3540,
+      "image": "scenes/S12.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Băng Vương giật rách áo choàng, giáng trượng xuống sân.",
+          "spokenText": "Băng Vương giật rách áo choàng, giáng trượng xuống sân.",
+          "startSeconds": 106.4,
+          "endSeconds": 109.684,
+          "startFrame": 3192,
+          "endFrameExclusive": 3291
+        },
+        {
+          "line": 2,
+          "text": "Cả lớp ngã gục trên tuyết.",
+          "spokenText": "Cả lớp ngã gục trên tuyết.",
+          "startSeconds": 109.984,
+          "endSeconds": 111.913,
+          "startFrame": 3300,
+          "endFrameExclusive": 3357
+        },
+        {
+          "line": 3,
+          "text": "Còn mười giây. Chẳng ai đứng nổi.",
+          "spokenText": "Còn mười giây. Chẳng ai đứng nổi.",
+          "startSeconds": 112.213,
+          "endSeconds": 115.107,
+          "startFrame": 3366,
+          "endFrameExclusive": 3453
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Tiếng gọi quen thuộc",
+      "startSeconds": 118,
+      "endSeconds": 128,
+      "startFrame": 3540,
+      "endFrameExclusive": 3840,
+      "image": "scenes/S13.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Cô Mai gõ ba nhịp lên thành lồng.",
+          "spokenText": "Cô Mai gõ ba nhịp lên thành lồng.",
+          "startSeconds": 118.4,
+          "endSeconds": 120.879,
+          "startFrame": 3552,
+          "endFrameExclusive": 3626
+        },
+        {
+          "line": 2,
+          "text": "Rồi cô gọi, như mỗi sáng.",
+          "spokenText": "Rồi cô gọi, như mỗi sáng.",
+          "startSeconds": 121.179,
+          "endSeconds": 123.703,
+          "startFrame": 3635,
+          "endFrameExclusive": 3711
+        },
+        {
+          "line": 3,
+          "text": "“11A1!”",
+          "spokenText": "“Mười một A một!”",
+          "startSeconds": 124.003,
+          "endSeconds": 125.558,
+          "startFrame": 3720,
+          "endFrameExclusive": 3767
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Cực quang",
+      "startSeconds": 128,
+      "endSeconds": 138,
+      "startFrame": 3840,
+      "endFrameExclusive": 4140,
+      "image": "scenes/S14.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "“Có!”",
+          "spokenText": "“Có!”",
+          "startSeconds": 128.0,
+          "endSeconds": 129.174,
+          "startFrame": 3840,
+          "endFrameExclusive": 3875
+        },
+        {
+          "line": 2,
+          "text": "Ba mươi bảy tiếng đáp hòa thành một dải cực quang.",
+          "spokenText": "Ba mươi bảy tiếng đáp hòa thành một dải cực quang.",
+          "startSeconds": 129.474,
+          "endSeconds": 132.443,
+          "startFrame": 3884,
+          "endFrameExclusive": 3973
+        },
+        {
+          "line": 3,
+          "text": "Giáp vỡ. Băng Vương tan thành bụi tuyết!",
+          "spokenText": "Giáp vỡ. Băng Vương tan thành bụi tuyết!",
+          "startSeconds": 132.743,
+          "endSeconds": 135.828,
+          "startFrame": 3982,
+          "endFrameExclusive": 4075
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Đón cô",
+      "startSeconds": 138,
+      "endSeconds": 148,
+      "startFrame": 4140,
+      "endFrameExclusive": 4440,
+      "image": "scenes/S15.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Đúng giây cuối cùng, lồng pha lê vỡ tung!",
+          "spokenText": "Đúng giây cuối cùng, lồng pha lê vỡ tung!",
+          "startSeconds": 138.4,
+          "endSeconds": 141.519,
+          "startFrame": 4152,
+          "endFrameExclusive": 4246
+        },
+        {
+          "line": 2,
+          "text": "Chúng tôi căng lá cờ của Hoàng Trang, đón cô ngay giữa sân trường.",
+          "spokenText": "Chúng tôi căng lá cờ của Hoàng Trang, đón cô ngay giữa sân trường.",
+          "startSeconds": 141.819,
+          "endSeconds": 146.028,
+          "startFrame": 4255,
+          "endFrameExclusive": 4381
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Người thứ ba mươi tám",
+      "startSeconds": 148,
+      "endSeconds": 160,
+      "startFrame": 4440,
+      "endFrameExclusive": 4800,
+      "image": "scenes/S16.png",
+      "lineTimestamps": [
+        {
+          "line": 1,
+          "text": "Chuông Giáng sinh ngân khắp Đình Lập. Đến lượt chúng tôi điểm danh.",
+          "spokenText": "Chuông Giáng sinh ngân khắp Đình Lập. Đến lượt chúng tôi điểm danh.",
+          "startSeconds": 148.4,
+          "endSeconds": 152.284,
+          "startFrame": 4452,
+          "endFrameExclusive": 4569
+        },
+        {
+          "line": 2,
+          "text": "“Cô Mai!”",
+          "spokenText": "“Cô Mai!”",
+          "startSeconds": 152.584,
+          "endSeconds": 153.883,
+          "startFrame": 4578,
+          "endFrameExclusive": 4616
+        },
+        {
+          "line": 3,
+          "text": "Cô giơ tay, mắt đỏ hoe. “Có!”",
+          "spokenText": "Cô giơ tay, mắt đỏ hoe. “Có!”",
+          "startSeconds": 154.183,
+          "endSeconds": 157.462,
+          "startFrame": 4625,
+          "endFrameExclusive": 4724
+        }
+      ]
+    }
+  ],
+  "impactBeats": [
+    {
+      "id": "impact_01_christmas_bell",
+      "sceneId": "S01",
+      "timeSeconds": 0.0,
+      "frame": 0,
+      "kind": "bell",
+      "description": "A distant Christmas bell rings over the frozen schoolyard."
+    },
+    {
+      "id": "impact_02_frost_lock",
+      "sceneId": "S02",
+      "timeSeconds": 10.1,
+      "frame": 303,
+      "kind": "crack",
+      "description": "The ice cage locks with a crystal click."
+    },
+    {
+      "id": "impact_03_ice_king_reveal",
+      "sceneId": "S02",
+      "timeSeconds": 18.95,
+      "frame": 568,
+      "kind": "whoosh",
+      "description": "A dark cold swell announces the Ice King."
+    },
+    {
+      "id": "impact_04_flag_rally",
+      "sceneId": "S03",
+      "timeSeconds": 20.15,
+      "frame": 604,
+      "kind": "whoosh",
+      "description": "Hoàng Trang's flag snaps into the wind."
+    },
+    {
+      "id": "impact_05_gate_breach",
+      "sceneId": "S04",
+      "timeSeconds": 28.05,
+      "frame": 842,
+      "kind": "boom",
+      "description": "The first squad strikes the fortress gate."
+    },
+    {
+      "id": "impact_06_punch_breaks_wall",
+      "sceneId": "S05",
+      "timeSeconds": 41.3,
+      "frame": 1239,
+      "kind": "icebreak",
+      "description": "Mạnh Quân's punch shatters the ice wall."
+    },
+    {
+      "id": "impact_07_hailfall",
+      "sceneId": "S06",
+      "timeSeconds": 48.05,
+      "frame": 1442,
+      "kind": "shower",
+      "description": "A sharp ice-spike volley falls onto the bridge."
+    },
+    {
+      "id": "impact_08_aegis_lock",
+      "sceneId": "S06",
+      "timeSeconds": 53.8,
+      "frame": 1614,
+      "kind": "shield",
+      "description": "The second squad's shield closes."
+    },
+    {
+      "id": "impact_09_mirror_return",
+      "sceneId": "S07",
+      "timeSeconds": 58.1,
+      "frame": 1743,
+      "kind": "shield",
+      "description": "Quỳnh Châu's mirror sends the volley back."
+    },
+    {
+      "id": "impact_10_bridge_shear",
+      "sceneId": "S08",
+      "timeSeconds": 66.0,
+      "frame": 1980,
+      "kind": "icebreak",
+      "description": "The bridge snaps and drops away."
+    },
+    {
+      "id": "impact_11_rise_to_cage",
+      "sceneId": "S08",
+      "timeSeconds": 72.45,
+      "frame": 2174,
+      "kind": "whoosh",
+      "description": "The third squad surges upward through the blizzard."
+    },
+    {
+      "id": "impact_12_chain_cut",
+      "sceneId": "S09",
+      "timeSeconds": 76.3,
+      "frame": 2289,
+      "kind": "slash",
+      "description": "The crystal chain is cut in a single stroke."
+    },
+    {
+      "id": "impact_13_four_light_strands",
+      "sceneId": "S09",
+      "timeSeconds": 82.9,
+      "frame": 2487,
+      "kind": "sparkle",
+      "description": "Four luminous strands appear beneath the cage."
+    },
+    {
+      "id": "impact_14_clockwork_unlock",
+      "sceneId": "S10",
+      "timeSeconds": 86.1,
+      "frame": 2583,
+      "kind": "gears",
+      "description": "The clock mechanism begins to turn."
+    },
+    {
+      "id": "impact_15_final_pillar",
+      "sceneId": "S11",
+      "timeSeconds": 94.1,
+      "frame": 2823,
+      "kind": "icebreak",
+      "description": "The last frozen pillar breaks."
+    },
+    {
+      "id": "impact_16_clock_bell_windup",
+      "sceneId": "S11",
+      "timeSeconds": 96.15,
+      "frame": 2884,
+      "kind": "bell",
+      "description": "The hour bell gathers its first overtones."
+    },
+    {
+      "id": "impact_17_ice_king_strike",
+      "sceneId": "S12",
+      "timeSeconds": 98.05,
+      "frame": 2942,
+      "kind": "boom",
+      "description": "The Ice King strikes the schoolyard."
+    },
+    {
+      "id": "impact_18_class_falls",
+      "sceneId": "S12",
+      "timeSeconds": 102.65,
+      "frame": 3080,
+      "kind": "snow",
+      "description": "The class falls into the snow."
+    },
+    {
+      "id": "impact_19_teacher_knock_01",
+      "sceneId": "S13",
+      "timeSeconds": 119.15,
+      "frame": 3574,
+      "kind": "knock",
+      "description": "Cô Mai taps the cage."
+    },
+    {
+      "id": "impact_20_teacher_knock_02",
+      "sceneId": "S13",
+      "timeSeconds": 120.35,
+      "frame": 3610,
+      "kind": "knock",
+      "description": "Cô Mai taps the cage again."
+    },
+    {
+      "id": "impact_21_teacher_knock_03",
+      "sceneId": "S13",
+      "timeSeconds": 121.55,
+      "frame": 3646,
+      "kind": "knock",
+      "description": "Cô Mai's final steady tap."
+    },
+    {
+      "id": "impact_22_shared_reply",
+      "sceneId": "S14",
+      "timeSeconds": 128.0,
+      "frame": 3840,
+      "kind": "aurora",
+      "description": "Thirty-seven voices answer as one."
+    },
+    {
+      "id": "impact_23_ice_king_breaks",
+      "sceneId": "S14",
+      "timeSeconds": 131.6,
+      "frame": 3948,
+      "kind": "icebreak",
+      "description": "The Ice King's armor splinters."
+    },
+    {
+      "id": "impact_24_ice_king_dissolves",
+      "sceneId": "S14",
+      "timeSeconds": 135.6,
+      "frame": 4068,
+      "kind": "shower",
+      "description": "The Ice King dissolves into snow."
+    },
+    {
+      "id": "impact_25_cage_shatters",
+      "sceneId": "S15",
+      "timeSeconds": 138.12,
+      "frame": 4144,
+      "kind": "icebreak",
+      "description": "The crystal cage bursts open."
+    },
+    {
+      "id": "impact_26_catch_cue",
+      "sceneId": "S15",
+      "timeSeconds": 144.3,
+      "frame": 4329,
+      "kind": "whoosh",
+      "description": "A soft rising catch as the class brings Cô Mai home."
+    },
+    {
+      "id": "impact_27_christmas_bells_return",
+      "sceneId": "S16",
+      "timeSeconds": 148.1,
+      "frame": 4443,
+      "kind": "bellbright",
+      "description": "Warm Christmas bells return over Đình Lập."
+    },
+    {
+      "id": "impact_28_roll_call_finale",
+      "sceneId": "S16",
+      "timeSeconds": 154.1,
+      "frame": 4623,
+      "kind": "warmchime",
+      "description": "A small golden chime answers the class's final roll call."
+    }
+  ]
+}

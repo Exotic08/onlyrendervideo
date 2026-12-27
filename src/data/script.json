@@ -1,0 +1,140 @@
+{
+  "title": "Đại Chiến Băng Vương",
+  "language": "vi-VN",
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Tiếng đáp đóng băng",
+      "lines": [
+        "Đêm Giáng sinh, cô Mai điểm danh lớp 11A1.",
+        "Tiếng “Có!” cuối cùng bỗng đông cứng giữa sân trường."
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Năm phút trước nửa đêm",
+      "lines": [
+        "Băng Vương nhốt cô trong lồng pha lê trên đỉnh tháp đồng hồ.",
+        "Năm phút nữa, đúng nửa đêm, cô sẽ hóa băng."
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Lá cờ của Hoàng Trang",
+      "lines": [
+        "Hoàng Trang phất cờ.",
+        "“Bốn tổ, theo mình! Thiếu cô Mai, lớp mình chưa đủ!”"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Tổ Một · Góc ném",
+      "lines": [
+        "Tổ Một xông thẳng tới cổng thành.",
+        "Xuân Anh nhắm vết rạn trên tường, tính góc ném.",
+        "Bá Sơn tung Mạnh Quân lên cao!"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Một đòn mở cổng",
+      "lines": [
+        "Nắm đấm của Quân trúng ngay vết rạn.",
+        "Cổng vỡ, lộ ra cây cầu treo."
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Tổ Hai · Giữ cầu",
+      "lines": [
+        "Gai băng trút xuống như mưa.",
+        "Tổ Hai ghép khiên che kín mặt cầu.",
+        "Bảo Nam ghì chặt dây cáp sắp đứt."
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Gương phản đòn",
+      "lines": [
+        "Quỳnh Châu xoay gương.",
+        "Hàng trăm mũi băng bật ngược, ghim chặt áo choàng Băng Vương!"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Tổ Ba · Rơi lên trời",
+      "lines": [
+        "Cầu gãy! Trà My đảo ngược trọng lực.",
+        "Cả Tổ Ba rơi thẳng lên trời, ngang tầm lồng pha lê."
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Bốn sợi sáng",
+      "lines": [
+        "Thành Duy chém đứt xích. Chiếc lồng vẫn lơ lửng.",
+        "Trúc Linh phát hiện bốn sợi sáng nối xuống chân tháp."
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Tổ Bốn · Phá ấn",
+      "lines": [
+        "Tổ Bốn lần theo những sợi sáng, tìm thấy bốn trụ băng khóa cứng bánh răng.",
+        "Ba trụ đổ. Trụ cuối chẳng hề suy chuyển."
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Bánh răng thức giấc",
+      "lines": [
+        "Gia Huy dồn sức đấm vỡ trụ cuối.",
+        "Bánh răng chuyển động. Chuông sắp ngân…"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Mười giây cuối",
+      "lines": [
+        "Băng Vương giật rách áo choàng, giáng trượng xuống sân.",
+        "Cả lớp ngã gục trên tuyết.",
+        "Còn mười giây. Chẳng ai đứng nổi."
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Tiếng gọi quen thuộc",
+      "lines": [
+        "Cô Mai gõ ba nhịp lên thành lồng.",
+        "Rồi cô gọi, như mỗi sáng.",
+        "“11A1!”"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Cực quang",
+      "lines": [
+        "“Có!”",
+        "Ba mươi bảy tiếng đáp hòa thành một dải cực quang.",
+        "Giáp vỡ. Băng Vương tan thành bụi tuyết!"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Đón cô",
+      "lines": [
+        "Đúng giây cuối cùng, lồng pha lê vỡ tung!",
+        "Chúng tôi căng lá cờ của Hoàng Trang, đón cô ngay giữa sân trường."
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Người thứ ba mươi tám",
+      "lines": [
+        "Chuông Giáng sinh ngân khắp Đình Lập. Đến lượt chúng tôi điểm danh.",
+        "“Cô Mai!”",
+        "Cô giơ tay, mắt đỏ hoe. “Có!”"
+      ]
+    }
+  ]
+}

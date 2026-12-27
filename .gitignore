@@ -1,8 +1,16 @@
 node_modules/
 out/
 .local/
-.remotion/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
 .env*
+!.env.example
+.remotion/
+dist/
+build/
+coverage/
 tmp-*/
 *.tmp
 *.temp
