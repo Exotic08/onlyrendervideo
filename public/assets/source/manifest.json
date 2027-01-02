@@ -1,0 +1,646 @@
+{
+  "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+  "sourceDuration": 283.956825,
+  "sourcePicture": {
+    "width": 1916,
+    "height": 1080,
+    "fps": 60
+  },
+  "processing": "Non-destructive extraction; crop y=92,h=700 removes source black bars and burned karaoke. No retouching or generative replacements. Clips muted for separate original MP3 master.",
+  "stills": [
+    {
+      "id": "school-01",
+      "path": "assets/source/school-01.jpg",
+      "sourceTime": 2,
+      "description": "Main entrance and authentic red school sign",
+      "width": 1916,
+      "height": 700,
+      "bytes": 211740,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-02",
+      "path": "assets/source/school-02.jpg",
+      "sourceTime": 8,
+      "description": "Open gate, golden wrought iron, invitation into memory",
+      "width": 1916,
+      "height": 700,
+      "bytes": 177035,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-03",
+      "path": "assets/source/school-03.jpg",
+      "sourceTime": 16,
+      "description": "First view into sunlit entrance courtyard",
+      "width": 1916,
+      "height": 700,
+      "bytes": 173429,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-04",
+      "path": "assets/source/school-04.jpg",
+      "sourceTime": 22,
+      "description": "Wide quiet school forecourt with tree shadows",
+      "width": 1916,
+      "height": 700,
+      "bytes": 171295,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-05",
+      "path": "assets/source/school-05.jpg",
+      "sourceTime": 29,
+      "description": "Courtyard path between school blocks",
+      "width": 1916,
+      "height": 700,
+      "bytes": 177096,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-06",
+      "path": "assets/source/school-06.jpg",
+      "sourceTime": 36,
+      "description": "Trees and approach to main teaching block",
+      "width": 1916,
+      "height": 700,
+      "bytes": 191947,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-07",
+      "path": "assets/source/school-07.jpg",
+      "sourceTime": 44,
+      "description": "Main building revealed behind courtyard trees",
+      "width": 1916,
+      "height": 700,
+      "bytes": 172411,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-08",
+      "path": "assets/source/school-08.jpg",
+      "sourceTime": 52,
+      "description": "Courtyard panorama, cream architecture and blue sky",
+      "width": 1916,
+      "height": 700,
+      "bytes": 146475,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-09",
+      "path": "assets/source/school-09.jpg",
+      "sourceTime": 60,
+      "description": "Primary teaching block and long right wing",
+      "width": 1916,
+      "height": 700,
+      "bytes": 139865,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-10",
+      "path": "assets/source/school-10.jpg",
+      "sourceTime": 68,
+      "description": "Main facade with red national flag and clock",
+      "width": 1916,
+      "height": 700,
+      "bytes": 148800,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-11",
+      "path": "assets/source/school-11.jpg",
+      "sourceTime": 74,
+      "description": "Frontal school facade in warm sun",
+      "width": 1916,
+      "height": 700,
+      "bytes": 175244,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-12",
+      "path": "assets/source/school-12.jpg",
+      "sourceTime": 82,
+      "description": "Connecting school wings with bright clouds",
+      "width": 1916,
+      "height": 700,
+      "bytes": 128669,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-13",
+      "path": "assets/source/school-13.jpg",
+      "sourceTime": 88,
+      "description": "Wide main courtyard and right classroom wing",
+      "width": 1916,
+      "height": 700,
+      "bytes": 126568,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-14",
+      "path": "assets/source/school-14.jpg",
+      "sourceTime": 96,
+      "description": "Long classroom facade beneath dramatic clouds",
+      "width": 1916,
+      "height": 700,
+      "bytes": 205952,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-15",
+      "path": "assets/source/school-15.jpg",
+      "sourceTime": 102,
+      "description": "School block framed by a leafy courtyard tree",
+      "width": 1916,
+      "height": 700,
+      "bytes": 184278,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-16",
+      "path": "assets/source/school-16.jpg",
+      "sourceTime": 118,
+      "description": "Auditorium and sports ground against green hills",
+      "width": 1916,
+      "height": 700,
+      "bytes": 139816,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-17",
+      "path": "assets/source/school-17.jpg",
+      "sourceTime": 126,
+      "description": "Auditorium beside open field and tall classroom block",
+      "width": 1916,
+      "height": 700,
+      "bytes": 161763,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-18",
+      "path": "assets/source/school-18.jpg",
+      "sourceTime": 134,
+      "description": "Tall classroom building and grassy school field",
+      "width": 1916,
+      "height": 700,
+      "bytes": 236094,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-19",
+      "path": "assets/source/school-19.jpg",
+      "sourceTime": 142,
+      "description": "Classroom block framed by medicinal garden trees",
+      "width": 1916,
+      "height": 700,
+      "bytes": 232076,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-20",
+      "path": "assets/source/school-20.jpg",
+      "sourceTime": 150,
+      "description": "Newer four-storey classroom wing across grassy courtyard",
+      "width": 1916,
+      "height": 700,
+      "bytes": 127627,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-21",
+      "path": "assets/source/school-21.jpg",
+      "sourceTime": 158,
+      "description": "Architectural angle across school field",
+      "width": 1916,
+      "height": 700,
+      "bytes": 135748,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-22",
+      "path": "assets/source/school-22.jpg",
+      "sourceTime": 166,
+      "description": "Classroom tower and shaded courtyard trees",
+      "width": 1916,
+      "height": 700,
+      "bytes": 139388,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-23",
+      "path": "assets/source/school-23.jpg",
+      "sourceTime": 174,
+      "description": "Ground floor walkway leading into school courtyard",
+      "width": 1916,
+      "height": 700,
+      "bytes": 119170,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-24",
+      "path": "assets/source/school-24.jpg",
+      "sourceTime": 190,
+      "description": "Sports ground and assembly hall, broad school landscape",
+      "width": 1916,
+      "height": 700,
+      "bytes": 208662,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-25",
+      "path": "assets/source/school-25.jpg",
+      "sourceTime": 206,
+      "description": "School grounds, garden trees and low classroom block",
+      "width": 1916,
+      "height": 700,
+      "bytes": 186083,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-26",
+      "path": "assets/source/school-26.jpg",
+      "sourceTime": 214,
+      "description": "Assembly hall and warm yellow single-storey classroom row",
+      "width": 1916,
+      "height": 700,
+      "bytes": 159294,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-27",
+      "path": "assets/source/school-27.jpg",
+      "sourceTime": 222,
+      "description": "School medicinal garden, green plants against ochre wall",
+      "width": 1916,
+      "height": 700,
+      "bytes": 238203,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-28",
+      "path": "assets/source/school-28.jpg",
+      "sourceTime": 234,
+      "description": "Class 11 corridor with timber doors and notice board",
+      "width": 1916,
+      "height": 700,
+      "bytes": 102885,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-29",
+      "path": "assets/source/school-29.jpg",
+      "sourceTime": 240,
+      "description": "Long corridor, arched opening and warm morning light",
+      "width": 1916,
+      "height": 700,
+      "bytes": 79608,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-30",
+      "path": "assets/source/school-30.jpg",
+      "sourceTime": 248,
+      "description": "Classroom doorway, school notices and light-filled walkway",
+      "width": 1916,
+      "height": 700,
+      "bytes": 73516,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-31",
+      "path": "assets/source/school-31.jpg",
+      "sourceTime": 264,
+      "description": "Quiet corridor with warm red door and long perspective",
+      "width": 1916,
+      "height": 700,
+      "bytes": 141954,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    },
+    {
+      "id": "school-32",
+      "path": "assets/source/school-32.jpg",
+      "sourceTime": 280,
+      "description": "Final return through school gallery with sunlit trees",
+      "width": 1916,
+      "height": 700,
+      "bytes": 135710,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "id": "clip-01",
+      "path": "assets/source/clip-01.mp4",
+      "sourceStart": 2,
+      "duration": 8,
+      "description": "Gate opens into school memory",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 3896161,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0
+    },
+    {
+      "id": "clip-02",
+      "path": "assets/source/clip-02.mp4",
+      "sourceStart": 13,
+      "duration": 9,
+      "description": "Walk from entrance into courtyard",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 5784644,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 9.0
+    },
+    {
+      "id": "clip-03",
+      "path": "assets/source/clip-03.mp4",
+      "sourceStart": 78,
+      "duration": 8,
+      "description": "Pan across main courtyard and facade",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 2757051,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0
+    },
+    {
+      "id": "clip-04",
+      "path": "assets/source/clip-04.mp4",
+      "sourceStart": 96,
+      "duration": 8,
+      "description": "Tree canopy frames classroom building",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 3496561,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0
+    },
+    {
+      "id": "clip-05",
+      "path": "assets/source/clip-05.mp4",
+      "sourceStart": 112,
+      "duration": 8,
+      "description": "Auditorium and hills behind campus",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 2590772,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0
+    },
+    {
+      "id": "clip-06",
+      "path": "assets/source/clip-06.mp4",
+      "sourceStart": 150,
+      "duration": 8,
+      "description": "Classroom tower across grass field",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 2442132,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0
+    },
+    {
+      "id": "clip-07",
+      "path": "assets/source/clip-07.mp4",
+      "sourceStart": 234,
+      "duration": 8,
+      "description": "Quiet classroom corridor and doorway",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 3656837,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0
+    },
+    {
+      "id": "clip-08",
+      "path": "assets/source/clip-08.mp4",
+      "sourceStart": 260,
+      "duration": 9,
+      "description": "Return along warm classroom gallery",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 6125253,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 9.0
+    }
+  ]
+}

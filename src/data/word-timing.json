@@ -1,0 +1,2989 @@
+{
+  "fps": 30,
+  "durationSec": 283.904,
+  "totalFrames": 8518,
+  "language": "vi",
+  "alignmentMethod": "user-video-caption-ground-truth + faster-whisper-small-known-token-DTW + contextual/acoustic-onset-calibration",
+  "phrases": [
+    {
+      "id": "inst-01",
+      "sceneId": "scene-01",
+      "type": "instrumental",
+      "text": "",
+      "startFrame": 0,
+      "endFrame": 810,
+      "words": []
+    },
+    {
+      "id": "p01",
+      "sceneId": "scene-02",
+      "type": "vocalise",
+      "text": "",
+      "startFrame": 810,
+      "endFrame": 1016,
+      "words": [],
+      "sourceText": "Ơ"
+    },
+    {
+      "id": "p02",
+      "sceneId": "scene-03",
+      "type": "vocal",
+      "text": "Mái trường thân yêu ơ ơi",
+      "startFrame": 1016,
+      "endFrame": 1178,
+      "words": [
+        {
+          "word": "Mái",
+          "startFrame": 1016,
+          "endFrame": 1067,
+          "emphasis": 0.298
+        },
+        {
+          "word": "trường",
+          "startFrame": 1067,
+          "endFrame": 1081,
+          "emphasis": 0.517
+        },
+        {
+          "word": "thân",
+          "startFrame": 1081,
+          "endFrame": 1096,
+          "emphasis": 0.564
+        },
+        {
+          "word": "yêu",
+          "startFrame": 1096,
+          "endFrame": 1110,
+          "emphasis": 0.655
+        },
+        {
+          "word": "ơ",
+          "startFrame": 1110,
+          "endFrame": 1163,
+          "emphasis": 0.522
+        },
+        {
+          "word": "ơi",
+          "startFrame": 1163,
+          "endFrame": 1178,
+          "emphasis": 0.202
+        }
+      ]
+    },
+    {
+      "id": "p03",
+      "sceneId": "scene-03",
+      "type": "vocal",
+      "text": "Đã mấy mươi năm rồi",
+      "startFrame": 1221,
+      "endFrame": 1283,
+      "words": [
+        {
+          "word": "Đã",
+          "startFrame": 1221,
+          "endFrame": 1228,
+          "emphasis": 0.253
+        },
+        {
+          "word": "mấy",
+          "startFrame": 1228,
+          "endFrame": 1243,
+          "emphasis": 0.343
+        },
+        {
+          "word": "mươi",
+          "startFrame": 1243,
+          "endFrame": 1255,
+          "emphasis": 0.204
+        },
+        {
+          "word": "năm",
+          "startFrame": 1255,
+          "endFrame": 1264,
+          "emphasis": 0.2
+        },
+        {
+          "word": "rồi",
+          "startFrame": 1264,
+          "endFrame": 1283,
+          "emphasis": 0.2
+        }
+      ]
+    },
+    {
+      "id": "p04",
+      "sceneId": "scene-04",
+      "type": "vocal",
+      "text": "Trường trung học phổ thông Đình Lập",
+      "startFrame": 1298,
+      "endFrame": 1426,
+      "words": [
+        {
+          "word": "Trường",
+          "startFrame": 1298,
+          "endFrame": 1310,
+          "emphasis": 0.215
+        },
+        {
+          "word": "trung",
+          "startFrame": 1310,
+          "endFrame": 1325,
+          "emphasis": 0.208
+        },
+        {
+          "word": "học",
+          "startFrame": 1325,
+          "endFrame": 1333,
+          "emphasis": 0.2
+        },
+        {
+          "word": "phổ",
+          "startFrame": 1333,
+          "endFrame": 1351,
+          "emphasis": 0.2
+        },
+        {
+          "word": "thông",
+          "startFrame": 1351,
+          "endFrame": 1366,
+          "emphasis": 0.368
+        },
+        {
+          "word": "Đình",
+          "startFrame": 1366,
+          "endFrame": 1378,
+          "emphasis": 0.275
+        },
+        {
+          "word": "Lập",
+          "startFrame": 1378,
+          "endFrame": 1426,
+          "emphasis": 0.272
+        }
+      ]
+    },
+    {
+      "id": "p05",
+      "sceneId": "scene-04",
+      "type": "vocal",
+      "text": "Trải qua năm tháng đầy gian khó",
+      "startFrame": 1441,
+      "endFrame": 1561,
+      "words": [
+        {
+          "word": "Trải",
+          "startFrame": 1441,
+          "endFrame": 1475,
+          "emphasis": 0.281
+        },
+        {
+          "word": "qua",
+          "startFrame": 1475,
+          "endFrame": 1499,
+          "emphasis": 0.2
+        },
+        {
+          "word": "năm",
+          "startFrame": 1499,
+          "endFrame": 1507,
+          "emphasis": 0.352
+        },
+        {
+          "word": "tháng",
+          "startFrame": 1507,
+          "endFrame": 1517,
+          "emphasis": 0.2
+        },
+        {
+          "word": "đầy",
+          "startFrame": 1517,
+          "endFrame": 1531,
+          "emphasis": 0.225
+        },
+        {
+          "word": "gian",
+          "startFrame": 1531,
+          "endFrame": 1541,
+          "emphasis": 0.43
+        },
+        {
+          "word": "khó",
+          "startFrame": 1541,
+          "endFrame": 1561,
+          "emphasis": 0.2
+        }
+      ]
+    },
+    {
+      "id": "p06",
+      "sceneId": "scene-04",
+      "type": "vocal",
+      "text": "Kỷ niệm từ Nà Tàng",
+      "startFrame": 1588,
+      "endFrame": 1669,
+      "words": [
+        {
+          "word": "Kỷ",
+          "startFrame": 1588,
+          "endFrame": 1622,
+          "emphasis": 0.234
+        },
+        {
+          "word": "niệm",
+          "startFrame": 1622,
+          "endFrame": 1639,
+          "emphasis": 0.2
+        },
+        {
+          "word": "từ",
+          "startFrame": 1639,
+          "endFrame": 1647,
+          "emphasis": 0.2
+        },
+        {
+          "word": "Nà",
+          "startFrame": 1647,
+          "endFrame": 1656,
+          "emphasis": 0.2
+        },
+        {
+          "word": "Tàng",
+          "startFrame": 1656,
+          "endFrame": 1669,
+          "emphasis": 0.2
+        }
+      ]
+    },
+    {
+      "id": "p07",
+      "sceneId": "scene-05",
+      "type": "vocal",
+      "text": "Tuổi xanh mái trường yêu dấu thiết tha",
+      "startFrame": 1697,
+      "endFrame": 1809,
+      "words": [
+        {
+          "word": "Tuổi",
+          "startFrame": 1697,
+          "endFrame": 1707,
+          "emphasis": 0.343
+        },
+        {
+          "word": "xanh",
+          "startFrame": 1707,
+          "endFrame": 1721,
+          "emphasis": 0.275
+        },
+        {
+          "word": "mái",
+          "startFrame": 1721,
+          "endFrame": 1736,
+          "emphasis": 0.245
+        },
+        {
+          "word": "trường",
+          "startFrame": 1736,
+          "endFrame": 1751,
+          "emphasis": 0.263
+        },
+        {
+          "word": "yêu",
+          "startFrame": 1751,
+          "endFrame": 1759,
+          "emphasis": 0.2
+        },
+        {
+          "word": "dấu",
+          "startFrame": 1759,
+          "endFrame": 1780,
+          "emphasis": 0.303
+        },
+        {
+          "word": "thiết",
+          "startFrame": 1780,
+          "endFrame": 1795,
+          "emphasis": 0.352
+        },
+        {
+          "word": "tha",
+          "startFrame": 1795,
+          "endFrame": 1809,
+          "emphasis": 0.231
+        }
+      ]
+    },
+    {
+      "id": "p08",
+      "sceneId": "scene-05",
+      "type": "vocal",
+      "text": "Vinh quang và niềm tự hào với bao thế hệ",
+      "startFrame": 1848,
+      "endFrame": 2051,
+      "words": [
+        {
+          "word": "Vinh",
+          "startFrame": 1848,
+          "endFrame": 1863,
+          "emphasis": 0.355
+        },
+        {
+          "word": "quang",
+          "startFrame": 1863,
+          "endFrame": 1911,
+          "emphasis": 0.488
+        },
+        {
+          "word": "và",
+          "startFrame": 1911,
+          "endFrame": 1921,
+          "emphasis": 0.374
+        },
+        {
+          "word": "niềm",
+          "startFrame": 1921,
+          "endFrame": 1940,
+          "emphasis": 0.273
+        },
+        {
+          "word": "tự",
+          "startFrame": 1940,
+          "endFrame": 1954,
+          "emphasis": 0.2
+        },
+        {
+          "word": "hào",
+          "startFrame": 1954,
+          "endFrame": 1984,
+          "emphasis": 0.348
+        },
+        {
+          "word": "với",
+          "startFrame": 1984,
+          "endFrame": 2003,
+          "emphasis": 0.2
+        },
+        {
+          "word": "bao",
+          "startFrame": 2003,
+          "endFrame": 2019,
+          "emphasis": 0.358
+        },
+        {
+          "word": "thế",
+          "startFrame": 2019,
+          "endFrame": 2038,
+          "emphasis": 0.4
+        },
+        {
+          "word": "hệ",
+          "startFrame": 2038,
+          "endFrame": 2051,
+          "emphasis": 0.271
+        }
+      ]
+    },
+    {
+      "id": "p09",
+      "sceneId": "scene-05",
+      "type": "vocal",
+      "text": "Thầy trò đắp xây mái trường",
+      "startFrame": 2079,
+      "endFrame": 2166,
+      "words": [
+        {
+          "word": "Thầy",
+          "startFrame": 2079,
+          "endFrame": 2090,
+          "emphasis": 0.278
+        },
+        {
+          "word": "trò",
+          "startFrame": 2090,
+          "endFrame": 2103,
+          "emphasis": 0.339
+        },
+        {
+          "word": "đắp",
+          "startFrame": 2103,
+          "endFrame": 2113,
+          "emphasis": 0.507
+        },
+        {
+          "word": "xây",
+          "startFrame": 2113,
+          "endFrame": 2129,
+          "emphasis": 0.421
+        },
+        {
+          "word": "mái",
+          "startFrame": 2129,
+          "endFrame": 2144,
+          "emphasis": 0.545
+        },
+        {
+          "word": "trường",
+          "startFrame": 2144,
+          "endFrame": 2166,
+          "emphasis": 0.246
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "sceneId": "scene-06",
+      "type": "vocalise",
+      "text": "",
+      "startFrame": 2166,
+      "endFrame": 2340,
+      "words": [],
+      "sourceText": "Ơ hơ hờ hơ"
+    },
+    {
+      "id": "inst-02",
+      "sceneId": "scene-06",
+      "type": "instrumental",
+      "text": "",
+      "startFrame": 2340,
+      "endFrame": 2618,
+      "words": []
+    },
+    {
+      "id": "p11",
+      "sceneId": "scene-07",
+      "type": "vocal",
+      "text": "Trường học nuôi dưỡng tri thức tâm hồn của ta",
+      "startFrame": 2618,
+      "endFrame": 2750,
+      "words": [
+        {
+          "word": "Trường",
+          "startFrame": 2618,
+          "endFrame": 2622,
+          "emphasis": 0.355
+        },
+        {
+          "word": "học",
+          "startFrame": 2622,
+          "endFrame": 2629,
+          "emphasis": 0.225
+        },
+        {
+          "word": "nuôi",
+          "startFrame": 2629,
+          "endFrame": 2633,
+          "emphasis": 0.423
+        },
+        {
+          "word": "dưỡng",
+          "startFrame": 2633,
+          "endFrame": 2644,
+          "emphasis": 0.576
+        },
+        {
+          "word": "tri",
+          "startFrame": 2644,
+          "endFrame": 2652,
+          "emphasis": 0.5
+        },
+        {
+          "word": "thức",
+          "startFrame": 2652,
+          "endFrame": 2665,
+          "emphasis": 0.498
+        },
+        {
+          "word": "tâm",
+          "startFrame": 2665,
+          "endFrame": 2676,
+          "emphasis": 0.412
+        },
+        {
+          "word": "hồn",
+          "startFrame": 2676,
+          "endFrame": 2687,
+          "emphasis": 0.392
+        },
+        {
+          "word": "của",
+          "startFrame": 2687,
+          "endFrame": 2696,
+          "emphasis": 0.231
+        },
+        {
+          "word": "ta",
+          "startFrame": 2696,
+          "endFrame": 2750,
+          "emphasis": 0.473
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "sceneId": "scene-07",
+      "type": "vocal",
+      "text": "Tình thầy cô giáo vẫn đong đầy mãi không hề vơi",
+      "startFrame": 2771,
+      "endFrame": 2920,
+      "words": [
+        {
+          "word": "Tình",
+          "startFrame": 2771,
+          "endFrame": 2789,
+          "emphasis": 0.453
+        },
+        {
+          "word": "thầy",
+          "startFrame": 2789,
+          "endFrame": 2794,
+          "emphasis": 0.444
+        },
+        {
+          "word": "cô",
+          "startFrame": 2794,
+          "endFrame": 2799,
+          "emphasis": 0.39
+        },
+        {
+          "word": "giáo",
+          "startFrame": 2799,
+          "endFrame": 2812,
+          "emphasis": 0.557
+        },
+        {
+          "word": "vẫn",
+          "startFrame": 2812,
+          "endFrame": 2818,
+          "emphasis": 0.337
+        },
+        {
+          "word": "đong",
+          "startFrame": 2818,
+          "endFrame": 2824,
+          "emphasis": 0.281
+        },
+        {
+          "word": "đầy",
+          "startFrame": 2824,
+          "endFrame": 2833,
+          "emphasis": 0.2
+        },
+        {
+          "word": "mãi",
+          "startFrame": 2833,
+          "endFrame": 2843,
+          "emphasis": 0.328
+        },
+        {
+          "word": "không",
+          "startFrame": 2843,
+          "endFrame": 2851,
+          "emphasis": 0.243
+        },
+        {
+          "word": "hề",
+          "startFrame": 2851,
+          "endFrame": 2865,
+          "emphasis": 0.2
+        },
+        {
+          "word": "vơi",
+          "startFrame": 2865,
+          "endFrame": 2920,
+          "emphasis": 0.319
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "sceneId": "scene-08",
+      "type": "vocal",
+      "text": "Một mùa xuân mới đang đến mái trường đổi thay",
+      "startFrame": 2953,
+      "endFrame": 3049,
+      "words": [
+        {
+          "word": "Một",
+          "startFrame": 2953,
+          "endFrame": 2956,
+          "emphasis": 0.312
+        },
+        {
+          "word": "mùa",
+          "startFrame": 2956,
+          "endFrame": 2960,
+          "emphasis": 0.336
+        },
+        {
+          "word": "xuân",
+          "startFrame": 2960,
+          "endFrame": 2968,
+          "emphasis": 0.376
+        },
+        {
+          "word": "mới",
+          "startFrame": 2968,
+          "endFrame": 2978,
+          "emphasis": 0.527
+        },
+        {
+          "word": "đang",
+          "startFrame": 2978,
+          "endFrame": 2989,
+          "emphasis": 0.513
+        },
+        {
+          "word": "đến",
+          "startFrame": 2989,
+          "endFrame": 2999,
+          "emphasis": 0.494
+        },
+        {
+          "word": "mái",
+          "startFrame": 2999,
+          "endFrame": 3011,
+          "emphasis": 0.36
+        },
+        {
+          "word": "trường",
+          "startFrame": 3011,
+          "endFrame": 3021,
+          "emphasis": 0.361
+        },
+        {
+          "word": "đổi",
+          "startFrame": 3021,
+          "endFrame": 3031,
+          "emphasis": 0.322
+        },
+        {
+          "word": "thay",
+          "startFrame": 3031,
+          "endFrame": 3049,
+          "emphasis": 0.286
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "sceneId": "scene-08",
+      "type": "vocal",
+      "text": "Kìa bình minh chiếu khắp non ngàn với bao niềm tin",
+      "startFrame": 3103,
+      "endFrame": 3233,
+      "words": [
+        {
+          "word": "Kìa",
+          "startFrame": 3103,
+          "endFrame": 3123,
+          "emphasis": 0.254
+        },
+        {
+          "word": "bình",
+          "startFrame": 3123,
+          "endFrame": 3130,
+          "emphasis": 0.301
+        },
+        {
+          "word": "minh",
+          "startFrame": 3130,
+          "endFrame": 3137,
+          "emphasis": 0.237
+        },
+        {
+          "word": "chiếu",
+          "startFrame": 3137,
+          "endFrame": 3146,
+          "emphasis": 0.378
+        },
+        {
+          "word": "khắp",
+          "startFrame": 3146,
+          "endFrame": 3154,
+          "emphasis": 0.429
+        },
+        {
+          "word": "non",
+          "startFrame": 3154,
+          "endFrame": 3161,
+          "emphasis": 0.208
+        },
+        {
+          "word": "ngàn",
+          "startFrame": 3161,
+          "endFrame": 3169,
+          "emphasis": 0.278
+        },
+        {
+          "word": "với",
+          "startFrame": 3169,
+          "endFrame": 3175,
+          "emphasis": 0.273
+        },
+        {
+          "word": "bao",
+          "startFrame": 3175,
+          "endFrame": 3187,
+          "emphasis": 0.339
+        },
+        {
+          "word": "niềm",
+          "startFrame": 3187,
+          "endFrame": 3202,
+          "emphasis": 0.265
+        },
+        {
+          "word": "tin",
+          "startFrame": 3202,
+          "endFrame": 3233,
+          "emphasis": 0.465
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "sceneId": "scene-08",
+      "type": "vocal",
+      "text": "Trường Trung học phổ thông Đình Lập",
+      "startFrame": 3265,
+      "endFrame": 3334,
+      "words": [
+        {
+          "word": "Trường",
+          "startFrame": 3265,
+          "endFrame": 3273,
+          "emphasis": 0.715
+        },
+        {
+          "word": "Trung",
+          "startFrame": 3273,
+          "endFrame": 3278,
+          "emphasis": 0.649
+        },
+        {
+          "word": "học",
+          "startFrame": 3278,
+          "endFrame": 3290,
+          "emphasis": 0.423
+        },
+        {
+          "word": "phổ",
+          "startFrame": 3290,
+          "endFrame": 3304,
+          "emphasis": 0.555
+        },
+        {
+          "word": "thông",
+          "startFrame": 3304,
+          "endFrame": 3314,
+          "emphasis": 0.588
+        },
+        {
+          "word": "Đình",
+          "startFrame": 3314,
+          "endFrame": 3323,
+          "emphasis": 0.569
+        },
+        {
+          "word": "Lập",
+          "startFrame": 3323,
+          "endFrame": 3334,
+          "emphasis": 0.698
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "sceneId": "scene-09",
+      "type": "vocal",
+      "text": "Nay đang trên con đường rộng mở",
+      "startFrame": 3352,
+      "endFrame": 3421,
+      "words": [
+        {
+          "word": "Nay",
+          "startFrame": 3352,
+          "endFrame": 3355,
+          "emphasis": 0.42
+        },
+        {
+          "word": "đang",
+          "startFrame": 3355,
+          "endFrame": 3364,
+          "emphasis": 0.718
+        },
+        {
+          "word": "trên",
+          "startFrame": 3364,
+          "endFrame": 3377,
+          "emphasis": 0.439
+        },
+        {
+          "word": "con",
+          "startFrame": 3377,
+          "endFrame": 3384,
+          "emphasis": 0.46
+        },
+        {
+          "word": "đường",
+          "startFrame": 3384,
+          "endFrame": 3397,
+          "emphasis": 0.269
+        },
+        {
+          "word": "rộng",
+          "startFrame": 3397,
+          "endFrame": 3409,
+          "emphasis": 0.264
+        },
+        {
+          "word": "mở",
+          "startFrame": 3409,
+          "endFrame": 3421,
+          "emphasis": 0.213
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "sceneId": "scene-09",
+      "type": "vocal",
+      "text": "Hăng say sức trẻ tuổi xuân",
+      "startFrame": 3433,
+      "endFrame": 3502,
+      "words": [
+        {
+          "word": "Hăng",
+          "startFrame": 3433,
+          "endFrame": 3438,
+          "emphasis": 0.292
+        },
+        {
+          "word": "say",
+          "startFrame": 3438,
+          "endFrame": 3450,
+          "emphasis": 0.394
+        },
+        {
+          "word": "sức",
+          "startFrame": 3450,
+          "endFrame": 3469,
+          "emphasis": 0.302
+        },
+        {
+          "word": "trẻ",
+          "startFrame": 3469,
+          "endFrame": 3483,
+          "emphasis": 0.372
+        },
+        {
+          "word": "tuổi",
+          "startFrame": 3483,
+          "endFrame": 3491,
+          "emphasis": 0.237
+        },
+        {
+          "word": "xuân",
+          "startFrame": 3491,
+          "endFrame": 3502,
+          "emphasis": 0.262
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "sceneId": "scene-09",
+      "type": "vocal",
+      "text": "Tô thêm những trang truyền thống",
+      "startFrame": 3517,
+      "endFrame": 3589,
+      "words": [
+        {
+          "word": "Tô",
+          "startFrame": 3517,
+          "endFrame": 3524,
+          "emphasis": 0.522
+        },
+        {
+          "word": "thêm",
+          "startFrame": 3524,
+          "endFrame": 3545,
+          "emphasis": 0.455
+        },
+        {
+          "word": "những",
+          "startFrame": 3545,
+          "endFrame": 3551,
+          "emphasis": 0.414
+        },
+        {
+          "word": "trang",
+          "startFrame": 3551,
+          "endFrame": 3565,
+          "emphasis": 0.448
+        },
+        {
+          "word": "truyền",
+          "startFrame": 3565,
+          "endFrame": 3576,
+          "emphasis": 0.437
+        },
+        {
+          "word": "thống",
+          "startFrame": 3576,
+          "endFrame": 3589,
+          "emphasis": 0.443
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "sceneId": "scene-09",
+      "type": "vocal",
+      "text": "Vươn lên những tầm cao mới",
+      "startFrame": 3600,
+      "endFrame": 3673,
+      "words": [
+        {
+          "word": "Vươn",
+          "startFrame": 3600,
+          "endFrame": 3611,
+          "emphasis": 0.437
+        },
+        {
+          "word": "lên",
+          "startFrame": 3611,
+          "endFrame": 3620,
+          "emphasis": 0.785
+        },
+        {
+          "word": "những",
+          "startFrame": 3620,
+          "endFrame": 3635,
+          "emphasis": 0.405
+        },
+        {
+          "word": "tầm",
+          "startFrame": 3635,
+          "endFrame": 3650,
+          "emphasis": 0.693
+        },
+        {
+          "word": "cao",
+          "startFrame": 3650,
+          "endFrame": 3664,
+          "emphasis": 0.435
+        },
+        {
+          "word": "mới",
+          "startFrame": 3664,
+          "endFrame": 3673,
+          "emphasis": 0.605
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "sceneId": "scene-10",
+      "type": "vocal",
+      "text": "Tương lai tươi đẹp đang chờ đàn em đắp xây",
+      "startFrame": 3726,
+      "endFrame": 3839,
+      "words": [
+        {
+          "word": "Tương",
+          "startFrame": 3726,
+          "endFrame": 3749,
+          "emphasis": 0.341
+        },
+        {
+          "word": "lai",
+          "startFrame": 3749,
+          "endFrame": 3757,
+          "emphasis": 0.629
+        },
+        {
+          "word": "tươi",
+          "startFrame": 3757,
+          "endFrame": 3764,
+          "emphasis": 0.571
+        },
+        {
+          "word": "đẹp",
+          "startFrame": 3764,
+          "endFrame": 3776,
+          "emphasis": 0.56
+        },
+        {
+          "word": "đang",
+          "startFrame": 3776,
+          "endFrame": 3781,
+          "emphasis": 0.703
+        },
+        {
+          "word": "chờ",
+          "startFrame": 3781,
+          "endFrame": 3794,
+          "emphasis": 0.45
+        },
+        {
+          "word": "đàn",
+          "startFrame": 3794,
+          "endFrame": 3806,
+          "emphasis": 0.469
+        },
+        {
+          "word": "em",
+          "startFrame": 3806,
+          "endFrame": 3813,
+          "emphasis": 0.638
+        },
+        {
+          "word": "đắp",
+          "startFrame": 3813,
+          "endFrame": 3824,
+          "emphasis": 0.732
+        },
+        {
+          "word": "xây",
+          "startFrame": 3824,
+          "endFrame": 3839,
+          "emphasis": 0.547
+        }
+      ]
+    },
+    {
+      "id": "p21",
+      "sceneId": "scene-10",
+      "type": "vocal",
+      "text": "Hãy gắng lên nào ta cùng gắng công thầy trò",
+      "startFrame": 3861,
+      "endFrame": 3966,
+      "words": [
+        {
+          "word": "Hãy",
+          "startFrame": 3861,
+          "endFrame": 3875,
+          "emphasis": 0.2
+        },
+        {
+          "word": "gắng",
+          "startFrame": 3875,
+          "endFrame": 3880,
+          "emphasis": 0.544
+        },
+        {
+          "word": "lên",
+          "startFrame": 3880,
+          "endFrame": 3886,
+          "emphasis": 0.62
+        },
+        {
+          "word": "nào",
+          "startFrame": 3886,
+          "endFrame": 3897,
+          "emphasis": 0.442
+        },
+        {
+          "word": "ta",
+          "startFrame": 3897,
+          "endFrame": 3909,
+          "emphasis": 0.685
+        },
+        {
+          "word": "cùng",
+          "startFrame": 3909,
+          "endFrame": 3917,
+          "emphasis": 0.358
+        },
+        {
+          "word": "gắng",
+          "startFrame": 3917,
+          "endFrame": 3929,
+          "emphasis": 0.423
+        },
+        {
+          "word": "công",
+          "startFrame": 3929,
+          "endFrame": 3938,
+          "emphasis": 0.431
+        },
+        {
+          "word": "thầy",
+          "startFrame": 3938,
+          "endFrame": 3952,
+          "emphasis": 0.506
+        },
+        {
+          "word": "trò",
+          "startFrame": 3952,
+          "endFrame": 3966,
+          "emphasis": 0.252
+        }
+      ]
+    },
+    {
+      "id": "p22",
+      "sceneId": "scene-10",
+      "type": "vocal",
+      "text": "Tíu tít sân trường tiếng cười rộn ràng",
+      "startFrame": 3998,
+      "endFrame": 4072,
+      "words": [
+        {
+          "word": "Tíu",
+          "startFrame": 3998,
+          "endFrame": 4003,
+          "emphasis": 0.44
+        },
+        {
+          "word": "tít",
+          "startFrame": 4003,
+          "endFrame": 4006,
+          "emphasis": 0.465
+        },
+        {
+          "word": "sân",
+          "startFrame": 4006,
+          "endFrame": 4013,
+          "emphasis": 0.796
+        },
+        {
+          "word": "trường",
+          "startFrame": 4013,
+          "endFrame": 4025,
+          "emphasis": 0.427
+        },
+        {
+          "word": "tiếng",
+          "startFrame": 4025,
+          "endFrame": 4036,
+          "emphasis": 0.536
+        },
+        {
+          "word": "cười",
+          "startFrame": 4036,
+          "endFrame": 4046,
+          "emphasis": 0.384
+        },
+        {
+          "word": "rộn",
+          "startFrame": 4046,
+          "endFrame": 4059,
+          "emphasis": 0.378
+        },
+        {
+          "word": "ràng",
+          "startFrame": 4059,
+          "endFrame": 4072,
+          "emphasis": 0.525
+        }
+      ]
+    },
+    {
+      "id": "p23",
+      "sceneId": "scene-11",
+      "type": "vocal",
+      "text": "Dạt dào niềm vui ngỡ mùa xuân đến",
+      "startFrame": 4084,
+      "endFrame": 4180,
+      "words": [
+        {
+          "word": "Dạt",
+          "startFrame": 4084,
+          "endFrame": 4090,
+          "emphasis": 0.261
+        },
+        {
+          "word": "dào",
+          "startFrame": 4090,
+          "endFrame": 4108,
+          "emphasis": 0.476
+        },
+        {
+          "word": "niềm",
+          "startFrame": 4108,
+          "endFrame": 4121,
+          "emphasis": 0.489
+        },
+        {
+          "word": "vui",
+          "startFrame": 4121,
+          "endFrame": 4132,
+          "emphasis": 0.374
+        },
+        {
+          "word": "ngỡ",
+          "startFrame": 4132,
+          "endFrame": 4141,
+          "emphasis": 0.709
+        },
+        {
+          "word": "mùa",
+          "startFrame": 4141,
+          "endFrame": 4154,
+          "emphasis": 0.649
+        },
+        {
+          "word": "xuân",
+          "startFrame": 4154,
+          "endFrame": 4162,
+          "emphasis": 0.565
+        },
+        {
+          "word": "đến",
+          "startFrame": 4162,
+          "endFrame": 4180,
+          "emphasis": 0.569
+        }
+      ]
+    },
+    {
+      "id": "p24",
+      "sceneId": "scene-11",
+      "type": "vocal",
+      "text": "Mái trường thân yêu như bừng sáng núi rừng",
+      "startFrame": 4219,
+      "endFrame": 4306,
+      "words": [
+        {
+          "word": "Mái",
+          "startFrame": 4219,
+          "endFrame": 4224,
+          "emphasis": 0.802
+        },
+        {
+          "word": "trường",
+          "startFrame": 4224,
+          "endFrame": 4235,
+          "emphasis": 0.764
+        },
+        {
+          "word": "thân",
+          "startFrame": 4235,
+          "endFrame": 4246,
+          "emphasis": 0.933
+        },
+        {
+          "word": "yêu",
+          "startFrame": 4246,
+          "endFrame": 4253,
+          "emphasis": 0.513
+        },
+        {
+          "word": "như",
+          "startFrame": 4253,
+          "endFrame": 4261,
+          "emphasis": 0.409
+        },
+        {
+          "word": "bừng",
+          "startFrame": 4261,
+          "endFrame": 4268,
+          "emphasis": 0.596
+        },
+        {
+          "word": "sáng",
+          "startFrame": 4268,
+          "endFrame": 4278,
+          "emphasis": 0.893
+        },
+        {
+          "word": "núi",
+          "startFrame": 4278,
+          "endFrame": 4288,
+          "emphasis": 0.54
+        },
+        {
+          "word": "rừng",
+          "startFrame": 4288,
+          "endFrame": 4306,
+          "emphasis": 0.595
+        }
+      ]
+    },
+    {
+      "id": "p25",
+      "sceneId": "scene-11",
+      "type": "vocal",
+      "text": "Hôm nay vui tưng bừng đón mừng kỷ niệm",
+      "startFrame": 4333,
+      "endFrame": 4442,
+      "words": [
+        {
+          "word": "Hôm",
+          "startFrame": 4333,
+          "endFrame": 4338,
+          "emphasis": 0.727
+        },
+        {
+          "word": "nay",
+          "startFrame": 4338,
+          "endFrame": 4349,
+          "emphasis": 0.64
+        },
+        {
+          "word": "vui",
+          "startFrame": 4349,
+          "endFrame": 4360,
+          "emphasis": 0.534
+        },
+        {
+          "word": "tưng",
+          "startFrame": 4360,
+          "endFrame": 4370,
+          "emphasis": 0.577
+        },
+        {
+          "word": "bừng",
+          "startFrame": 4370,
+          "endFrame": 4380,
+          "emphasis": 0.435
+        },
+        {
+          "word": "đón",
+          "startFrame": 4380,
+          "endFrame": 4391,
+          "emphasis": 0.581
+        },
+        {
+          "word": "mừng",
+          "startFrame": 4391,
+          "endFrame": 4405,
+          "emphasis": 0.214
+        },
+        {
+          "word": "kỷ",
+          "startFrame": 4405,
+          "endFrame": 4414,
+          "emphasis": 0.225
+        },
+        {
+          "word": "niệm",
+          "startFrame": 4414,
+          "endFrame": 4442,
+          "emphasis": 0.42
+        }
+      ]
+    },
+    {
+      "id": "p26",
+      "sceneId": "scene-11",
+      "type": "vocal",
+      "text": "Nhìn về hướng tương lai",
+      "startFrame": 4460,
+      "endFrame": 4517,
+      "words": [
+        {
+          "word": "Nhìn",
+          "startFrame": 4460,
+          "endFrame": 4465,
+          "emphasis": 0.386
+        },
+        {
+          "word": "về",
+          "startFrame": 4465,
+          "endFrame": 4474,
+          "emphasis": 0.526
+        },
+        {
+          "word": "hướng",
+          "startFrame": 4474,
+          "endFrame": 4487,
+          "emphasis": 0.666
+        },
+        {
+          "word": "tương",
+          "startFrame": 4487,
+          "endFrame": 4496,
+          "emphasis": 0.574
+        },
+        {
+          "word": "lai",
+          "startFrame": 4496,
+          "endFrame": 4517,
+          "emphasis": 0.666
+        }
+      ]
+    },
+    {
+      "id": "p27",
+      "sceneId": "scene-12",
+      "type": "vocal",
+      "text": "Với niềm tin ở ngày mai tươi sáng",
+      "startFrame": 4521,
+      "endFrame": 4657,
+      "words": [
+        {
+          "word": "Với",
+          "startFrame": 4521,
+          "endFrame": 4528,
+          "emphasis": 0.903
+        },
+        {
+          "word": "niềm",
+          "startFrame": 4528,
+          "endFrame": 4540,
+          "emphasis": 0.764
+        },
+        {
+          "word": "tin",
+          "startFrame": 4540,
+          "endFrame": 4552,
+          "emphasis": 0.542
+        },
+        {
+          "word": "ở",
+          "startFrame": 4552,
+          "endFrame": 4567,
+          "emphasis": 0.2
+        },
+        {
+          "word": "ngày",
+          "startFrame": 4567,
+          "endFrame": 4579,
+          "emphasis": 0.587
+        },
+        {
+          "word": "mai",
+          "startFrame": 4579,
+          "endFrame": 4596,
+          "emphasis": 0.662
+        },
+        {
+          "word": "tươi",
+          "startFrame": 4596,
+          "endFrame": 4621,
+          "emphasis": 0.381
+        },
+        {
+          "word": "sáng",
+          "startFrame": 4621,
+          "endFrame": 4657,
+          "emphasis": 0.657
+        }
+      ]
+    },
+    {
+      "id": "inst-03",
+      "sceneId": "scene-12",
+      "type": "instrumental",
+      "text": "",
+      "startFrame": 4657,
+      "endFrame": 5067,
+      "words": []
+    },
+    {
+      "id": "p28",
+      "sceneId": "scene-13",
+      "type": "vocal",
+      "text": "Trường học nuôi dưỡng tri thức tâm hồn của ta",
+      "startFrame": 5067,
+      "endFrame": 5216,
+      "words": [
+        {
+          "word": "Trường",
+          "startFrame": 5067,
+          "endFrame": 5090,
+          "emphasis": 0.2
+        },
+        {
+          "word": "học",
+          "startFrame": 5090,
+          "endFrame": 5096,
+          "emphasis": 0.295
+        },
+        {
+          "word": "nuôi",
+          "startFrame": 5096,
+          "endFrame": 5102,
+          "emphasis": 0.593
+        },
+        {
+          "word": "dưỡng",
+          "startFrame": 5102,
+          "endFrame": 5114,
+          "emphasis": 0.497
+        },
+        {
+          "word": "tri",
+          "startFrame": 5114,
+          "endFrame": 5122,
+          "emphasis": 0.389
+        },
+        {
+          "word": "thức",
+          "startFrame": 5122,
+          "endFrame": 5133,
+          "emphasis": 0.268
+        },
+        {
+          "word": "tâm",
+          "startFrame": 5133,
+          "endFrame": 5143,
+          "emphasis": 0.725
+        },
+        {
+          "word": "hồn",
+          "startFrame": 5143,
+          "endFrame": 5156,
+          "emphasis": 0.512
+        },
+        {
+          "word": "của",
+          "startFrame": 5156,
+          "endFrame": 5164,
+          "emphasis": 0.298
+        },
+        {
+          "word": "ta",
+          "startFrame": 5164,
+          "endFrame": 5216,
+          "emphasis": 0.535
+        }
+      ]
+    },
+    {
+      "id": "p29",
+      "sceneId": "scene-14",
+      "type": "vocal",
+      "text": "Tình thầy cô giáo vẫn đong đầy mãi không hề vơi",
+      "startFrame": 5240,
+      "endFrame": 5344,
+      "words": [
+        {
+          "word": "Tình",
+          "startFrame": 5240,
+          "endFrame": 5257,
+          "emphasis": 0.349
+        },
+        {
+          "word": "thầy",
+          "startFrame": 5257,
+          "endFrame": 5264,
+          "emphasis": 0.676
+        },
+        {
+          "word": "cô",
+          "startFrame": 5264,
+          "endFrame": 5268,
+          "emphasis": 0.598
+        },
+        {
+          "word": "giáo",
+          "startFrame": 5268,
+          "endFrame": 5282,
+          "emphasis": 0.803
+        },
+        {
+          "word": "vẫn",
+          "startFrame": 5282,
+          "endFrame": 5287,
+          "emphasis": 0.312
+        },
+        {
+          "word": "đong",
+          "startFrame": 5287,
+          "endFrame": 5293,
+          "emphasis": 0.407
+        },
+        {
+          "word": "đầy",
+          "startFrame": 5293,
+          "endFrame": 5303,
+          "emphasis": 0.477
+        },
+        {
+          "word": "mãi",
+          "startFrame": 5303,
+          "endFrame": 5314,
+          "emphasis": 0.434
+        },
+        {
+          "word": "không",
+          "startFrame": 5314,
+          "endFrame": 5321,
+          "emphasis": 0.377
+        },
+        {
+          "word": "hề",
+          "startFrame": 5321,
+          "endFrame": 5333,
+          "emphasis": 0.2
+        },
+        {
+          "word": "vơi",
+          "startFrame": 5333,
+          "endFrame": 5344,
+          "emphasis": 0.3
+        }
+      ]
+    },
+    {
+      "id": "p30",
+      "sceneId": "scene-14",
+      "type": "vocal",
+      "text": "Một mùa xuân mới đang đến mái trường đổi thay",
+      "startFrame": 5422,
+      "endFrame": 5515,
+      "words": [
+        {
+          "word": "Một",
+          "startFrame": 5422,
+          "endFrame": 5425,
+          "emphasis": 0.573
+        },
+        {
+          "word": "mùa",
+          "startFrame": 5425,
+          "endFrame": 5431,
+          "emphasis": 0.669
+        },
+        {
+          "word": "xuân",
+          "startFrame": 5431,
+          "endFrame": 5438,
+          "emphasis": 0.768
+        },
+        {
+          "word": "mới",
+          "startFrame": 5438,
+          "endFrame": 5447,
+          "emphasis": 0.563
+        },
+        {
+          "word": "đang",
+          "startFrame": 5447,
+          "endFrame": 5459,
+          "emphasis": 0.605
+        },
+        {
+          "word": "đến",
+          "startFrame": 5459,
+          "endFrame": 5468,
+          "emphasis": 0.592
+        },
+        {
+          "word": "mái",
+          "startFrame": 5468,
+          "endFrame": 5480,
+          "emphasis": 0.494
+        },
+        {
+          "word": "trường",
+          "startFrame": 5480,
+          "endFrame": 5492,
+          "emphasis": 0.305
+        },
+        {
+          "word": "đổi",
+          "startFrame": 5492,
+          "endFrame": 5501,
+          "emphasis": 0.363
+        },
+        {
+          "word": "thay",
+          "startFrame": 5501,
+          "endFrame": 5515,
+          "emphasis": 0.371
+        }
+      ]
+    },
+    {
+      "id": "p31",
+      "sceneId": "scene-14",
+      "type": "vocal",
+      "text": "Kìa bình minh chiếu khắp non ngàn với bao niềm tin",
+      "startFrame": 5554,
+      "endFrame": 5704,
+      "words": [
+        {
+          "word": "Kìa",
+          "startFrame": 5554,
+          "endFrame": 5593,
+          "emphasis": 0.417
+        },
+        {
+          "word": "bình",
+          "startFrame": 5593,
+          "endFrame": 5597,
+          "emphasis": 0.308
+        },
+        {
+          "word": "minh",
+          "startFrame": 5597,
+          "endFrame": 5608,
+          "emphasis": 0.231
+        },
+        {
+          "word": "chiếu",
+          "startFrame": 5608,
+          "endFrame": 5616,
+          "emphasis": 0.353
+        },
+        {
+          "word": "khắp",
+          "startFrame": 5616,
+          "endFrame": 5624,
+          "emphasis": 0.42
+        },
+        {
+          "word": "non",
+          "startFrame": 5624,
+          "endFrame": 5627,
+          "emphasis": 0.437
+        },
+        {
+          "word": "ngàn",
+          "startFrame": 5627,
+          "endFrame": 5638,
+          "emphasis": 0.351
+        },
+        {
+          "word": "với",
+          "startFrame": 5638,
+          "endFrame": 5645,
+          "emphasis": 0.331
+        },
+        {
+          "word": "bao",
+          "startFrame": 5645,
+          "endFrame": 5656,
+          "emphasis": 0.294
+        },
+        {
+          "word": "niềm",
+          "startFrame": 5656,
+          "endFrame": 5671,
+          "emphasis": 0.204
+        },
+        {
+          "word": "tin",
+          "startFrame": 5671,
+          "endFrame": 5704,
+          "emphasis": 0.46
+        }
+      ]
+    },
+    {
+      "id": "p32",
+      "sceneId": "scene-15",
+      "type": "vocal",
+      "text": "Trường Trung học phổ thông Đình Lập",
+      "startFrame": 5734,
+      "endFrame": 5805,
+      "words": [
+        {
+          "word": "Trường",
+          "startFrame": 5734,
+          "endFrame": 5741,
+          "emphasis": 0.535
+        },
+        {
+          "word": "Trung",
+          "startFrame": 5741,
+          "endFrame": 5749,
+          "emphasis": 0.594
+        },
+        {
+          "word": "học",
+          "startFrame": 5749,
+          "endFrame": 5760,
+          "emphasis": 0.343
+        },
+        {
+          "word": "phổ",
+          "startFrame": 5760,
+          "endFrame": 5773,
+          "emphasis": 0.4
+        },
+        {
+          "word": "thông",
+          "startFrame": 5773,
+          "endFrame": 5783,
+          "emphasis": 0.662
+        },
+        {
+          "word": "Đình",
+          "startFrame": 5783,
+          "endFrame": 5793,
+          "emphasis": 0.498
+        },
+        {
+          "word": "Lập",
+          "startFrame": 5793,
+          "endFrame": 5805,
+          "emphasis": 0.627
+        }
+      ]
+    },
+    {
+      "id": "p33",
+      "sceneId": "scene-15",
+      "type": "vocal",
+      "text": "Nay đang trên con đường rộng mở",
+      "startFrame": 5823,
+      "endFrame": 5895,
+      "words": [
+        {
+          "word": "Nay",
+          "startFrame": 5823,
+          "endFrame": 5826,
+          "emphasis": 0.412
+        },
+        {
+          "word": "đang",
+          "startFrame": 5826,
+          "endFrame": 5834,
+          "emphasis": 0.727
+        },
+        {
+          "word": "trên",
+          "startFrame": 5834,
+          "endFrame": 5846,
+          "emphasis": 0.454
+        },
+        {
+          "word": "con",
+          "startFrame": 5846,
+          "endFrame": 5854,
+          "emphasis": 0.491
+        },
+        {
+          "word": "đường",
+          "startFrame": 5854,
+          "endFrame": 5866,
+          "emphasis": 0.293
+        },
+        {
+          "word": "rộng",
+          "startFrame": 5866,
+          "endFrame": 5879,
+          "emphasis": 0.405
+        },
+        {
+          "word": "mở",
+          "startFrame": 5879,
+          "endFrame": 5895,
+          "emphasis": 0.237
+        }
+      ]
+    },
+    {
+      "id": "p34",
+      "sceneId": "scene-15",
+      "type": "vocal",
+      "text": "Hăng say sức trẻ tuổi xuân",
+      "startFrame": 5903,
+      "endFrame": 5975,
+      "words": [
+        {
+          "word": "Hăng",
+          "startFrame": 5903,
+          "endFrame": 5908,
+          "emphasis": 0.287
+        },
+        {
+          "word": "say",
+          "startFrame": 5908,
+          "endFrame": 5918,
+          "emphasis": 0.346
+        },
+        {
+          "word": "sức",
+          "startFrame": 5918,
+          "endFrame": 5939,
+          "emphasis": 0.388
+        },
+        {
+          "word": "trẻ",
+          "startFrame": 5939,
+          "endFrame": 5953,
+          "emphasis": 0.409
+        },
+        {
+          "word": "tuổi",
+          "startFrame": 5953,
+          "endFrame": 5961,
+          "emphasis": 0.245
+        },
+        {
+          "word": "xuân",
+          "startFrame": 5961,
+          "endFrame": 5975,
+          "emphasis": 0.468
+        }
+      ]
+    },
+    {
+      "id": "p35",
+      "sceneId": "scene-15",
+      "type": "vocal",
+      "text": "Tô thêm những trang truyền thống",
+      "startFrame": 5986,
+      "endFrame": 6058,
+      "words": [
+        {
+          "word": "Tô",
+          "startFrame": 5986,
+          "endFrame": 5994,
+          "emphasis": 0.562
+        },
+        {
+          "word": "thêm",
+          "startFrame": 5994,
+          "endFrame": 6015,
+          "emphasis": 0.47
+        },
+        {
+          "word": "những",
+          "startFrame": 6015,
+          "endFrame": 6020,
+          "emphasis": 0.307
+        },
+        {
+          "word": "trang",
+          "startFrame": 6020,
+          "endFrame": 6035,
+          "emphasis": 0.248
+        },
+        {
+          "word": "truyền",
+          "startFrame": 6035,
+          "endFrame": 6047,
+          "emphasis": 0.5
+        },
+        {
+          "word": "thống",
+          "startFrame": 6047,
+          "endFrame": 6058,
+          "emphasis": 0.495
+        }
+      ]
+    },
+    {
+      "id": "p36",
+      "sceneId": "scene-16",
+      "type": "vocal",
+      "text": "Vươn lên những tầm cao mới",
+      "startFrame": 6071,
+      "endFrame": 6143,
+      "words": [
+        {
+          "word": "Vươn",
+          "startFrame": 6071,
+          "endFrame": 6080,
+          "emphasis": 0.41
+        },
+        {
+          "word": "lên",
+          "startFrame": 6080,
+          "endFrame": 6090,
+          "emphasis": 0.641
+        },
+        {
+          "word": "những",
+          "startFrame": 6090,
+          "endFrame": 6105,
+          "emphasis": 0.312
+        },
+        {
+          "word": "tầm",
+          "startFrame": 6105,
+          "endFrame": 6119,
+          "emphasis": 0.609
+        },
+        {
+          "word": "cao",
+          "startFrame": 6119,
+          "endFrame": 6133,
+          "emphasis": 0.433
+        },
+        {
+          "word": "mới",
+          "startFrame": 6133,
+          "endFrame": 6143,
+          "emphasis": 0.546
+        }
+      ]
+    },
+    {
+      "id": "p37",
+      "sceneId": "scene-16",
+      "type": "vocal",
+      "text": "Tương lai tươi đẹp đang chờ đàn em đắp xây",
+      "startFrame": 6217,
+      "endFrame": 6310,
+      "words": [
+        {
+          "word": "Tương",
+          "startFrame": 6217,
+          "endFrame": 6221,
+          "emphasis": 0.414
+        },
+        {
+          "word": "lai",
+          "startFrame": 6221,
+          "endFrame": 6229,
+          "emphasis": 0.303
+        },
+        {
+          "word": "tươi",
+          "startFrame": 6229,
+          "endFrame": 6235,
+          "emphasis": 0.417
+        },
+        {
+          "word": "đẹp",
+          "startFrame": 6235,
+          "endFrame": 6247,
+          "emphasis": 0.419
+        },
+        {
+          "word": "đang",
+          "startFrame": 6247,
+          "endFrame": 6253,
+          "emphasis": 0.365
+        },
+        {
+          "word": "chờ",
+          "startFrame": 6253,
+          "endFrame": 6266,
+          "emphasis": 0.627
+        },
+        {
+          "word": "đàn",
+          "startFrame": 6266,
+          "endFrame": 6276,
+          "emphasis": 0.39
+        },
+        {
+          "word": "em",
+          "startFrame": 6276,
+          "endFrame": 6284,
+          "emphasis": 0.549
+        },
+        {
+          "word": "đắp",
+          "startFrame": 6284,
+          "endFrame": 6296,
+          "emphasis": 0.637
+        },
+        {
+          "word": "xây",
+          "startFrame": 6296,
+          "endFrame": 6310,
+          "emphasis": 0.322
+        }
+      ]
+    },
+    {
+      "id": "p38",
+      "sceneId": "scene-16",
+      "type": "vocal",
+      "text": "Hãy gắng lên nào ta cùng gắng công thầy trò",
+      "startFrame": 6342,
+      "endFrame": 6437,
+      "words": [
+        {
+          "word": "Hãy",
+          "startFrame": 6342,
+          "endFrame": 6346,
+          "emphasis": 0.679
+        },
+        {
+          "word": "gắng",
+          "startFrame": 6346,
+          "endFrame": 6352,
+          "emphasis": 0.445
+        },
+        {
+          "word": "lên",
+          "startFrame": 6352,
+          "endFrame": 6357,
+          "emphasis": 0.523
+        },
+        {
+          "word": "nào",
+          "startFrame": 6357,
+          "endFrame": 6369,
+          "emphasis": 0.503
+        },
+        {
+          "word": "ta",
+          "startFrame": 6369,
+          "endFrame": 6380,
+          "emphasis": 0.613
+        },
+        {
+          "word": "cùng",
+          "startFrame": 6380,
+          "endFrame": 6387,
+          "emphasis": 0.2
+        },
+        {
+          "word": "gắng",
+          "startFrame": 6387,
+          "endFrame": 6400,
+          "emphasis": 0.2
+        },
+        {
+          "word": "công",
+          "startFrame": 6400,
+          "endFrame": 6408,
+          "emphasis": 0.337
+        },
+        {
+          "word": "thầy",
+          "startFrame": 6408,
+          "endFrame": 6424,
+          "emphasis": 0.494
+        },
+        {
+          "word": "trò",
+          "startFrame": 6424,
+          "endFrame": 6437,
+          "emphasis": 0.206
+        }
+      ]
+    },
+    {
+      "id": "p39",
+      "sceneId": "scene-17",
+      "type": "vocal",
+      "text": "Tíu tít sân trường tiếng cười rộn ràng",
+      "startFrame": 6455,
+      "endFrame": 6541,
+      "words": [
+        {
+          "word": "Tíu",
+          "startFrame": 6455,
+          "endFrame": 6472,
+          "emphasis": 0.2
+        },
+        {
+          "word": "tít",
+          "startFrame": 6472,
+          "endFrame": 6476,
+          "emphasis": 0.365
+        },
+        {
+          "word": "sân",
+          "startFrame": 6476,
+          "endFrame": 6483,
+          "emphasis": 0.54
+        },
+        {
+          "word": "trường",
+          "startFrame": 6483,
+          "endFrame": 6496,
+          "emphasis": 0.32
+        },
+        {
+          "word": "tiếng",
+          "startFrame": 6496,
+          "endFrame": 6507,
+          "emphasis": 0.428
+        },
+        {
+          "word": "cười",
+          "startFrame": 6507,
+          "endFrame": 6515,
+          "emphasis": 0.333
+        },
+        {
+          "word": "rộn",
+          "startFrame": 6515,
+          "endFrame": 6529,
+          "emphasis": 0.284
+        },
+        {
+          "word": "ràng",
+          "startFrame": 6529,
+          "endFrame": 6541,
+          "emphasis": 0.358
+        }
+      ]
+    },
+    {
+      "id": "p40",
+      "sceneId": "scene-17",
+      "type": "vocal",
+      "text": "Dạt dào niềm vui ngỡ mùa xuân đến",
+      "startFrame": 6551,
+      "endFrame": 6646,
+      "words": [
+        {
+          "word": "Dạt",
+          "startFrame": 6551,
+          "endFrame": 6559,
+          "emphasis": 0.491
+        },
+        {
+          "word": "dào",
+          "startFrame": 6559,
+          "endFrame": 6580,
+          "emphasis": 0.348
+        },
+        {
+          "word": "niềm",
+          "startFrame": 6580,
+          "endFrame": 6592,
+          "emphasis": 0.373
+        },
+        {
+          "word": "vui",
+          "startFrame": 6592,
+          "endFrame": 6603,
+          "emphasis": 0.283
+        },
+        {
+          "word": "ngỡ",
+          "startFrame": 6603,
+          "endFrame": 6612,
+          "emphasis": 0.441
+        },
+        {
+          "word": "mùa",
+          "startFrame": 6612,
+          "endFrame": 6622,
+          "emphasis": 0.45
+        },
+        {
+          "word": "xuân",
+          "startFrame": 6622,
+          "endFrame": 6632,
+          "emphasis": 0.526
+        },
+        {
+          "word": "đến",
+          "startFrame": 6632,
+          "endFrame": 6646,
+          "emphasis": 0.418
+        }
+      ]
+    },
+    {
+      "id": "p41",
+      "sceneId": "scene-17",
+      "type": "vocal",
+      "text": "Mái trường thân yêu như bừng sáng núi rừng",
+      "startFrame": 6688,
+      "endFrame": 6775,
+      "words": [
+        {
+          "word": "Mái",
+          "startFrame": 6688,
+          "endFrame": 6694,
+          "emphasis": 0.726
+        },
+        {
+          "word": "trường",
+          "startFrame": 6694,
+          "endFrame": 6705,
+          "emphasis": 0.635
+        },
+        {
+          "word": "thân",
+          "startFrame": 6705,
+          "endFrame": 6715,
+          "emphasis": 0.845
+        },
+        {
+          "word": "yêu",
+          "startFrame": 6715,
+          "endFrame": 6724,
+          "emphasis": 0.428
+        },
+        {
+          "word": "như",
+          "startFrame": 6724,
+          "endFrame": 6731,
+          "emphasis": 0.334
+        },
+        {
+          "word": "bừng",
+          "startFrame": 6731,
+          "endFrame": 6737,
+          "emphasis": 0.561
+        },
+        {
+          "word": "sáng",
+          "startFrame": 6737,
+          "endFrame": 6748,
+          "emphasis": 0.845
+        },
+        {
+          "word": "núi",
+          "startFrame": 6748,
+          "endFrame": 6758,
+          "emphasis": 0.453
+        },
+        {
+          "word": "rừng",
+          "startFrame": 6758,
+          "endFrame": 6775,
+          "emphasis": 0.634
+        }
+      ]
+    },
+    {
+      "id": "p42",
+      "sceneId": "scene-18",
+      "type": "vocal",
+      "text": "Hôm nay vui tưng bừng đón mừng kỷ niệm",
+      "startFrame": 6803,
+      "endFrame": 6912,
+      "words": [
+        {
+          "word": "Hôm",
+          "startFrame": 6803,
+          "endFrame": 6809,
+          "emphasis": 0.471
+        },
+        {
+          "word": "nay",
+          "startFrame": 6809,
+          "endFrame": 6820,
+          "emphasis": 0.592
+        },
+        {
+          "word": "vui",
+          "startFrame": 6820,
+          "endFrame": 6830,
+          "emphasis": 0.38
+        },
+        {
+          "word": "tưng",
+          "startFrame": 6830,
+          "endFrame": 6841,
+          "emphasis": 0.587
+        },
+        {
+          "word": "bừng",
+          "startFrame": 6841,
+          "endFrame": 6850,
+          "emphasis": 0.386
+        },
+        {
+          "word": "đón",
+          "startFrame": 6850,
+          "endFrame": 6862,
+          "emphasis": 0.503
+        },
+        {
+          "word": "mừng",
+          "startFrame": 6862,
+          "endFrame": 6874,
+          "emphasis": 0.2
+        },
+        {
+          "word": "kỷ",
+          "startFrame": 6874,
+          "endFrame": 6884,
+          "emphasis": 0.231
+        },
+        {
+          "word": "niệm",
+          "startFrame": 6884,
+          "endFrame": 6912,
+          "emphasis": 0.356
+        }
+      ]
+    },
+    {
+      "id": "p43",
+      "sceneId": "scene-18",
+      "type": "vocal",
+      "text": "Nhìn về hướng tương lai",
+      "startFrame": 6928,
+      "endFrame": 6987,
+      "words": [
+        {
+          "word": "Nhìn",
+          "startFrame": 6928,
+          "endFrame": 6938,
+          "emphasis": 0.33
+        },
+        {
+          "word": "về",
+          "startFrame": 6938,
+          "endFrame": 6945,
+          "emphasis": 0.565
+        },
+        {
+          "word": "hướng",
+          "startFrame": 6945,
+          "endFrame": 6958,
+          "emphasis": 0.57
+        },
+        {
+          "word": "tương",
+          "startFrame": 6958,
+          "endFrame": 6965,
+          "emphasis": 0.474
+        },
+        {
+          "word": "lai",
+          "startFrame": 6965,
+          "endFrame": 6987,
+          "emphasis": 0.608
+        }
+      ]
+    },
+    {
+      "id": "p44",
+      "sceneId": "scene-18",
+      "type": "vocal",
+      "text": "Với niềm tin ở ngày mai tươi sáng",
+      "startFrame": 6991,
+      "endFrame": 7111,
+      "words": [
+        {
+          "word": "Với",
+          "startFrame": 6991,
+          "endFrame": 6998,
+          "emphasis": 0.854
+        },
+        {
+          "word": "niềm",
+          "startFrame": 6998,
+          "endFrame": 7010,
+          "emphasis": 0.752
+        },
+        {
+          "word": "tin",
+          "startFrame": 7010,
+          "endFrame": 7021,
+          "emphasis": 0.423
+        },
+        {
+          "word": "ở",
+          "startFrame": 7021,
+          "endFrame": 7038,
+          "emphasis": 0.2
+        },
+        {
+          "word": "ngày",
+          "startFrame": 7038,
+          "endFrame": 7049,
+          "emphasis": 0.652
+        },
+        {
+          "word": "mai",
+          "startFrame": 7049,
+          "endFrame": 7064,
+          "emphasis": 0.702
+        },
+        {
+          "word": "tươi",
+          "startFrame": 7064,
+          "endFrame": 7090,
+          "emphasis": 0.392
+        },
+        {
+          "word": "sáng",
+          "startFrame": 7090,
+          "endFrame": 7111,
+          "emphasis": 0.716
+        }
+      ]
+    },
+    {
+      "id": "p45",
+      "sceneId": "scene-19",
+      "type": "vocal",
+      "text": "Tương lai tươi đẹp đang chờ đàn em đắp xây",
+      "startFrame": 7180,
+      "endFrame": 7276,
+      "words": [
+        {
+          "word": "Tương",
+          "startFrame": 7180,
+          "endFrame": 7184,
+          "emphasis": 0.51
+        },
+        {
+          "word": "lai",
+          "startFrame": 7184,
+          "endFrame": 7192,
+          "emphasis": 0.384
+        },
+        {
+          "word": "tươi",
+          "startFrame": 7192,
+          "endFrame": 7198,
+          "emphasis": 0.528
+        },
+        {
+          "word": "đẹp",
+          "startFrame": 7198,
+          "endFrame": 7210,
+          "emphasis": 0.635
+        },
+        {
+          "word": "đang",
+          "startFrame": 7210,
+          "endFrame": 7216,
+          "emphasis": 0.57
+        },
+        {
+          "word": "chờ",
+          "startFrame": 7216,
+          "endFrame": 7231,
+          "emphasis": 0.458
+        },
+        {
+          "word": "đàn",
+          "startFrame": 7231,
+          "endFrame": 7240,
+          "emphasis": 0.595
+        },
+        {
+          "word": "em",
+          "startFrame": 7240,
+          "endFrame": 7249,
+          "emphasis": 0.664
+        },
+        {
+          "word": "đắp",
+          "startFrame": 7249,
+          "endFrame": 7259,
+          "emphasis": 0.699
+        },
+        {
+          "word": "xây",
+          "startFrame": 7259,
+          "endFrame": 7276,
+          "emphasis": 0.399
+        }
+      ]
+    },
+    {
+      "id": "p46",
+      "sceneId": "scene-19",
+      "type": "vocal",
+      "text": "Hãy gắng lên nào ta cùng gắng công thầy trò",
+      "startFrame": 7280,
+      "endFrame": 7401,
+      "words": [
+        {
+          "word": "Hãy",
+          "startFrame": 7280,
+          "endFrame": 7310,
+          "emphasis": 0.365
+        },
+        {
+          "word": "gắng",
+          "startFrame": 7310,
+          "endFrame": 7315,
+          "emphasis": 0.67
+        },
+        {
+          "word": "lên",
+          "startFrame": 7315,
+          "endFrame": 7322,
+          "emphasis": 0.667
+        },
+        {
+          "word": "nào",
+          "startFrame": 7322,
+          "endFrame": 7333,
+          "emphasis": 0.897
+        },
+        {
+          "word": "ta",
+          "startFrame": 7333,
+          "endFrame": 7345,
+          "emphasis": 0.555
+        },
+        {
+          "word": "cùng",
+          "startFrame": 7345,
+          "endFrame": 7353,
+          "emphasis": 0.425
+        },
+        {
+          "word": "gắng",
+          "startFrame": 7353,
+          "endFrame": 7363,
+          "emphasis": 0.735
+        },
+        {
+          "word": "công",
+          "startFrame": 7363,
+          "endFrame": 7372,
+          "emphasis": 0.325
+        },
+        {
+          "word": "thầy",
+          "startFrame": 7372,
+          "endFrame": 7387,
+          "emphasis": 0.565
+        },
+        {
+          "word": "trò",
+          "startFrame": 7387,
+          "endFrame": 7401,
+          "emphasis": 0.366
+        }
+      ]
+    },
+    {
+      "id": "p47",
+      "sceneId": "scene-19",
+      "type": "vocal",
+      "text": "Tíu tít sân trường tiếng cười rộn ràng",
+      "startFrame": 7419,
+      "endFrame": 7503,
+      "words": [
+        {
+          "word": "Tíu",
+          "startFrame": 7419,
+          "endFrame": 7437,
+          "emphasis": 0.2
+        },
+        {
+          "word": "tít",
+          "startFrame": 7437,
+          "endFrame": 7440,
+          "emphasis": 0.325
+        },
+        {
+          "word": "sân",
+          "startFrame": 7440,
+          "endFrame": 7446,
+          "emphasis": 0.657
+        },
+        {
+          "word": "trường",
+          "startFrame": 7446,
+          "endFrame": 7459,
+          "emphasis": 0.363
+        },
+        {
+          "word": "tiếng",
+          "startFrame": 7459,
+          "endFrame": 7470,
+          "emphasis": 0.425
+        },
+        {
+          "word": "cười",
+          "startFrame": 7470,
+          "endFrame": 7479,
+          "emphasis": 0.368
+        },
+        {
+          "word": "rộn",
+          "startFrame": 7479,
+          "endFrame": 7492,
+          "emphasis": 0.317
+        },
+        {
+          "word": "ràng",
+          "startFrame": 7492,
+          "endFrame": 7503,
+          "emphasis": 0.392
+        }
+      ]
+    },
+    {
+      "id": "p48",
+      "sceneId": "scene-19",
+      "type": "vocal",
+      "text": "Dạt dào niềm vui ngỡ mùa xuân đến",
+      "startFrame": 7515,
+      "endFrame": 7604,
+      "words": [
+        {
+          "word": "Dạt",
+          "startFrame": 7515,
+          "endFrame": 7522,
+          "emphasis": 0.513
+        },
+        {
+          "word": "dào",
+          "startFrame": 7522,
+          "endFrame": 7538,
+          "emphasis": 0.507
+        },
+        {
+          "word": "niềm",
+          "startFrame": 7538,
+          "endFrame": 7555,
+          "emphasis": 0.351
+        },
+        {
+          "word": "vui",
+          "startFrame": 7555,
+          "endFrame": 7562,
+          "emphasis": 0.304
+        },
+        {
+          "word": "ngỡ",
+          "startFrame": 7562,
+          "endFrame": 7575,
+          "emphasis": 0.569
+        },
+        {
+          "word": "mùa",
+          "startFrame": 7575,
+          "endFrame": 7586,
+          "emphasis": 0.495
+        },
+        {
+          "word": "xuân",
+          "startFrame": 7586,
+          "endFrame": 7595,
+          "emphasis": 0.43
+        },
+        {
+          "word": "đến",
+          "startFrame": 7595,
+          "endFrame": 7604,
+          "emphasis": 0.398
+        }
+      ]
+    },
+    {
+      "id": "p49",
+      "sceneId": "scene-20",
+      "type": "vocal",
+      "text": "Mái trường thân yêu như bừng sáng núi rừng",
+      "startFrame": 7652,
+      "endFrame": 7733,
+      "words": [
+        {
+          "word": "Mái",
+          "startFrame": 7652,
+          "endFrame": 7658,
+          "emphasis": 0.722
+        },
+        {
+          "word": "trường",
+          "startFrame": 7658,
+          "endFrame": 7669,
+          "emphasis": 0.388
+        },
+        {
+          "word": "thân",
+          "startFrame": 7669,
+          "endFrame": 7679,
+          "emphasis": 0.677
+        },
+        {
+          "word": "yêu",
+          "startFrame": 7679,
+          "endFrame": 7688,
+          "emphasis": 0.455
+        },
+        {
+          "word": "như",
+          "startFrame": 7688,
+          "endFrame": 7695,
+          "emphasis": 0.26
+        },
+        {
+          "word": "bừng",
+          "startFrame": 7695,
+          "endFrame": 7702,
+          "emphasis": 0.494
+        },
+        {
+          "word": "sáng",
+          "startFrame": 7702,
+          "endFrame": 7712,
+          "emphasis": 0.654
+        },
+        {
+          "word": "núi",
+          "startFrame": 7712,
+          "endFrame": 7723,
+          "emphasis": 0.356
+        },
+        {
+          "word": "rừng",
+          "startFrame": 7723,
+          "endFrame": 7733,
+          "emphasis": 0.499
+        }
+      ]
+    },
+    {
+      "id": "p50",
+      "sceneId": "scene-20",
+      "type": "vocal",
+      "text": "Hôm nay vui tưng bừng đón mừng kỷ niệm",
+      "startFrame": 7758,
+      "endFrame": 7874,
+      "words": [
+        {
+          "word": "Hôm",
+          "startFrame": 7758,
+          "endFrame": 7774,
+          "emphasis": 0.516
+        },
+        {
+          "word": "nay",
+          "startFrame": 7774,
+          "endFrame": 7781,
+          "emphasis": 0.453
+        },
+        {
+          "word": "vui",
+          "startFrame": 7781,
+          "endFrame": 7795,
+          "emphasis": 0.314
+        },
+        {
+          "word": "tưng",
+          "startFrame": 7795,
+          "endFrame": 7805,
+          "emphasis": 0.318
+        },
+        {
+          "word": "bừng",
+          "startFrame": 7805,
+          "endFrame": 7813,
+          "emphasis": 0.307
+        },
+        {
+          "word": "đón",
+          "startFrame": 7813,
+          "endFrame": 7825,
+          "emphasis": 0.41
+        },
+        {
+          "word": "mừng",
+          "startFrame": 7825,
+          "endFrame": 7838,
+          "emphasis": 0.204
+        },
+        {
+          "word": "kỷ",
+          "startFrame": 7838,
+          "endFrame": 7848,
+          "emphasis": 0.2
+        },
+        {
+          "word": "niệm",
+          "startFrame": 7848,
+          "endFrame": 7874,
+          "emphasis": 0.268
+        }
+      ]
+    },
+    {
+      "id": "p51",
+      "sceneId": "scene-20",
+      "type": "vocal",
+      "text": "Nhìn về hướng tương lai",
+      "startFrame": 7891,
+      "endFrame": 7995,
+      "words": [
+        {
+          "word": "Nhìn",
+          "startFrame": 7891,
+          "endFrame": 7901,
+          "emphasis": 0.293
+        },
+        {
+          "word": "về",
+          "startFrame": 7901,
+          "endFrame": 7907,
+          "emphasis": 0.506
+        },
+        {
+          "word": "hướng",
+          "startFrame": 7907,
+          "endFrame": 7922,
+          "emphasis": 0.564
+        },
+        {
+          "word": "tương",
+          "startFrame": 7922,
+          "endFrame": 7929,
+          "emphasis": 0.419
+        },
+        {
+          "word": "lai",
+          "startFrame": 7929,
+          "endFrame": 7995,
+          "emphasis": 0.355
+        }
+      ]
+    },
+    {
+      "id": "p52",
+      "sceneId": "scene-21",
+      "type": "vocal",
+      "text": "Với niềm tin ở ngày mai tươi sáng",
+      "startFrame": 8023,
+      "endFrame": 8266,
+      "words": [
+        {
+          "word": "Với",
+          "startFrame": 8023,
+          "endFrame": 8044,
+          "emphasis": 0.225
+        },
+        {
+          "word": "niềm",
+          "startFrame": 8044,
+          "endFrame": 8057,
+          "emphasis": 0.716
+        },
+        {
+          "word": "tin",
+          "startFrame": 8057,
+          "endFrame": 8086,
+          "emphasis": 0.243
+        },
+        {
+          "word": "ở",
+          "startFrame": 8086,
+          "endFrame": 8122,
+          "emphasis": 0.2
+        },
+        {
+          "word": "ngày",
+          "startFrame": 8122,
+          "endFrame": 8135,
+          "emphasis": 0.368
+        },
+        {
+          "word": "mai",
+          "startFrame": 8135,
+          "endFrame": 8167,
+          "emphasis": 0.436
+        },
+        {
+          "word": "tươi",
+          "startFrame": 8167,
+          "endFrame": 8220,
+          "emphasis": 0.35
+        },
+        {
+          "word": "sáng",
+          "startFrame": 8220,
+          "endFrame": 8266,
+          "emphasis": 0.711
+        }
+      ]
+    },
+    {
+      "id": "inst-04",
+      "sceneId": "scene-21",
+      "type": "instrumental",
+      "text": "",
+      "startFrame": 8266,
+      "endFrame": 8518,
+      "words": []
+    }
+  ],
+  "notes": [
+    "Text from supplied video captions only; punctuation/capitalization normalized.",
+    "Known-token attention-DTW, context comparison and source/acoustic onset checks; no uniform word division.",
+    "Folk nonlexical vocalises explicitly tagged vocalise and intentionally have no displayed lyric words.",
+    "Boundaries are model/acoustic estimates; do not claim verified +/-50ms phoneme precision."
+  ]
+}

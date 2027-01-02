@@ -1,0 +1,954 @@
+{
+  "version": 1,
+  "owner": "THPTDINHLAP production",
+  "palette": {
+    "ink": "#102f38",
+    "ivory": "#f4efdf",
+    "paper": "#e4d8bd",
+    "cinnabar": "#a63c2f",
+    "sunlight": "#dfb878"
+  },
+  "assets": [
+    {
+      "path": "assets/materials/cotton-paper.jpg",
+      "bytes": 116309,
+      "sha256": "2af414e4127efdf46739057af36e14cdd4963fbc20e936cb84b69c162664b5de",
+      "type": "procedural-texture",
+      "width": 1600,
+      "height": 1000,
+      "source": "scripts/create_materials.py; deterministic numpy/Pillow synthesis",
+      "license": "Original project-generated material",
+      "description": "Warm natural cotton paper with fine fibres and low contrast clouding; use as full scene paper background."
+    },
+    {
+      "path": "assets/materials/cyanotype-paper.jpg",
+      "bytes": 64520,
+      "sha256": "b736787976786d02f31e489c52f6db04e25a9df2f3045e13c5f3e98790c9f7a2",
+      "type": "procedural-texture",
+      "width": 1600,
+      "height": 1000,
+      "source": "scripts/create_materials.py; deterministic numpy/Pillow synthesis",
+      "license": "Original project-generated material",
+      "description": "Deep cyanotype blue-green photographic paper, subtle chemical clouding, no graphic objects."
+    },
+    {
+      "path": "assets/materials/silver-grain.jpg",
+      "bytes": 125517,
+      "sha256": "c153468b31498be73a85fc6f1df3a500e9ba712d6ad69f8795e8bf63df43ab21",
+      "type": "procedural-texture",
+      "width": 512,
+      "height": 512,
+      "source": "scripts/create_materials.py; deterministic numpy/Pillow synthesis",
+      "license": "Original project-generated material",
+      "description": "Neutral deterministic silver grain; only use once as global fine-grain overlay."
+    },
+    {
+      "path": "assets/materials/album-stock.jpg",
+      "bytes": 104839,
+      "sha256": "fcefd9cace813285995fdac1d90c026e1f190b7df8ca7b3b61db6506eacab604",
+      "type": "procedural-texture",
+      "width": 1600,
+      "height": 1000,
+      "source": "scripts/create_materials.py; deterministic numpy/Pillow synthesis",
+      "license": "Original project-generated material",
+      "description": "Uncoated aged album board for physical photograph mounts; gentle irregularities without fake stains."
+    },
+    {
+      "path": "assets/materials/sunlight-haze.webp",
+      "bytes": 24454,
+      "sha256": "ee4488440f22970df31cabd9fb99bd5dbfcd9f07797b16aa44d3979d7a30f7d4",
+      "type": "procedural-optical-plate",
+      "source": "scripts/create_materials.py",
+      "license": "Original project-generated material",
+      "description": "Subtle translucent morning sunlight, no vignette."
+    },
+    {
+      "path": "fonts/BeVietnamPro-Regular.woff2",
+      "bytes": 35644,
+      "sha256": "9e91f0c0c35562d2b08e6e5b308df238a6d62268dd943fdcebfcebe7d32ae85b",
+      "type": "font",
+      "family": "Be Vietnam Pro",
+      "weight": 400,
+      "style": "normal",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVPSTAyLFyeg_IDWvOJmVES_Eww.ttf",
+      "license": "SIL Open Font License 1.1",
+      "vietnamese_coverage": "Full Vietnamese alphabet and U+1EA0-U+1EF9 verified by fontTools"
+    },
+    {
+      "path": "fonts/BeVietnamPro-Medium.woff2",
+      "bytes": 37668,
+      "sha256": "9bfaf50ab5e3e96a183c9672751fb486fd78039cf3557372fee77bac1543e8cd",
+      "type": "font",
+      "family": "Be Vietnam Pro",
+      "weight": 500,
+      "style": "normal",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HTEJl8y.ttf",
+      "license": "SIL Open Font License 1.1",
+      "vietnamese_coverage": "Full Vietnamese alphabet and U+1EA0-U+1EF9 verified by fontTools"
+    },
+    {
+      "path": "fonts/BeVietnamPro-SemiBold.woff2",
+      "bytes": 37804,
+      "sha256": "a0047cff224242608f5445d6ca656068b2d3cc8674812d19223bbb7648b205fd",
+      "type": "font",
+      "family": "Be Vietnam Pro",
+      "weight": 600,
+      "style": "normal",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HToIV8y.ttf",
+      "license": "SIL Open Font License 1.1",
+      "vietnamese_coverage": "Full Vietnamese alphabet and U+1EA0-U+1EF9 verified by fontTools"
+    },
+    {
+      "path": "fonts/BeVietnamPro-Bold.woff2",
+      "bytes": 38552,
+      "sha256": "b492e160b330fb668f7b750feef7b63b0928afaf00ff1cff646351256d8936ff",
+      "type": "font",
+      "family": "Be Vietnam Pro",
+      "weight": 700,
+      "style": "normal",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSMIF8y.ttf",
+      "license": "SIL Open Font License 1.1",
+      "vietnamese_coverage": "Full Vietnamese alphabet and U+1EA0-U+1EF9 verified by fontTools"
+    },
+    {
+      "path": "fonts/CormorantGaramond-MediumItalic.woff2",
+      "bytes": 65456,
+      "sha256": "6598121e5b80a15a9d1a28f51a35c17d9f1c8d885bd6eeb32a3c70835f94e7e6",
+      "type": "font",
+      "family": "Cormorant Garamond",
+      "weight": 500,
+      "style": "italic",
+      "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5wDDOjw.ttf",
+      "license": "SIL Open Font License 1.1",
+      "vietnamese_coverage": "Full Vietnamese alphabet and U+1EA0-U+1EF9 verified by fontTools"
+    },
+    {
+      "path": "fonts/CormorantGaramond-Medium.woff2",
+      "bytes": 64396,
+      "sha256": "b7a00ad76efbc7c53bc0c81f22952e0fa7d393aa1f2e6024c3d1a26c87a09f8d",
+      "type": "font",
+      "family": "Cormorant Garamond",
+      "weight": 500,
+      "style": "normal",
+      "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06GnM.ttf",
+      "license": "SIL Open Font License 1.1",
+      "vietnamese_coverage": "Full Vietnamese alphabet and U+1EA0-U+1EF9 verified by fontTools"
+    },
+    {
+      "path": "fonts/CormorantGaramond-SemiBold.woff2",
+      "bytes": 64524,
+      "sha256": "cecadc00ce95ce1dc440da8c829f75863a35c4fca920a1c7f4dde6fd70697491",
+      "type": "font",
+      "family": "Cormorant Garamond",
+      "weight": 600,
+      "style": "normal",
+      "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_iE9GnM.ttf",
+      "license": "SIL Open Font License 1.1",
+      "vietnamese_coverage": "Full Vietnamese alphabet and U+1EA0-U+1EF9 verified by fontTools"
+    },
+    {
+      "path": "fonts/BeVietnamPro-OFL.txt",
+      "bytes": 4490,
+      "sha256": "adba7f9c81d62e8b3c6c2ebfd24b1e86b162fcba89995497ec0bf32108ca95e5",
+      "type": "font-license",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/bevietnampro/OFL.txt",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "path": "fonts/CormorantGaramond-OFL.txt",
+      "bytes": 4480,
+      "sha256": "b2306305139223cbc000c2b9feffaa741687056066c227ba34de31c98eda0814",
+      "type": "font-license",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/OFL.txt",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "school-01",
+      "path": "assets/source/school-01.jpg",
+      "sourceTime": 2,
+      "description": "Main entrance and authentic red school sign",
+      "width": 1916,
+      "height": 700,
+      "bytes": 211740,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "33adc2f34797b6c010151d5494836577aa34e9c440a257c38f7ebde27d409e0a",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-02",
+      "path": "assets/source/school-02.jpg",
+      "sourceTime": 8,
+      "description": "Open gate, golden wrought iron, invitation into memory",
+      "width": 1916,
+      "height": 700,
+      "bytes": 177035,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "524ff4e647dcad6bba8c323ec05577a9cadfe84bd99c088c69e973efdd4f1c02",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-03",
+      "path": "assets/source/school-03.jpg",
+      "sourceTime": 16,
+      "description": "First view into sunlit entrance courtyard",
+      "width": 1916,
+      "height": 700,
+      "bytes": 173429,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "27f1bc12690a937d80fb210316e876c627cf64dc6006b7bcf097a9ab61705f4e",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-04",
+      "path": "assets/source/school-04.jpg",
+      "sourceTime": 22,
+      "description": "Wide quiet school forecourt with tree shadows",
+      "width": 1916,
+      "height": 700,
+      "bytes": 171295,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "6c0c745d7b38bfcc1d8d52d2fbb324b51c583b7a5baa40e60c73fdccaca761f4",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-05",
+      "path": "assets/source/school-05.jpg",
+      "sourceTime": 29,
+      "description": "Courtyard path between school blocks",
+      "width": 1916,
+      "height": 700,
+      "bytes": 177096,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "c56e20b417d2f08352ca5d47cad2103bf560b2f3e7235f3d77d64a5f33efb1c7",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-06",
+      "path": "assets/source/school-06.jpg",
+      "sourceTime": 36,
+      "description": "Trees and approach to main teaching block",
+      "width": 1916,
+      "height": 700,
+      "bytes": 191947,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "f1aaad13c584f429deb52ceb891d861b1518e9e7326265454893f62b89a8c5af",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-07",
+      "path": "assets/source/school-07.jpg",
+      "sourceTime": 44,
+      "description": "Main building revealed behind courtyard trees",
+      "width": 1916,
+      "height": 700,
+      "bytes": 172411,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "fd1bdd5aca3f640194570bc8ae7148dfe3ad3b73ac48ca5fe9268da82520b254",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-08",
+      "path": "assets/source/school-08.jpg",
+      "sourceTime": 52,
+      "description": "Courtyard panorama, cream architecture and blue sky",
+      "width": 1916,
+      "height": 700,
+      "bytes": 146475,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "ae1a02893af76b5616914e9f632ece17fedc6326c04b2136ba5a189d129fff64",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-09",
+      "path": "assets/source/school-09.jpg",
+      "sourceTime": 60,
+      "description": "Primary teaching block and long right wing",
+      "width": 1916,
+      "height": 700,
+      "bytes": 139865,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "1a909c9bad38ec356a188ec662b40740dbf00a9cea9e55a7c6532057c4fbf37b",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-10",
+      "path": "assets/source/school-10.jpg",
+      "sourceTime": 68,
+      "description": "Main facade with red national flag and clock",
+      "width": 1916,
+      "height": 700,
+      "bytes": 148800,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "ec1d7655c75c144ac2cb6ca3c0290ec60443d65cc924c60a7dcc7ea4b0232878",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-11",
+      "path": "assets/source/school-11.jpg",
+      "sourceTime": 74,
+      "description": "Frontal school facade in warm sun",
+      "width": 1916,
+      "height": 700,
+      "bytes": 175244,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "beeaa826ca6ad76c6c6ff8ef81b34c3a92860a3be0e2dcbb4627deaed0160b6f",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-12",
+      "path": "assets/source/school-12.jpg",
+      "sourceTime": 82,
+      "description": "Connecting school wings with bright clouds",
+      "width": 1916,
+      "height": 700,
+      "bytes": 128669,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "4445ed78cbc49ad46fd4d36bf273cd1ee1b335dbe879a4de3dffb58ee6d201c9",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-13",
+      "path": "assets/source/school-13.jpg",
+      "sourceTime": 88,
+      "description": "Wide main courtyard and right classroom wing",
+      "width": 1916,
+      "height": 700,
+      "bytes": 126568,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "58145617e185cdc16df05615efaefd89153318d912e88ec3d795d10e09e934cb",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-14",
+      "path": "assets/source/school-14.jpg",
+      "sourceTime": 96,
+      "description": "Long classroom facade beneath dramatic clouds",
+      "width": 1916,
+      "height": 700,
+      "bytes": 205952,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "ac2d13b17b8e8c742a23d35164bcf3e5098e115dc0485b71eb688fe4d3938056",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-15",
+      "path": "assets/source/school-15.jpg",
+      "sourceTime": 102,
+      "description": "School block framed by a leafy courtyard tree",
+      "width": 1916,
+      "height": 700,
+      "bytes": 184278,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "b77da3b15484b92b50390d918ee3d1cc5ab8102c262434c0974334525c5ac9d7",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-16",
+      "path": "assets/source/school-16.jpg",
+      "sourceTime": 118,
+      "description": "Auditorium and sports ground against green hills",
+      "width": 1916,
+      "height": 700,
+      "bytes": 139816,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "9640f04f4fbd8f7f518c699c0b8d50a349e07a635a78fb11db7ef7920382e583",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-17",
+      "path": "assets/source/school-17.jpg",
+      "sourceTime": 126,
+      "description": "Auditorium beside open field and tall classroom block",
+      "width": 1916,
+      "height": 700,
+      "bytes": 161763,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "539dbfabe6ebf40afdf4bcc6b5e3e081f483c4942a1c20a2d83331a003921bfb",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-18",
+      "path": "assets/source/school-18.jpg",
+      "sourceTime": 134,
+      "description": "Tall classroom building and grassy school field",
+      "width": 1916,
+      "height": 700,
+      "bytes": 236094,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "124ffa25a10177cf4aaa50752accf1c449bb7d5ff4844fc954d5274b4a5bfdc9",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-19",
+      "path": "assets/source/school-19.jpg",
+      "sourceTime": 142,
+      "description": "Classroom block framed by medicinal garden trees",
+      "width": 1916,
+      "height": 700,
+      "bytes": 232076,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "b0becf670493e227fc7aa469077f4ea37c6d8f2d615d337819c142b810253379",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-20",
+      "path": "assets/source/school-20.jpg",
+      "sourceTime": 150,
+      "description": "Newer four-storey classroom wing across grassy courtyard",
+      "width": 1916,
+      "height": 700,
+      "bytes": 127627,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "2aa7c3fa91401f278d4d3d6aadf857346ed723944bfe638f65b57ec1a707dffb",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-21",
+      "path": "assets/source/school-21.jpg",
+      "sourceTime": 158,
+      "description": "Architectural angle across school field",
+      "width": 1916,
+      "height": 700,
+      "bytes": 135748,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "0dda67e67aba6f91184d0f113289c1da1976ef8840f424ffa1c82963eb5ff701",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-22",
+      "path": "assets/source/school-22.jpg",
+      "sourceTime": 166,
+      "description": "Classroom tower and shaded courtyard trees",
+      "width": 1916,
+      "height": 700,
+      "bytes": 139388,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "814fe30f7bf2b634213ae78e5db55347d72000c2c6faf68cc22e52d66ec4330b",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-23",
+      "path": "assets/source/school-23.jpg",
+      "sourceTime": 174,
+      "description": "Ground floor walkway leading into school courtyard",
+      "width": 1916,
+      "height": 700,
+      "bytes": 119170,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "8ecfc9fcb90aac379c1a129780533c23b910b073fdc44f1b5f89ff41310ddcc0",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-24",
+      "path": "assets/source/school-24.jpg",
+      "sourceTime": 190,
+      "description": "Sports ground and assembly hall, broad school landscape",
+      "width": 1916,
+      "height": 700,
+      "bytes": 208662,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "6e31f69e3543dcdaf33f042a93deccb923fbf17c11863fa447d32050d4e1b4f8",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-25",
+      "path": "assets/source/school-25.jpg",
+      "sourceTime": 206,
+      "description": "School grounds, garden trees and low classroom block",
+      "width": 1916,
+      "height": 700,
+      "bytes": 186083,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "b43634969ebc18f4ba32608023ce2ab2c8dd3be6aadbdd3d72ce41e8dc23c180",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-26",
+      "path": "assets/source/school-26.jpg",
+      "sourceTime": 214,
+      "description": "Assembly hall and warm yellow single-storey classroom row",
+      "width": 1916,
+      "height": 700,
+      "bytes": 159294,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "e67f9a324be6586074fda3a918e785ff0d483a08eac05a55063e23d3c599ff03",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-27",
+      "path": "assets/source/school-27.jpg",
+      "sourceTime": 222,
+      "description": "School medicinal garden, green plants against ochre wall",
+      "width": 1916,
+      "height": 700,
+      "bytes": 238203,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "0bb236cb5e4b410172be892ed5e51868ea09cee41989c9845d1fe30015747bc2",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-28",
+      "path": "assets/source/school-28.jpg",
+      "sourceTime": 234,
+      "description": "Class 11 corridor with timber doors and notice board",
+      "width": 1916,
+      "height": 700,
+      "bytes": 102885,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "d3808f42b66970a023fe1e912d6a2d6fd86bf7487b6a327b381055f9e17fc3ca",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-29",
+      "path": "assets/source/school-29.jpg",
+      "sourceTime": 240,
+      "description": "Long corridor, arched opening and warm morning light",
+      "width": 1916,
+      "height": 700,
+      "bytes": 79608,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "eedcb8412a8c2a6d1129aaad603057597801c3d90b4763ef3641222d628b9c02",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-30",
+      "path": "assets/source/school-30.jpg",
+      "sourceTime": 248,
+      "description": "Classroom doorway, school notices and light-filled walkway",
+      "width": 1916,
+      "height": 700,
+      "bytes": 73516,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "2b693f4fdaf14021f95b0dc1c649b3521f3de630ff1200555570022e1f016636",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-31",
+      "path": "assets/source/school-31.jpg",
+      "sourceTime": 264,
+      "description": "Quiet corridor with warm red door and long perspective",
+      "width": 1916,
+      "height": 700,
+      "bytes": 141954,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "5fc436b36590f48afefe587ec633555aeba1b3590140838b5facc2f5653dc2e3",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "school-32",
+      "path": "assets/source/school-32.jpg",
+      "sourceTime": 280,
+      "description": "Final return through school gallery with sunlit trees",
+      "width": 1916,
+      "height": 700,
+      "bytes": 135710,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "sha256": "eb32c20e8c359bb3f8ab8e5b7882d025403a28a98f3ed03b3204e202f9d096fd",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "clip-01",
+      "path": "assets/source/clip-01.mp4",
+      "sourceStart": 2,
+      "duration": 8,
+      "description": "Gate opens into school memory",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 3896161,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0,
+      "sha256": "5e5ea9b5c450eb14a0ea9750096a92681ea2963e46a7b1f48e12b03603a4b36f",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "clip-02",
+      "path": "assets/source/clip-02.mp4",
+      "sourceStart": 13,
+      "duration": 9,
+      "description": "Walk from entrance into courtyard",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 5784644,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 9.0,
+      "sha256": "10f8f24bb8d216b1f0edfe6445b4113f5a7d9bd22c24051c7af0a7dcd0733c35",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "clip-03",
+      "path": "assets/source/clip-03.mp4",
+      "sourceStart": 78,
+      "duration": 8,
+      "description": "Pan across main courtyard and facade",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 2757051,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0,
+      "sha256": "0395a544d4833bfc9dc1a031a5e1c2de899bee1abf9aa6144fe1bd37ff0fe8fd",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "clip-04",
+      "path": "assets/source/clip-04.mp4",
+      "sourceStart": 96,
+      "duration": 8,
+      "description": "Tree canopy frames classroom building",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 3496561,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0,
+      "sha256": "19001ca1b26a2c55939a2a211e4f1d319a88fb9f7f983dc5213fc2e1675fe74c",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "clip-05",
+      "path": "assets/source/clip-05.mp4",
+      "sourceStart": 112,
+      "duration": 8,
+      "description": "Auditorium and hills behind campus",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 2590772,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0,
+      "sha256": "0897258ba3a7853a6d91b10177e01d6e7f9e22c04a9b1967e45a97aa3179216f",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "clip-06",
+      "path": "assets/source/clip-06.mp4",
+      "sourceStart": 150,
+      "duration": 8,
+      "description": "Classroom tower across grass field",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 2442132,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0,
+      "sha256": "35d96575cde63fbbe2c77be5e52357c9f46212cfd21d8aae0d03d39b7850f315",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "clip-07",
+      "path": "assets/source/clip-07.mp4",
+      "sourceStart": 234,
+      "duration": 8,
+      "description": "Quiet classroom corridor and doorway",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 3656837,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 8.0,
+      "sha256": "90a72eb3f84b8f1151753f1e0f64410f45d5cb9ef720810b33f9e1f8524a0474",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "id": "clip-08",
+      "path": "assets/source/clip-08.mp4",
+      "sourceStart": 260,
+      "duration": 9,
+      "description": "Return along warm classroom gallery",
+      "width": 1916,
+      "height": 700,
+      "fps": 30,
+      "muted": true,
+      "bytes": 6125253,
+      "crop": [
+        0,
+        92,
+        1916,
+        700
+      ],
+      "verifiedDuration": 9.0,
+      "sha256": "8a91438773b10b232866b042bb4338181dc8b95058672c01ccc73fcfb921c03d",
+      "source": "NHỚ MÃI TRƯỜNG THPT ĐÌNH LẬP MASTER_1080p60.mp4",
+      "license": "User-provided source; edited for the requested film"
+    },
+    {
+      "path": "assets/source/clip-03-hold.jpg",
+      "bytes": 129694,
+      "sha256": "2201f83647c94d5371ebff8a0254547eabdc930cbe8841d1900625608a4af382",
+      "source": "User-provided media; non-destructive derived render copy",
+      "license": "User-provided source"
+    },
+    {
+      "path": "assets/source/clip-05-hold.jpg",
+      "bytes": 133774,
+      "sha256": "6cc902f8a10cf66bbc3fdda01e82f0b551e7765620b473cfa2b151c1113751c0",
+      "source": "User-provided media; non-destructive derived render copy",
+      "license": "User-provided source"
+    },
+    {
+      "path": "assets/source/clip-06-hold.jpg",
+      "bytes": 137467,
+      "sha256": "debd76ee861032acf086587312a3f1f82dca93510ad24db31d0171f6f32a73ab",
+      "source": "User-provided media; non-destructive derived render copy",
+      "license": "User-provided source"
+    },
+    {
+      "path": "assets/source/clip-07-hold.jpg",
+      "bytes": 81646,
+      "sha256": "4387d44bfc44fa69f9eb242d7eaba5c86a55f8f178fc4d0893bacfb1fc1fe9cb",
+      "source": "User-provided media; non-destructive derived render copy",
+      "license": "User-provided source"
+    },
+    {
+      "path": "audio/master.wav",
+      "bytes": 81764454,
+      "sha256": "12ea792af6520bf0edfeafba362414eb6b874e52e290dbf434538e74931ab797",
+      "source": "User-provided media; non-destructive derived render copy",
+      "license": "User-provided source"
+    }
+  ],
+  "creativeNotes": "Authentic user-provided school photographs and footage are the visual evidence. No synthetic school imagery or unrelated stock schools. Additional material is original procedural texture and OFL-licensed type."
+}

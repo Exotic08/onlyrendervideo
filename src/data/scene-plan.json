@@ -1,0 +1,170 @@
+[
+  {
+    "id": "scene-01",
+    "index": 0,
+    "startFrame": 0,
+    "endFrame": 360,
+    "kind": "opening",
+    "title": "Nhớ mãi"
+  },
+  {
+    "id": "scene-02",
+    "index": 1,
+    "startFrame": 360,
+    "endFrame": 840,
+    "kind": "opening",
+    "title": "Một miền thương nhớ"
+  },
+  {
+    "id": "scene-03",
+    "index": 2,
+    "startFrame": 840,
+    "endFrame": 1274,
+    "kind": "album",
+    "title": "Mái trường thân yêu"
+  },
+  {
+    "id": "scene-04",
+    "index": 3,
+    "startFrame": 1274,
+    "endFrame": 1673,
+    "kind": "blueprint",
+    "title": "Đình Lập"
+  },
+  {
+    "id": "scene-05",
+    "index": 4,
+    "startFrame": 1673,
+    "endFrame": 2160,
+    "kind": "chorus",
+    "title": "Tự hào"
+  },
+  {
+    "id": "scene-06",
+    "index": 5,
+    "startFrame": 2160,
+    "endFrame": 2580,
+    "kind": "film",
+    "title": "Nắng trên sân trường"
+  },
+  {
+    "id": "scene-07",
+    "index": 6,
+    "startFrame": 2580,
+    "endFrame": 2929,
+    "kind": "album",
+    "title": "Ơn thầy cô"
+  },
+  {
+    "id": "scene-08",
+    "index": 7,
+    "startFrame": 2929,
+    "endFrame": 3328,
+    "kind": "blueprint",
+    "title": "Mùa xuân mới"
+  },
+  {
+    "id": "scene-09",
+    "index": 8,
+    "startFrame": 3328,
+    "endFrame": 3702,
+    "kind": "chorus",
+    "title": "Vươn xa"
+  },
+  {
+    "id": "scene-10",
+    "index": 9,
+    "startFrame": 3702,
+    "endFrame": 4060,
+    "kind": "film",
+    "title": "Thanh xuân ở lại"
+  },
+  {
+    "id": "scene-11",
+    "index": 10,
+    "startFrame": 4060,
+    "endFrame": 4497,
+    "kind": "album",
+    "title": "Một trời thương nhớ"
+  },
+  {
+    "id": "scene-12",
+    "index": 11,
+    "startFrame": 4497,
+    "endFrame": 4890,
+    "kind": "blueprint",
+    "title": "Ngày mai"
+  },
+  {
+    "id": "scene-13",
+    "index": 12,
+    "startFrame": 4890,
+    "endFrame": 5216,
+    "kind": "album",
+    "title": "Tri thức & tâm hồn"
+  },
+  {
+    "id": "scene-14",
+    "index": 13,
+    "startFrame": 5216,
+    "endFrame": 5710,
+    "kind": "film",
+    "title": "Tình thầy cô"
+  },
+  {
+    "id": "scene-15",
+    "index": 14,
+    "startFrame": 5710,
+    "endFrame": 6047,
+    "kind": "chorus",
+    "title": "Niềm tin"
+  },
+  {
+    "id": "scene-16",
+    "index": 15,
+    "startFrame": 6047,
+    "endFrame": 6431,
+    "kind": "chorus",
+    "title": "Vươn cao"
+  },
+  {
+    "id": "scene-17",
+    "index": 16,
+    "startFrame": 6431,
+    "endFrame": 6779,
+    "kind": "blueprint",
+    "title": "Mùa xuân đến"
+  },
+  {
+    "id": "scene-18",
+    "index": 17,
+    "startFrame": 6779,
+    "endFrame": 7156,
+    "kind": "album",
+    "title": "Mái trường thân yêu"
+  },
+  {
+    "id": "scene-19",
+    "index": 18,
+    "startFrame": 7156,
+    "endFrame": 7628,
+    "kind": "film",
+    "title": "Một ngày trở lại"
+  },
+  {
+    "id": "scene-20",
+    "index": 19,
+    "startFrame": 7628,
+    "endFrame": 7999,
+    "kind": "chorus",
+    "title": "Tiếp nối"
+  },
+  {
+    "id": "scene-21",
+    "index": 20,
+    "startFrame": 7999,
+    "endFrame": 8518,
+    "kind": "closing",
+    "title": "Đình Lập trong tim"
+  }
+]

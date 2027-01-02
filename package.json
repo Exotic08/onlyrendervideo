@@ -1,26 +1,29 @@
 {
-  "name": "noel-11a1-animation",
+  "name": "thptdinhlap-nang-con-o-lai",
   "version": "1.0.0",
   "private": true,
+  "description": "An original cinematic memory film using the supplied THPT Dinh Lap archive.",
   "scripts": {
-    "dev": "remotion studio src/index.ts",
-    "build": "tsc --noEmit",
+    "dev": "remotion studio src/index.ts --no-open",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
     "compositions": "remotion compositions src/index.ts",
-    "sfx": "node scripts/synthesize.mjs",
-    "verify": "node scripts/verify-video.mjs",
-    "render": "remotion render src/index.ts Christmas11A1 out/11a1-noel-v2.mp4 --codec=h264 --audio-codec=aac"
+    "render": "remotion render src/index.ts THPTDINHLAP out/final_THPTDINHLAP.mp4 --codec=h264 --pixel-format=yuv420p --crf=16 --audio-codec=aac --audio-bitrate=320k --concurrency=2"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.551",
+    "@remotion/cli": "4.0.553",
+    "@remotion/renderer": "4.0.553",
+    "@remotion/bundler": "4.0.553",
+    "@remotion/noise": "4.0.553",
+    "remotion": "4.0.553",
     "react": "19.3.1",
-    "react-dom": "19.3.1",
-    "remotion": "4.0.551"
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@ffmpeg-installer/ffmpeg": "1.1.0",
-    "@types/node": "24.10.4",
-    "@types/react": "19.2.7",
+    "typescript": "6.0.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.2.3",
-    "typescript": "5.9.3"
+    "eslint": "9.39.4",
+    "typescript-eslint": "8.61.1"
   }
 }

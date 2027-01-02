@@ -1,57 +1,25 @@
-export const W = 1920, H = 1080, FPS = 30, FRAMES = 360;
-
-// Absolute frame numbers are shared by the artwork, the sound cues, and the tests.
-export const cues = {
-  chill: 66, cover: 110, clear: 140, reveal: 156, slide: 180, open: 225,
-  trees: [241, 248], stars: [255, 262],
-  peek: 257, hops: [264, 277, 290, 304], landings: [272, 285, 299, 318],
-  hold: 333,
-} as const;
-
-// The sides respond as the final crouch releases, never during the approach.
-export const push = cues.hops[3]-1;
-export const chime = cues.landings[3];
-
-export const clamp = (v: number) => Math.max(0, Math.min(1, v));
-export const mix = (a: number, b: number, p: number) => a + (b-a)*p;
-export const range = (f: number, a: number, b: number) => clamp((f-a)/(b-a));
-export const ease = (v: number) => v*v*(3-2*v);
-export const ramp = (f: number, a: number, b: number) => ease(range(f,a,b));
-export const mod = (v: number, n: number) => ((v%n)+n)%n;
-export const seq = (n: number) => Array.from({length:n}, (_,i)=>i);
-
-// Underdamped step, parameterized by the first peak and falloff in frames.
-// Evaluated analytically so that a single frame renders the same as playback.
-export function response(age:number, peak:number, decay:number) {
-  if(age<=0)return 0;
-  const w=Math.PI/peak;
-  return 1-Math.exp(-age*decay)*(Math.cos(w*age)+decay/w*Math.sin(w*age));
-}
-
-export function camera(f:number) {
-  const progress=range(f,0,FRAMES-1);
-  const zoom=1+.04*mix(progress,ease(progress),.26);
-  let x=0,y=0;
-  for (const [hit,amp,side] of [[cues.trees[0],2.9,-1],[cues.trees[1],3.2,1],[chime,3.7,-1]]) {
-    const age=f-hit;
-    if(age<0||age>=6)continue;
-    const impulse=amp*Math.exp(-age*.57);
-    x+=side*impulse*.36*Math.cos(age*2.1-.75);
-    y+=impulse*Math.cos(age*2.46);
-  }
-  return {zoom,x,y};
-}
-// Integer hash, independent of mount and evaluation order during parallel render.
-export function noise(i: number, seed=0) {
-  let h = Math.imul(i+23, 0x72b271f7) ^ Math.imul(seed+5, 0x846ca68b);
-  h = Math.imul(h^(h>>>16), 0x7feb352d);
-  h = Math.imul(h^(h>>>15), 0x846ca68b);
-  return ((h^(h>>>16))>>>0) / 4294967296;
-}
-
-export const weather = (f: number) => ({
-  cold: ramp(f,cues.chill,102),
-  frost: ramp(f,70,105),
-  gale: ramp(f,76,cues.cover)*(1-ramp(f,cues.clear-1,cues.reveal+4)),
-  white: ramp(f,94,cues.cover)*(1-ramp(f,cues.clear-1,cues.reveal)),
-});
+import {SPEC,type SceneSpec} from './core/DesignContract';
+const scene=(index:number,start:number,end:number,kind:SceneSpec['kind'],title:string,kicker:string,photos:number[],variation=0,clip?:number):SceneSpec=>({id:`scene-${String(index+1).padStart(2,'0')}`,index,startFrame:Math.round(start*30),endFrame:end===284?SPEC.totalFrames:Math.round(end*30),kind,title,kicker,photos,variation,clip});
+export const SCENES:SceneSpec[]=[
+ scene(0,0.0000,12.0000,'opening','Nhớ mãi','NẮNG CÒN Ở LẠI',[1,2],0,1),
+ scene(1,12.0000,28.0000,'opening','Một miền thương nhớ','THƯỚC PHIM MÁI TRƯỜNG',[3,5],1,2),
+ scene(2,28.0000,42.4667,'album','Mái trường thân yêu','TRANG LƯU BÚT ĐẦU TIÊN',[2,4,6],0),
+ scene(3,42.4667,55.7667,'blueprint','Đình Lập','NƠI KÝ ỨC BẮT ĐẦU',[7,8],0),
+ scene(4,55.7667,72.0000,'chorus','Tự hào','NHỮNG THẾ HỆ TIẾP NỐI',[9,10,11],0),
+ scene(5,72.0000,86.0000,'film','Nắng trên sân trường','MỘT KHOẢNG TRỜI ĐỂ NHỚ',[11,12],0,3),
+ scene(6,86.0000,97.6333,'album','Ơn thầy cô','NHỮNG ĐIỀU CÒN MÃI',[12,13,14],1),
+ scene(7,97.6333,110.9333,'blueprint','Mùa xuân mới','ÁNH SÁNG QUA NHỮNG Ô CỬA',[14,15],1),
+ scene(8,110.9333,123.4000,'chorus','Vươn xa','TỪ MÁI TRƯỜNG ĐẾN CHÂN TRỜI',[16,17,18],1),
+ scene(9,123.4000,135.3333,'film','Thanh xuân ở lại','DƯỚI NHỮNG VÒM CÂY',[18,19],1,5),
+ scene(10,135.3333,149.9000,'album','Một trời thương nhớ','NHỮNG TRANG KHÔNG KHÉP LẠI',[20,21,22],2),
+ scene(11,149.9000,163.0000,'blueprint','Ngày mai','NHỮNG ĐƯỜNG CHÂN TRỜI',[21,22,23],2),
+ scene(12,163.0000,173.8667,'album','Tri thức & tâm hồn','GỬI LẠI MỘT THỜI ÁO TRẮNG',[22,23,24],0),
+ scene(13,173.8667,190.3333,'film','Tình thầy cô','NẮNG ĐI QUA TỪNG LỐI NHỎ',[23,24],2,6),
+ scene(14,190.3333,201.5667,'chorus','Niềm tin','TỰ HÀO VÀ TIẾP NỐI',[24,25,26],0),
+ scene(15,201.5667,214.3667,'chorus','Vươn cao','CÙNG NHAU VIẾT TIẾP',[25,26,20],1),
+ scene(16,214.3667,225.9667,'blueprint','Mùa xuân đến','MẦM XANH TRÊN TRANG GIẤY',[27,18,19],0),
+ scene(17,225.9667,238.5333,'album','Mái trường thân yêu','NƠI BÌNH YÊN ĐỂ TRỞ VỀ',[28,29,30],1),
+ scene(18,238.5333,254.2667,'film','Một ngày trở lại','HÀNH LANG GIỮ TIẾNG THỜI GIAN',[29,30,31],1,7),
+ scene(19,254.2667,266.6333,'chorus','Tiếp nối','TỪ HÔM NAY ĐẾN MAI SAU',[31,32,11],2),
+ scene(20,266.6333,284,'closing','Đình Lập trong tim','NẮNG CÒN Ở LẠI',[1,11,32],0),
+];
